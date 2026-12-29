@@ -31,15 +31,21 @@ A pure substance can exist as solid, liquid or vapour — and along certain line
 A **phase diagram** maps which phase is stable at each temperature and pressure.
 
 ## The P–T phase diagram
-::: {style="text-align:center;"}
-![The pressure–temperature phase diagram for water](figures/water_PT_phase_diagram.svg){width=65% #fig-water_pt}
+:::: {.columns}
+
+::: {.column #vcenter width="62%"}
+![The pressure–temperature phase diagram for water](figures/water_PT_phase_diagram.svg){width=100% #fig-water_pt}
 :::
 
+::: {.column #vcenter width="38%"}
 ::: {style="font-size: 0.8em"}
 - Areas = a single phase (solid, liquid, vapour).
 - Lines = two phases coexist (fusion, vaporisation, sublimation).
 - The lines meet at the **triple point**; the vaporisation line ends at the **critical point**.
 :::
+:::
+
+::::
 
 ## Vapour pressure
 At a given temperature, a liquid and its vapour reach equilibrium at a specific pressure — the **vapour pressure**.
@@ -113,15 +119,21 @@ $$x = \frac{\text{mass of vapour}}{\text{total mass}}$$
 :::
 
 ## The P–V diagram
-::: {style="text-align:center;"}
-![The pressure–volume diagram for water](figures/water_PV_phase_diagram.svg){width=60% #fig-water_pv}
+:::: {.columns}
+
+::: {.column #vcenter width="62%"}
+![The pressure–volume diagram for water](figures/water_PV_phase_diagram.svg){width=100% #fig-water_pv}
 :::
 
+::: {.column #vcenter width="38%"}
 ::: {style="font-size: 0.8em"}
 - The **vapour dome** encloses the two-phase (wet steam) region.
 - Left edge = saturated liquid; right edge = saturated vapour; they meet at the **critical point**.
 - Inside the dome, temperature and pressure are fixed together — only the quality changes.
 :::
+:::
+
+::::
 
 ## The P–V–T surface
 ::: {style="text-align:center;"}
