@@ -14,10 +14,8 @@
 
 /* "Scroll for more" hint, switched on by the script in _quarto.yml */
 .reveal .scroll-hint {
-  position: absolute;
-  bottom: 14px;
-  left: 50%;
-  transform: translateX(-50%);
+  position: fixed;
+  transform: translate(-50%, -100%);
   padding: 6px 16px;
   border-radius: 999px;
   background: rgba(40, 90, 150, 0.9);
