@@ -88,11 +88,22 @@ format:
             hint.setAttribute('aria-hidden', 'true');
             hint.textContent = 'Scroll for more \u2193';
             document.querySelector('.reveal').appendChild(hint);
+            const slides = document.querySelectorAll('.reveal .slides section.scrollable');
             function update() {
-              const s = Reveal.getCurrentSlide();
-              const more = s && s.classList.contains('scrollable') &&
-                s.scrollHeight - s.scrollTop - s.clientHeight > 20;
-              hint.classList.toggle('visible', !!more);
+              const mid = window.innerHeight / 2;
+              let box = null;
+              slides.forEach(function (s) {
+                const r = s.getBoundingClientRect();
+                const onScreen = r.height > 0 && r.top < mid && r.bottom > mid &&
+                  getComputedStyle(s).visibility !== 'hidden' &&
+                  (Reveal.isScrollView() || s.classList.contains('present'));
+                if (onScreen && s.scrollHeight - s.scrollTop - s.clientHeight > 20) box = r;
+              });
+              if (box) {
+                hint.style.left = (box.left + box.width / 2) + 'px';
+                hint.style.top = Math.min(box.bottom, window.innerHeight - 8) + 'px';
+              }
+              hint.classList.toggle('visible', !!box);
             }
             document.addEventListener('scroll', update, true);
             // Regular check also catches late maths, images and opened callouts
