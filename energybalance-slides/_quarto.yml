@@ -78,3 +78,25 @@ format:
             });
           });
         </script>
+
+        <!-- "Scroll for more" hint on slides with content below the fold -->
+        <script>
+          window.addEventListener('load', function () {
+            if (typeof Reveal === 'undefined') return;
+            const hint = document.createElement('div');
+            hint.className = 'scroll-hint';
+            hint.setAttribute('aria-hidden', 'true');
+            hint.textContent = 'Scroll for more \u2193';
+            document.querySelector('.reveal').appendChild(hint);
+            function update() {
+              const s = Reveal.getCurrentSlide();
+              const more = s && s.classList.contains('scrollable') &&
+                s.scrollHeight - s.scrollTop - s.clientHeight > 20;
+              hint.classList.toggle('visible', !!more);
+            }
+            document.addEventListener('scroll', update, true);
+            // Regular check also catches late maths, images and opened callouts
+            setInterval(update, 500);
+            update();
+          });
+        </script>
