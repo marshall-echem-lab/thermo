@@ -1,19 +1,39 @@
-## Energy Balances - Summary Slides {.smaller}
+## Energy Balances - Lecture Slides {.smaller}
 
-[Summary 1](01-storing-energy.qmd) Storing Energy and Systems
+[Lecture 1](01-storing-energy.qmd) Storing Energy and Systems
 
-[Summary 2](02-transferring-energy.qmd) Transferring Energy, Heat and Work
+[Lecture 2](02-transferring-energy.qmd) Transferring Energy, Heat and Work
 
-[Summary 3](03-enthalpy-energy-balance.qmd) Enthalpy and the Energy Balance
+[Lecture 3](03-enthalpy-energy-balance.qmd) Enthalpy and the Energy Balance
 
-[Summary 4](04-sensible-heat.qmd) Sensible Heat
+[Lecture 4](04-sensible-heat.qmd) Sensible Heat
 
-[Summary 5](05-absolute-changes-reference-states.qmd) Absolute Enthalpy, Changes and Reference States
+[Lecture 5](05-heat-capacity.qmd) Heat capacity
 
-[Summary 6](06-latent-heat.qmd) Latent Heat and Phase Changes
+[Lecture 6](06-absolute-changes-reference-states.qmd) Absolute Enthalpy, Changes and Reference States
 
-[Summary 7](07-solution-heat.qmd) Heat of Solution
+[Lecture 7](07-phase-diagrams-steam.qmd) Phase diagrams and steam
 
-[Summary 8](08-reactions.qmd) Reactions
+[Lecture 8](08-latent-heat.qmd) Latent Heat and Phase Changes
+
+[Lecture 9](09-sensible-latent-heat-combined.qmd) Combining Sensible and Latent Heat Effects
+
+[Lecture 10](10-reactions-intro.qmd) Reactions and the Energy Balance
+
+[Lecture 11](11-enthalpy-of-reaction.qmd) Enthalpy of Reactions
+
+[Lecture 12](12-enthalpy-of-reaction-temperature.qmd) Enthalpy of Reactions vs Temperature and Pressure
+
+[Lecture 13](13-energy-balance-reactors.qmd) Energy Balances and Reactors - part 1
+
+[Lecture 14](14-energy-balance-reactors-2.qmd) Energy Balances and Reactors - part 2
+
+[Lecture 15](15-energy-balance-reactors-3.qmd) Energy Balances and Reactors - part 3
+
+[Lecture 16](16-solution-heat-1.qmd) Heat of Solution - part 1
+
+[Lecture 17](17-solution-heat-3.qmd) Heat of Solution - part 2
+
+[Lecture 18](18-solution-heat-3.qmd) Heat of Solution - part 3
 
 [Glossary](00-nomenclature-units.qmd) Nomenclature & Units
