@@ -8,22 +8,42 @@ website:
     left:
       - text: "Energy Balances Slides"
         href: index.qmd
-      - text: "Summary: Storing and Transferring Energy"
+      - text: "Lecture 1: Storing Energy and Systems"
         href: 01-storing-energy.qmd
-      - text: "Summary 2: Transferring Energy, Heat and Work"
+      - text: "Lecture 2: Transferring Energy, Heat and Work"
         href: 02-transferring-energy.qmd
-      - text: "Summary 3: Enthalpy and the Energy Balance"
+      - text: "Lecture 3: Enthalpy and the Energy Balance"
         href: 03-enthalpy-energy-balance.qmd
-      - text: "Summary 4: Sensible Heat"
+      - text: "Lecture 4: Sensible Heat"
         href: 04-sensible-heat.qmd
-      - text: "Summary 5: Absolute Enthalpy, Changes and Reference States"
-        href: 05-absolute-changes-reference-states.qmd
-      - text: "Summary 6: Latent Heat and Phase Changes"
-        href: 06-latent-heat.qmd
-      - text: "Summary 7: Heat of Solution"
-        href: 07-solution-heat.qmd
-      - text: "Summary 8: Reactions"
-        href: 08-reactions.qmd
+      - text: "Lecture 5: Heat capacity"
+        href: 05-heat-capacity.qmd
+      - text: "Lecture 6: Absolute Enthalpy, Changes and Reference States"
+        href: 06-absolute-changes-reference-states.qmd
+      - text: "Lecture 7: Phase diagrams and steam"
+        href: 07-phase-diagrams-steam.qmd
+      - text: "Lecture 8: Latent Heat and Phase Changes"
+        href: 08-latent-heat.qmd
+      - text: "Lecture 9: Combining Sensible and Latent Heat Effects"
+        href: 09-sensible-latent-heat-combined.qmd
+      - text: "Lecture 10: Reactions and the Energy Balance"
+        href: 10-reactions-intro.qmd
+      - text: "Lecture 11: Enthalpy of Reactions"
+        href: 11-enthalpy-of-reaction.qmd
+      - text: "Lecture 12: Enthalpy of Reactions vs Temperature and Pressure"
+        href: 12-enthalpy-of-reaction-temperature.qmd
+      - text: "Lecture 13: Energy Balances and Reactors - part 1"
+        href: 13-energy-balance-reactors.qmd
+      - text: "Lecture 14: Energy Balances and Reactors - part 2"
+        href: 14-energy-balance-reactors-2.qmd
+      - text: "Lecture 15: Energy Balances and Reactors - part 3"
+        href: 15-energy-balance-reactors-3.qmd
+      - text: "Lecture 16: Heat of Solution - part 1"
+        href: 16-solution-heat-1.qmd
+      - text: "Lecture 17: Heat of Solution - part 2"
+        href: 17-solution-heat-2.qmd
+      - text: "Lecture 18: Heat of Solution - part 3"
+        href: 18-solution-heat-3.qmd
       - text: "Nomenclature and Units"
         href: 00-nomenclature-units.qmd
 
