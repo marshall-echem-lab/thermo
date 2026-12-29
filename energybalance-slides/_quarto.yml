@@ -51,6 +51,7 @@ website:
 format:
   revealjs:
     theme: [default, adaptive.scss]
+    fontsize: 36px
     slide-number: true
     toc: false
     auto-stretch: false
