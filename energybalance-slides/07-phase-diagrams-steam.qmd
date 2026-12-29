@@ -32,7 +32,7 @@ A **phase diagram** maps which phase is stable at each temperature and pressure.
 
 ## The P–T phase diagram
 ::: {style="text-align:center;"}
-![The pressure–temperature phase diagram for water](figures/water_PT_diagram.svg){width=65% #fig-water_pt}
+![The pressure–temperature phase diagram for water](figures/water_PT_phase_diagram.svg){width=65% #fig-water_pt}
 :::
 
 ::: {style="font-size: 0.8em"}
@@ -114,7 +114,7 @@ $$x = \frac{\text{mass of vapour}}{\text{total mass}}$$
 
 ## The P–V diagram
 ::: {style="text-align:center;"}
-![The pressure–volume diagram for water](figures/water_PV_diagram.svg){width=60% #fig-water_pv}
+![The pressure–volume diagram for water](figures/water_PV_phase_diagram.svg){width=60% #fig-water_pv}
 :::
 
 ::: {style="font-size: 0.8em"}
@@ -125,7 +125,7 @@ $$x = \frac{\text{mass of vapour}}{\text{total mass}}$$
 
 ## The P–V–T surface
 ::: {style="text-align:center;"}
-![The three-dimensional P–V–T surface for water](figures/water_pvt_surface.svg){width=55% #fig-water_pvt}
+![The three-dimensional P–V–T surface for water](figures/water_PVT_surface.svg){width=55% #fig-water_pvt}
 :::
 
 The P–T and P–V diagrams are just **projections** of one 3D surface onto two of its axes.
@@ -158,7 +158,7 @@ It is so reproducible that it was long used to *define* the temperature scale.
 
 ## The H–T diagram
 ::: {style="text-align:center;"}
-![Specific enthalpy versus temperature at constant pressure](figures/water_ht_diagram.svg){width=60% #fig-water_ht}
+![Specific enthalpy versus temperature at constant pressure](figures/water_HT_diagram.svg){width=60% #fig-water_ht}
 :::
 
 ::: {style="font-size: 0.8em"}
