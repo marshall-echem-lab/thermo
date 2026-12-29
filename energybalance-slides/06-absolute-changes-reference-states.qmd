@@ -218,6 +218,7 @@ Every term is a difference between two real states of the process.
 
 ## Which method to use?
 There is no hard and fast rule
+
 ::: {.incremental}
 - **Simple problem** — one or two streams, one species, no reaction? Work with differences
 
