@@ -1,5 +1,5 @@
 ---
-title: "Summary 3: Enthalpy and the Energy Balance"
+title: "Lecture 3: Enthalpy and the Energy Balance"
 format: revealjs
 ---
 

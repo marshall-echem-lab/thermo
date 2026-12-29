@@ -1,5 +1,5 @@
 ---
-title: "Summary 5: Latent Heat in the Energy Balance"
+title: "Lecture 8: Latent Heat in the Energy Balance"
 format: revealjs
 ---
 

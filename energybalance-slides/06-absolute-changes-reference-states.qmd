@@ -1,5 +1,5 @@
 ---
-title: "Summary 5: Absolute Enthalpy, Enthalpy Changes and Reference States"
+title: "Lecture 6: Absolute Enthalpy, Enthalpy Changes and Reference States"
 format: revealjs
 ---
 

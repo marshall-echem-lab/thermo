@@ -1,5 +1,5 @@
 ---
-title: "Summary 4: Phase Diagrams and Steam"
+title: "Lecture 7: Phase Diagrams and Steam"
 format: revealjs
 ---
 

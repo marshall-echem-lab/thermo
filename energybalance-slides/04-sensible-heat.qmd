@@ -1,5 +1,5 @@
 ---
-title: "Summary 4: Sensible Heat and Temperature Changes"
+title: "Lecture 4: Sensible Heat and Temperature Changes"
 format: revealjs
 ---
 ## What affects Enthalpy ?
