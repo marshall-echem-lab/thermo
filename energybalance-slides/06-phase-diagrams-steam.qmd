@@ -32,7 +32,7 @@ A **phase diagram** maps which phase is stable at each temperature and pressure.
 
 ## The P–T phase diagram
 ::: {style="text-align:center;"}
-![The pressure–temperature phase diagram for water](figures/water_pt_diagram.svg){width=65% #fig-water_pt}
+![The pressure–temperature phase diagram for water](figures/water_PT_diagram.svg){width=65% #fig-water_pt}
 :::
 
 ::: {style="font-size: 0.8em"}
@@ -114,7 +114,7 @@ $$x = \frac{\text{mass of vapour}}{\text{total mass}}$$
 
 ## The P–V diagram
 ::: {style="text-align:center;"}
-![The pressure–volume diagram for water](figures/water_pv_diagram.svg){width=60% #fig-water_pv}
+![The pressure–volume diagram for water](figures/water_PV_diagram.svg){width=60% #fig-water_pv}
 :::
 
 ::: {style="font-size: 0.8em"}
