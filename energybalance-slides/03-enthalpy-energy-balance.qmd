@@ -53,21 +53,58 @@ The extra work can by accounted for by using enthalpy instead of internal energy
 . . .
 
 Enthalpy is **defined** as:
-$$H = U + PV$$
+$$H = U + pV$$
 
 ::: {.callout-note icon=false}
 ## Key Term
-**Enthalpy** ($H$) — a convenient state function defined by $H=U+PV$.
+**Enthalpy** ($H$) — a convenient state function defined by $H=U+pV$.
 :::
 
+## Intensive vs Extensive Properties
+Many properties can be **Intensive** or **Extensive**
+
+Intensive versions typically have units with kg or mol in the denominator
+
+. . .
+
+Intensive properties describe the state of a system or substance without specific the size of the system or the amount of substance
+
+. . .
+
+Extensive values contain info about the total size of the system
+
+## Intensive vs Extensive Properties
+Enthalpy can be extensive ($H$ - units J) or intensive ($h$ - units J/mol or J/kg)
+
+. . .
+
+Volume can be extensive ($V$ - units m$^3$) or intensive ($v$ - units m$^3$/mol or m$^3$/kg)
+
+. . .
+
+mass or moles are inherently extensive properties
+
+. . .
+
+Temperature and pressure are both special intensive properties
+
+## Intensive vs Extensive Properties
+Multiplying an intensive property by mass or moles converts to the extensive version
+
+$$H = mh \quad \mathrm{or} \quad H = nh$$
+
+. . .
+
+Check the nomenclature & units slides for more info
+
 ## Combining all the terms
-$$\frac{d(m_{sys}H_{sys})}{dt} = \dot{m}_{in} H_{in} - \dot{m}_{out} H_{out} + \dot{Q} + \dot{W}$$
+$$\frac{d(m_{sys}h_{sys})}{dt} = \dot{m}_{in} h_{in} - \dot{m}_{out} h_{out} + \dot{Q} + \dot{W}$$
 
 ::: {style="font-size: 0.8em"}
 - $m_{sys}$ is the mass of the system (kg)
-- $H_{sys}$ is the enthalpy of the system (J/kg)
+- $h_{sys}$ is the enthalpy of the system (J/kg)
 - $\dot{m}_{in}$, $\dot{m}_{out}$ are the mass flow rates in or out of the system (kg/s)
-- $H_{in}$, $H_{out}$ are the enthalpy of the streams in or out of the system (J/kg)
+- $h_{in}$, $h_{out}$ are the enthalpy of the streams in or out of the system (J/kg)
 - $\dot{Q}$ is the rate of heat transfer to the system (W)
 - $\dot{W}$ is the rate of work done on the system (W)
 :::
@@ -82,8 +119,8 @@ For multiple stream, include each term:
 ::: {style="font-size: 0.7em"}
 $$
 \begin{aligned}
-\frac{d(m_{sys}H_{sys})}{dt} ={} &\dot{m}_{in,1} H_{in,1} + \dot{m}_{in,2} H_{in,2} + \dot{m}_{in,3} H_{in,3} \\
-           & - \dot{m}_{out,1} H_{out,1} - \dot{m}_{out,2} H_{out,2}\\
+\frac{d(m_{sys}h_{sys})}{dt} ={} &\dot{m}_{in,1} h_{in,1} + \dot{m}_{in,2} h_{in,2} + \dot{m}_{in,3} h_{in,3} \\
+           & - \dot{m}_{out,1} h_{out,1} - \dot{m}_{out,2} h_{out,2}\\
            & + \dot{Q}_1 + \dot{Q}_2 - \dot{Q}_3\\
            & + \dot{W}
 \end{aligned}
@@ -94,7 +131,7 @@ $$
 The general energy balance equation can describe any process:
 
 ::: {style="font-size: 0.8em"}
-$$\frac{d(m_{sys}H_{sys})}{dt} = \sum_i \dot{m}_{i,i} H_{in,i} - \sum_j \dot{m}_{out,j} H_{out,j} + \sum_k \dot{Q}_k + \sum_l \dot{W}_l$$
+$$\frac{d(m_{sys}h_{sys})}{dt} = \sum_i \dot{m}_{i,i} h_{in,i} - \sum_j \dot{m}_{out,j} h_{out,j} + \sum_k \dot{Q}_k + \sum_l \dot{W}_l$$
 :::
 
 The summation terms allow for multiple:
@@ -107,7 +144,7 @@ The summation terms allow for multiple:
 If the system is described in moles rather than mass:
 
 ::: {style="font-size: 0.8em"}
-$$\frac{d(n_{sys}H_{sys})}{dt} = \sum_i \dot{n}_{i,i} H_{in,i} - \sum_j \dot{n}_{out,j} H_{out,j} + \sum_k \dot{Q}_k + \sum_l \dot{W}_l$$
+$$\frac{d(n_{sys}h_{sys})}{dt} = \sum_i \dot{n}_{i,i} h_{in,i} - \sum_j \dot{n}_{out,j} h_{out,j} + \sum_k \dot{Q}_k + \sum_l \dot{W}_l$$
 :::
 
 where:
