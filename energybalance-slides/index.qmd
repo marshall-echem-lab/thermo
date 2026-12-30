@@ -18,22 +18,22 @@
 
 [Lecture 9](09-sensible-latent-heat-combined.qmd) Combining Sensible and Latent Heat Effects
 
-[Lecture 10](10-reactions-intro.qmd) Reactions and the Energy Balance
+[Lecture 10](10-humid-air.qmd) Air-Water Mixtures and Humidity
 
-[Lecture 11](11-enthalpy-of-reaction.qmd) Enthalpy of Reactions
+[Lecture 11](11-psychrometric-charts.qmd) Psychrometric Charts
 
-[Lecture 12](12-enthalpy-of-reaction-temperature.qmd) Enthalpy of Reactions vs Temperature and Pressure
+[Lecture 12](12-reactions-intro.qmd) Reactions and the Energy Balance
 
-[Lecture 13](13-energy-balance-reactors.qmd) Energy Balances and Reactors - part 1
+[Lecture 13](13-enthalpy-of-reaction.qmd) Enthalpy of Reactions
 
-[Lecture 14](14-energy-balance-reactors-2.qmd) Energy Balances and Reactors - part 2
+[Lecture 14](14-enthalpy-of-reaction-temperature.qmd) Enthalpy of Reactions vs Temperature and Pressure
 
-[Lecture 15](15-energy-balance-reactors-3.qmd) Energy Balances and Reactors - part 3
+[Lecture 15](15-energy-balance-reactors.qmd) Energy Balances and Reactors - part 1
 
-[Lecture 16](16-solution-heat-1.qmd) Heat of Solution - part 1
+[Lecture 16](16-energy-balance-reactors-2.qmd) Energy Balances and Reactors - part 2
 
-[Lecture 17](17-solution-heat-2.qmd) Heat of Solution - part 2
+[Lecture 17](17-energy-balance-reactors-3.qmd) Energy Balances and Reactors - part 3
 
-[Lecture 18](18-solution-heat-3.qmd) Heat of Solution - part 3
+[Lecture 18](18-solution-heat.qmd) Heat of Solution
 
 [Glossary](00-nomenclature-units.qmd) Nomenclature & Units
