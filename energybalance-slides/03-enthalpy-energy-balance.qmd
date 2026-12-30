@@ -65,12 +65,12 @@ Many properties can be **Intensive** or **Extensive**
 
 ::: {.incremental}
 - Intensive versions typically have units with kg or mol in the denominator
-- Intensive properties describe the state of a system or substance without specific the size of the system or the amount of substance
+- Intensive properties describe the state of a system or substance without specifying the size of the system or the amount of substance
 - Extensive values contain info about the total size of the system
 :::
 
 
-## Intensive vs Extensive Properties
+## Side note: Intensive vs Extensive Properties
 Enthalpy can be:
 
 - extensive ($H$ - units J) or;
@@ -78,6 +78,7 @@ Enthalpy can be:
 
 $$H = U + pV$$
 $$h = u +pv$$
+
 . . .
 
 Volume can be:
@@ -87,14 +88,14 @@ Volume can be:
 
 . . .
 
-mass or moles are inherently extensive properties
+- mass or moles are inherently extensive properties
 
 . . .
 
-Temperature and pressure are both special intensive properties
+- Temperature and pressure are both special intensive properties
 
 ## Intensive vs Extensive Properties
-Multiplying an intensive property by mass or moles converts to the extensive version
+Multiplying an intensive property by mass or moles converts to the extensive version e.g.
 
 $$H = mh \quad \mathrm{or} \quad H = nh$$
 
@@ -103,6 +104,10 @@ $$H = mh \quad \mathrm{or} \quad H = nh$$
 Check the nomenclature & units slides for more info
 
 ## Combining all the terms
+$$\frac{dE_{sys}}{dt} = \dot{E}_{in} - \dot{E}_{out} + \dot{Q} + \dot{W}$$
+
+. . .
+
 $$\frac{d(m_{sys}h_{sys})}{dt} = \dot{m}_{in} h_{in} - \dot{m}_{out} h_{out} + \dot{Q} + \dot{W}$$
 
 ::: {style="font-size: 0.8em"}
@@ -110,8 +115,7 @@ $$\frac{d(m_{sys}h_{sys})}{dt} = \dot{m}_{in} h_{in} - \dot{m}_{out} h_{out} + \
 - $h_{sys}$ is the enthalpy of the system (J/kg)
 - $\dot{m}_{in}$, $\dot{m}_{out}$ are the mass flow rates in or out of the system (kg/s)
 - $h_{in}$, $h_{out}$ are the enthalpy of the streams in or out of the system (J/kg)
-- $\dot{Q}$ is the rate of heat transfer to the system (W)
-- $\dot{W}$ is the rate of work done on the system (W)
+- $\dot{Q}$ & $\dot{W}$ are the rate of heat transfer & work into the system (W)
 :::
 
 ## Multiple streams
