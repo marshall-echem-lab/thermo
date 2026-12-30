@@ -6,7 +6,7 @@ The flue gas enters at 320 $^\circ$C at 2.5 kg s$^{-1}$. The thermal oil enters 
 
 Determine the heat transferred and the required thermal oil circulation rate.
 
-$C_{P,gas} = 1.15$ kJ kg$^{-1}$ K$^{-1}$, $C_{P,oil} = 2.30$ kJ kg$^{-1}$ K$^{-1}$
+$c_{p,gas} = 1.15\ \text{kJ kg}^{-1}\ \text{K}^{-1}$, $c_{p,oil} = 2.30\ \text{kJ kg}^{-1}\ \text{K}^{-1}$
 
 ::: {.content-visible unless-format="revealjs"}
 
@@ -18,12 +18,12 @@ It is worth counting knowns, unknowns and equations before writing anything down
 
 | | |
 |---|---|
-| **Known** | $\dot{m}_{gas}$, $T_{gas,in}$, $T_{oil,in}$, $T_{oil,out}$, $C_{P,gas}$, $C_{P,oil}$ |
+| **Known** | $\dot{m}_{gas}$, $T_{gas,in}$, $T_{oil,in}$, $T_{oil,out}$, $c_{p,gas}$, $c_{p,oil}$ |
 | **Unknown** | $\dot{Q}$, $\dot{m}_{oil}$, $T_{gas,out}$ |
 
 Treating each side as its own system gives **two** independent energy balances (one per side). With **three** unknowns and two equations, the problem is under-specified by one — we cannot solve it.
 
-Lets assume the flue gas exit temperature is 150 $^\circ$C. That removes one unknown:
+Let's assume the flue gas exit temperature is 150 $^\circ$C. That removes one unknown:
 
 - Unknowns: $\dot{Q}$, $\dot{m}_{oil}$ $\rightarrow$ **2**
 - Independent equations: **2**
@@ -45,15 +45,15 @@ Draw **two** system boundaries: one around the flue gas side of the exchanger, o
 - No work ($\dot{W} = 0$).
 - No heat lost from the exchanger to the surroundings.
 - Sensible heat effects only — no phase change or reaction on either side.
-- Constant $C_P$ for both fluids.
+- Constant $c_p$ for both fluids.
 
 **3. Balance on the flue gas side**
 
 Starting from the general balance and deleting the accumulation and work terms as in Example 4.1:
 
-$$0 = \dot{m}_{gas}H_{gas,in} - \dot{m}_{gas}H_{gas,out} + \dot{Q}_{gas}$$
+$$0 = \dot{m}_{gas}h_{gas,in} - \dot{m}_{gas}h_{gas,out} + \dot{Q}_{gas}$$
 
-$$\dot{Q}_{gas} = \dot{m}_{gas}\,C_{P,gas}\left(T_{gas,out} - T_{gas,in}\right)$$
+$$\dot{Q}_{gas} = \dot{m}_{gas}\,c_{p,gas}\left(T_{gas,out} - T_{gas,in}\right)$$
 
 $$\dot{Q}_{gas} = 2.5 \times 1.15 \times \left(150 - 320\right) = -488.8\ \text{kW}$$
 
@@ -61,7 +61,7 @@ The sign is **negative**, meaning heat is transferred *out of* the flue gas — 
 
 **4. Balance on the oil side**
 
-$$\dot{Q}_{oil} = \dot{m}_{oil}\,C_{P,oil}\left(T_{oil,out} - T_{oil,in}\right)$$
+$$\dot{Q}_{oil} = \dot{m}_{oil}\,c_{p,oil}\left(T_{oil,out} - T_{oil,in}\right)$$
 
 **5. Couple the two systems**
 
@@ -73,7 +73,7 @@ $$\dot{Q}_{oil} = -\dot{Q}_{gas} = +488.8\ \text{kW}$$
 
 Rearrange symbolically first:
 
-$$\dot{m}_{oil} = \frac{\dot{Q}_{oil}}{C_{P,oil}\left(T_{oil,out} - T_{oil,in}\right)}$$
+$$\dot{m}_{oil} = \frac{\dot{Q}_{oil}}{c_{p,oil}\left(T_{oil,out} - T_{oil,in}\right)}$$
 
 $$\dot{m}_{oil} = \frac{488.8}{2.30 \times \left(180 - 60\right)} = \frac{488.8}{276} = 1.77\ \text{kg s}^{-1}$$
 
@@ -91,19 +91,19 @@ Identical to Method 1, with one addition made explicit: because no heat is lost 
 
 **3. The balance**
 
-$$0 = \left(\dot{m}_{gas}H_{gas,in} + \dot{m}_{oil}H_{oil,in}\right) - \left(\dot{m}_{gas}H_{gas,out} + \dot{m}_{oil}H_{oil,out}\right)$$
+$$0 = \left(\dot{m}_{gas}h_{gas,in} + \dot{m}_{oil}h_{oil,in}\right) - \left(\dot{m}_{gas}h_{gas,out} + \dot{m}_{oil}h_{oil,out}\right)$$
 
 Grouping each fluid with itself:
 
-$$\dot{m}_{gas}\left(H_{gas,out} - H_{gas,in}\right) + \dot{m}_{oil}\left(H_{oil,out} - H_{oil,in}\right) = 0$$
+$$\dot{m}_{gas}\left(h_{gas,out} - h_{gas,in}\right) + \dot{m}_{oil}\left(h_{oil,out} - h_{oil,in}\right) = 0$$
 
 Writing both enthalpy changes as sensible heat terms:
 
-$$\dot{m}_{gas}\,C_{P,gas}\left(T_{gas,out} - T_{gas,in}\right) + \dot{m}_{oil}\,C_{P,oil}\left(T_{oil,out} - T_{oil,in}\right) = 0$$
+$$\dot{m}_{gas}\,c_{p,gas}\left(T_{gas,out} - T_{gas,in}\right) + \dot{m}_{oil}\,c_{p,oil}\left(T_{oil,out} - T_{oil,in}\right) = 0$$
 
 **4. Solve**
 
-$$\dot{m}_{oil} = \frac{-\dot{m}_{gas}\,C_{P,gas}\left(T_{gas,out} - T_{gas,in}\right)}{C_{P,oil}\left(T_{oil,out} - T_{oil,in}\right)}$$
+$$\dot{m}_{oil} = \frac{-\dot{m}_{gas}\,c_{p,gas}\left(T_{gas,out} - T_{gas,in}\right)}{c_{p,oil}\left(T_{oil,out} - T_{oil,in}\right)}$$
 
 $$\dot{m}_{oil} = \frac{-2.5 \times 1.15 \times \left(150 - 320\right)}{2.30 \times \left(180 - 60\right)} = \frac{488.8}{276} = 1.77\ \text{kg s}^{-1}$$
 
