@@ -3,7 +3,7 @@ title: "Lecture 4: Sensible Heat and Temperature Changes"
 format: revealjs
 ---
 ## What affects Enthalpy ?
-To solve the energy balance, must calculate the enthalpy of the flow streams and system.
+To solve the energy balance, the enthalpy of the flow streams and system must be calculated.
 
 . . .
 
@@ -18,7 +18,7 @@ Enthalpy is affected by:
 :::
 
 ## Sensible heat effects
-Temperature changes are the most common and obvious way to observe that the energy stored in matter has changed.
+Temperature changes normally indicate that the energy stored in matter has changed.
 
 ::: {.incremental}
 - Add heat to a system → its temperature usually rises.
@@ -28,15 +28,15 @@ Temperature changes are the most common and obvious way to observe that the ener
 
 . . .
 
-**sensible heat** is when *only* temperature changes enthalpy
+The term **sensible heat** is used to indicate that enthalpy has changed due to a temperature change.
 
 ## Sensible heat in the energy balance
 Recall the general energy balance:
-$$\frac{d(m_{sys}H_{sys})}{dt} = \sum \dot{m}_{in}H_{in} - \sum \dot{m}_{out}H_{out} + \dot{Q} + \dot{W}$$
+$$\frac{d(m_{sys}h_{sys})}{dt} = \sum \dot{m}_{in}h_{in} - \sum \dot{m}_{out}h_{out} + \dot{Q} + \dot{W}$$
 
 . . .
 
-To solve it, $H$ of each stream and the system is needed.
+To solve it, $h$ of each stream and the system is needed.
 
 
 ## Heat capacity
@@ -45,11 +45,11 @@ How much does the enthalpy change for a given temperature change?
 . . .
 
 The **heat capacity** at constant pressure is defined as:
-$$C_P \equiv \left(\frac{\partial H}{\partial T}\right)_P$$
+$$c_p \equiv \left(\frac{\partial h}{\partial T}\right)_P$$
 
 ::: {.callout-note icon=false}
 ## Key Term
-**Heat capacity** ($C_P$) — the enthalpy change per unit temperature change at constant pressure. Units: J kg$^{-1}$ K$^{-1}$ or J mol$^{-1}$ K$^{-1}$.
+**Heat capacity** ($c_p$) — the enthalpy change per unit temperature change at constant pressure. Units: J kg$^{-1}$ K$^{-1}$ or J mol$^{-1}$ K$^{-1}$.
 :::
 
 ## Enthalpy is (almost) independent of pressure
@@ -58,52 +58,52 @@ Enthalpy depends only very weakly on pressure.
 . . .
 
 Therefore can drop the partial derivative:
-$$C_P = \frac{dH}{dT}$$
+$$c_p \approx \frac{dh}{dT}$$
 
 . . .
 
-For ideal gases, $H^{ig}$ **only** depends on $T$, therefore $C_P^{ig}$ also only depends on $T$ 
+For ideal gases, $h^{ig}$ **only** depends on $T$, therefore $c_p^{ig}$ also only depends on $T$ 
 
 ## Calculating a sensible enthalpy change
-$$\frac{dH}{dT}=C_P$$
+$$\frac{dh}{dT}=c_p$$
 
 . . .
 
-$$dH = C_P dT$$
+$$dh = c_p dT$$
 
 . . .
 
-$$\int_{H_1}^{H_2} dH = \int_{T_1}^{T_2} C_P\,dT$$
+$$\int_{h_1}^{h_2} dh = \int_{T_1}^{T_2} c_p\,dT$$
 
 . . .
 
-$$\Delta H = \int_{T_1}^{T_2} C_P\,dT$$
+$$\Delta h = \int_{T_1}^{T_2} c_p\,dT$$
 
 
-## The simplest case: constant $C_P$
-Assuming $C_P$ is constant over the temperature range:
-$$\Delta H = \int_{T_1}^{T_2} C_P dT = C_P\int_{T_1}^{T_2} dT = C_P(T_2 - T_1)$$
+## The simplest case: constant $c_p$
+Assuming $c_p$ is constant with temperature:
+$$\Delta h = \int_{T_1}^{T_2} c_p dT = c_p\int_{T_1}^{T_2} dT = c_p(T_2 - T_1)$$
 
 . . .
 
 ::: {.callout-important}
 ## Important
-$C_P$ is *never* truly constant with temperature — but assuming so is a good first approximation, especially over small temperature ranges.
+$c_p$ is *never* truly constant with temperature — but assuming so is a good first approximation, especially over small temperature ranges.
 :::
 
 ## Mass or molar basis?
-$C_P$ can have mass or molar basis — make sure it matches the units in the balance equation.
+$c_p$ can have mass or molar basis — make sure it matches the units in the balance equation.
 
 ::: {.incremental}
-- **Mass basis:** $C_P$ in J kg$^{-1}$ K$^{-1}$, used with $m \int C_P dT$
-- **Molar basis:** $C_P$ in J mol$^{-1}$ K$^{-1}$, used with $n\int C_P dT$
+- **Mass basis:** $c_p$ in J kg$^{-1}$ K$^{-1}$, used with $m \int C_P dT$
+- **Molar basis:** $c_p$ in J mol$^{-1}$ K$^{-1}$, used with $n\int C_P dT$
 :::
 
 ## Some common heat capacities
 Values at 25 $^\circ$C:
 
 ::: {style="font-size: 0.75em"}
-| Material | $C_P$ (J g$^{-1}$ K$^{-1}$) | $C_P$ (J mol$^{-1}$ K$^{-1}$) |
+| Material | $c_p$ (J g$^{-1}$ K$^{-1}$) | $c_p$ (J mol$^{-1}$ K$^{-1}$) |
 |---|:---:|:---:|
 | Liquid Water | 4.18 | 75.3 |
 | Water vapour | 2.0 | 36.0 |
@@ -116,20 +116,20 @@ Values at 25 $^\circ$C:
 
 . . .
 
-Rule of thumb: almost any solid has a $C_P \approx 25$ J mol$^{-1}$ K$^{-1}$
+Rule of thumb: almost any solid has a $c_p \approx 25$ J mol$^{-1}$ K$^{-1}$
 
-## $C_P$ is not constant with temperature
+## $c_p$ is not constant with temperature
 In reality, $C_P$ changes as the temperature changes.
 
 ::: {.incremental}
-- For gases, $C_P$ generally *increases* with temperature.
-- Over a wide temperature range, assuming $C_P$ is constant can introduce signficant error.
-- Need equations describing $C_P$ as a **function** of temperature.
+- For gases, $c_p$ generally *increases* with temperature.
+- Over a wide temperature range, assuming $c_p$ is constant can introduce signficant error.
+- Need equations describing $c_p$ as a **function** of temperature.
 :::
 
-## $C_P$ as a function of temperature
+## $c_p$ as a function of temperature
 Heat capacity data is usually tabulated as a polynomial in $T$:
-$$\frac{C_P}{R} = A + BT + CT^2 + DT^{-2}$$
+$$\frac{c_p}{R} = A + BT + CT^2 + DT^{-2}$$
 
 ::: {style="font-size: 0.8em"}
 - $A$, $B$, $C$, $D$ are constants tabulated for each species
@@ -139,41 +139,41 @@ $$\frac{C_P}{R} = A + BT + CT^2 + DT^{-2}$$
 . . .
 
 Another equation is:
-$$C_P = a + bT + cT^2 + dT^3$$
+$$c_p = a + bT + cT^2 + dT^3$$
 Same idea, different constants.
 
-## Integrating a temperature-dependent $C_P$
-Substitute the polynomial into $\Delta H = \int C_P\,dT$ and integrate term by term:
-$$\Delta H = \int_{T_1}^{T_2}\left(a + bT + cT^2\right)dT$$
+## Integrating a temperature-dependent $c_p$
+Substitute the polynomial into $\Delta h = \int c_p\,dT$ and integrate term by term:
+$$\Delta h = \int_{T_1}^{T_2}\left(a + bT + cT^2\right)dT$$
 
 . . .
 
-$$\Delta H = a(T_2 - T_1) + \frac{b}{2}\left(T_2^2 - T_1^2\right) + \frac{c}{3}\left(T_2^3 - T_1^3\right)$$
+$$\Delta h = a(T_2 - T_1) + \frac{b}{2}\left(T_2^2 - T_1^2\right) + \frac{c}{3}\left(T_2^3 - T_1^3\right)$$
 
 This is exact, but a hassle.
 
 ## The integral-weighted mean heat capacity
 The algebra can be "hidden" by defining the integral-weighted **mean** heat capacity:
-$$\langle C_P \rangle = \frac{1}{T_2 - T_1}\int_{T_1}^{T_2} C_P\,dT$$
+$$\langle c_p \rangle = \frac{1}{T_2 - T_1}\int_{T_1}^{T_2} c_p\,dT$$
 
 . . . 
 
-$$\Delta H = \langle C_P \rangle (T_2 - T_1)$$
+$$\Delta h = \langle c_p \rangle (T_2 - T_1)$$
 
 ::: {.callout-note icon=false}
 ## Key Term
-**Mean (integral-weighted) heat capacity** ($\langle C_P \rangle$) — the single constant $C_P$ that gives the correct enthalpy change over a temperature interval.
+**Mean (integral-weighted) heat capacity** ($\langle c_p \rangle$) — the single constant $c_p$ that gives the correct enthalpy change over a temperature interval.
 :::
 
 
 ## Sensible heat and reference states
 To calculate an enthalpy relative to a reference temperature:
-$$H = H_{ref} + \int_{T_{ref}}^{T} C_P dT$$
+$$h = h_{ref} + \int_{T_{ref}}^{T} c_p dT$$
 
 . . .
 
-Setting $H_{ref} = 0$:
-$$H = \int_{T_{ref}}^{T} C_P\,dT = \langle C_P \rangle\,(T - T_{ref})$$
+Setting $h_{ref} = 0$:
+$$h = \int_{T_{ref}}^{T} c_p\,dT = \langle c_p \rangle\,(T - T_{ref})$$
 
 . . .
 
@@ -184,8 +184,8 @@ Use the **same** reference state for every term in the balance
 ::: {.incremental}
 1. Define the system and list assumptions
 2. Write the general balance; delete the terms that vanish
-3. Write each enthalpy as a sensible-heat term, $\int^{T}_{ref} C_P dT$
-4. Decide: constant or temperature-dependent $C_P$ ?
+3. Write each enthalpy as a sensible-heat term, $\int^{T}_{ref} c_p dT$
+4. Decide: constant or temperature-dependent $c_p$ ?
 5. Choose the reference state. This should cancel out eventually
 6. Solve symbolically first, then substitute numbers
 :::
