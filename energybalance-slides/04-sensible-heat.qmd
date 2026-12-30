@@ -45,7 +45,7 @@ How much does the enthalpy change for a given temperature change?
 . . .
 
 The **heat capacity** at constant pressure is defined as:
-$$c_p \equiv \left(\frac{\partial h}{\partial T}\right)_P$$
+$$c_p \equiv \left(\frac{\partial h}{\partial T}\right)_p$$
 
 ::: {.callout-note icon=false}
 ## Key Term
@@ -95,8 +95,8 @@ $c_p$ is *never* truly constant with temperature — but assuming so is a good f
 $c_p$ can have mass or molar basis — make sure it matches the units in the balance equation.
 
 ::: {.incremental}
-- **Mass basis:** $c_p$ in J kg$^{-1}$ K$^{-1}$, used with $m \int C_P dT$
-- **Molar basis:** $c_p$ in J mol$^{-1}$ K$^{-1}$, used with $n\int C_P dT$
+- **Mass basis:** $c_p$ in J kg$^{-1}$ K$^{-1}$, used with $m\int c_p\,dT$
+- **Molar basis:** $c_p$ in J mol$^{-1}$ K$^{-1}$, used with $n\int c_p\,dT$
 :::
 
 ## Some common heat capacities
@@ -119,11 +119,11 @@ Values at 25 $^\circ$C:
 Rule of thumb: almost any solid has a $c_p \approx 25$ J mol$^{-1}$ K$^{-1}$
 
 ## $c_p$ is not constant with temperature
-In reality, $C_P$ changes as the temperature changes.
+In reality, $c_p$ changes as the temperature changes.
 
 ::: {.incremental}
 - For gases, $c_p$ generally *increases* with temperature.
-- Over a wide temperature range, assuming $c_p$ is constant can introduce signficant error.
+- Over a wide temperature range, assuming $c_p$ is constant can introduce significant error.
 - Need equations describing $c_p$ as a **function** of temperature.
 :::
 

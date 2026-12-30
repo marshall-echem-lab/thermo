@@ -5,7 +5,7 @@ Sucrose (table sugar, $\mathrm{C_{12}H_{22}O_{11}}$) is the most common dietary 
 The following data are provided:
 
 +-----------------------------------+--------------------------+--------------------------------+------------------------+
-| Species                           | Enthalpy of formation    | Heat capacity,                 | Molecular weight       |
+| Species                           | Enthalpy of formation    | Heat capacity                  | Molecular weight       |
 |                                   |                          |                                |                        |
 |                                   | $\mathrm{kJ\,mol^{-1}}$  | $\mathrm{J\,mol^{-1}\,K^{-1}}$ | $\mathrm{g\,mol^{-1}}$ |
 +===================================+==========================+================================+========================+
@@ -22,9 +22,9 @@ The following data are provided:
 
 
 +--------------+-------------+--------------------------------+
-|  Component   | Mass        | Heat capacity                  | 
-|              |             |                                |    
-|              |$\mathrm{kg}$| $\mathrm{kJ kg^{-1}K^{-1}}$    |
+| Component    | Mass        | Heat capacity                  |
+|              |             |                                |
+|              |$\mathrm{kg}$| $\mathrm{kJ\,kg^{-1}\,K^{-1}}$ |
 +==============+=============+================================+
 | Steel bomb   | 0.5         | 0.49                           |
 +--------------+-------------+--------------------------------+
@@ -35,7 +35,7 @@ The bomb is charged with 5$\times$ the stoichiometric quantity of oxygen. Mass o
 
 **(a)** Write the balanced combustion reaction for sucrose.
 
-**(b)** Calculate the enthalpy of reaction ($\Delta H^\circ_{rxn}$) at 298.15 K with $\mathrm{H_2O}$(g) as the product.
+**(b)** Calculate the enthalpy of reaction ($\Delta h^\circ_{rxn}$) at 298.15 K with $\mathrm{H_2O}$(g) as the product.
 
 **(c)** Starting from the general energy balance, write down and simplify the energy balance that describes what happens inside the bomb calorimeter from ignition until the system reaches its final temperature.
 
@@ -49,20 +49,20 @@ The bomb is charged with 5$\times$ the stoichiometric quantity of oxygen. Mass o
 
 **(a) Balanced combustion reaction**
 
-$$\text{C}_{12}\text{H}_{22}\text{O}_{11} + 12\,\text{O}_2 \rightarrow 12\,\text{CO}_2 + 11\,\text{H}_2\text{O}$$
+$$\mathrm{C_{12}H_{22}O_{11}} + 12\,\mathrm{O_2} \rightarrow 12\,\mathrm{CO_2} + 11\,\mathrm{H_2O}$$
 
 **(b) Enthalpy of reaction at 298.15 K, with $\mathrm{H_2O}$(g) as product**
 
 $$
 \begin{aligned}
-\Delta H^\circ_{rxn} & = \sum \nu_j\,\Delta H^\circ_{f,j} \\
+\Delta h^\circ_{rxn} & = \sum \nu_j\,\Delta h^\circ_{f,j} \\
                 & = 12(-393.5) + 11(-241.8) - (-2222) - 0 \\
                 & = -5159.8\ \text{kJ/mol}
 \end{aligned}
 $$
 
 
-$$\Delta H^\circ_{rxn} \approx -5160\ \text{kJ/mol} \quad \text{(strongly exothermic)}$$
+$$\Delta h^\circ_{rxn} \approx -5160\ \text{kJ/mol} \quad \text{(strongly exothermic)}$$
 
 Note: This is the value per mole of sucrose reacted.
 
@@ -71,35 +71,49 @@ Note: This is the value per mole of sucrose reacted.
 Assumptions and simplifications:
 
 - Perfectly insulated outer container $\Rightarrow \dot{Q} = 0$.
-- Sealed vessel, no flow in or out $\Rightarrow$ all $\dot{m}H$ terms are zero.
+- Sealed vessel, no flow in or out $\Rightarrow$ all $\dot{m}h$ terms are zero.
 - No work is done $\Rightarrow \dot{W} = 0$.
+- All the water formed stays as vapour, to match part (b). In a real bomb most of it would condense, releasing more heat and giving a final temperature of about 336 K.
 - Integrating the balance from ignition to final equilibrium $\Rightarrow \Delta H_{sys} = 0$ over the process.
 
 Starting from the general energy balance:
 
-$$\frac{d(m_{sys}H_{sys})}{dt} =\sum \dot{m}_{in}H_{in} - \sum \dot{m}_{out}H_{out}  + \dot{Q} + \dot{W}$$
+$$\frac{d(m_{sys}h_{sys})}{dt} = \sum \dot{m}_{in}h_{in} - \sum \dot{m}_{out}h_{out} + \dot{Q} + \dot{W}$$
 
 with the flow terms and $\dot{Q}$, $\dot{W}$ all zero, so:
-$$\frac{d(m_{sys}H_{sys})}{dt}=0$$
-$$ d(m_{sys}H_{sys}) = 0\,dt$$
-$$ \int^f_i d(m_{sys}H_{sys}) = 0 $$
-$$ m_{sys}\int^f_i dH_{sys} = 0 $$
-$$ m_{sys}\,\Delta H_{sys} = 0 $$
-$$ \Delta H_{sys} = 0 $$
+
+$$\frac{d(m_{sys}h_{sys})}{dt} = 0$$
+
+The vessel is sealed, so $m_{sys}$ is constant and comes outside the integral:
+
+$$
+\begin{aligned}
+d(m_{sys}h_{sys}) & = 0\,dt \\
+\int^f_i d(m_{sys}h_{sys}) & = 0 \\
+m_{sys}\int^f_i dh_{sys} & = 0 \\
+m_{sys}\,\Delta h_{sys} & = 0
+\end{aligned}
+$$
+
+The total enthalpy change of the system is therefore:
+
+$$\Delta H_{sys} = m_{sys}\,\Delta h_{sys} = 0$$
 
 Following a reaction-then-heat path (react at 298.15 K, then bring everything to $T_f$), this becomes:
 
-$$\Delta H_{sys} = n_{surcose}\,\Delta H_{rxn,298.15} + \sum n_j\,C_{P,j}\,(T_f - T_i) + \sum m_k\,C_{P,k}\,(T_f - T_i) = 0$$
+$$\Delta H_{sys} = n_{sucrose}\,\Delta h^\circ_{rxn} + \sum n_j\,c_{p,j}\,(T_f - T_i) + \sum m_k\,c_{p,k}\,(T_f - T_i) = 0$$
 
 where the first sum runs over the gas-phase species in the bomb (combustion products plus excess $\mathrm{O_2}$), and the second sum runs over the steel bomb and the water bath.
 
 **(d) Final temperature**
+
 To calculate the final temperature, solve:
 
-$$n_{surcose}\,\Delta H_{rxn,298.15} + \sum n_j\,C_{P,j}\,(T_f - T_i) + \sum m_k\,C_{P,k}\,(T_f - T_i) = 0$$
-rearranging gives:
-$$T_f = \frac{- n_{surcose}\,\Delta H_{rxn,298.15}}{\sum n_j\,C_{P,j} + \sum m_k\,C_{P,k}} + T_i$$
+$$n_{sucrose}\,\Delta h^\circ_{rxn} + \sum n_j\,c_{p,j}\,(T_f - T_i) + \sum m_k\,c_{p,k}\,(T_f - T_i) = 0$$
 
+Rearranging gives:
+
+$$T_f = \frac{- n_{sucrose}\,\Delta h^\circ_{rxn}}{\sum n_j\,c_{p,j} + \sum m_k\,c_{p,k}} + T_i$$
 
 Moles of sucrose:
 $$n_{sucrose} = \frac{20}{342} = 0.05848\ \text{mol}$$
@@ -110,13 +124,13 @@ Products formed: $\mathrm{CO_2}$ $= 0.7018$ mol; $\mathrm{H_2O}$(g) $= 11 \times
 
 "Heat" released by the reaction:
 
-$$n_{sucrose} \times \Delta H^\circ_{rxn} = 0.05848 \times  -5159.8 = - 301.745 \ \text{kJ}$$
+$$n_{sucrose} \times \Delta h^\circ_{rxn} = 0.05848 \times (-5159.8) = -301.7\ \text{kJ}$$
 
 {{< pagebreak >}}
 
 Heat capacity contributions of everything that must be warmed from 298.15 K to $T_f$:
 
-| Component | $\hb{n}$ or $\hb{m}$ | $\hb{C_P}$ | $\hb{nC_P}$ or $\hb{mC_P}$ (kJ/K) |
+| Component | $\hb{n}$ or $\hb{m}$ | $\hb{c_p}$ | $\hb{n\,c_p}$ or $\hb{m\,c_p}$ (kJ/K) |
 |---|---|---|---|
 | $\mathrm{CO_2}$ (g) | 0.7018 mol | 0.0371 kJ mol$^{-1}$ K$^{-1}$ | 0.026 |
 | $\mathrm{H_2O}$ (g) | 0.6433 mol | 0.0336 kJ mol$^{-1}$ K$^{-1}$ | 0.022 |
@@ -125,12 +139,12 @@ Heat capacity contributions of everything that must be warmed from 298.15 K to $
 | Water bath | 2.0 kg | 4.18 kJ kg$^{-1}$ K$^{-1}$ | 8.360 |
 | **Total** | | | **8.735** |
 
-The gas-phase heat capacity contribution ($0.130$ kJ/K) is only about 1.5% of the total, so it is reasonable to neglect it, simplifying the total to $\sum m_k C_{P,k} = 8.605$ kJ/K (steel bomb + water bath only). Using the full total of 8.735 kJ/K:
+The gas-phase heat capacity contribution ($0.130$ kJ/K) is only about 1.5% of the total, so it would be reasonable to neglect it and use $\sum m_k\,c_{p,k} = 8.605$ kJ/K (steel bomb and water bath only). Here the full total of 8.735 kJ/K is used:
 
 $$
 \begin{aligned}
-\Delta T & = \frac{- n_{surcose}\,\Delta H_{rxn,298.15}}{\sum(n_jC_{P,j} + m_kC_{P,k})}\\
-        & = \frac{301.745}{8.735} = 34.54\ \text{K}
+\Delta T & = \frac{- n_{sucrose}\,\Delta h^\circ_{rxn}}{\sum n_j\,c_{p,j} + \sum m_k\,c_{p,k}}\\
+        & = \frac{301.7}{8.735} = 34.54\ \text{K}
 \end{aligned}
 $$
 
@@ -141,6 +155,7 @@ T_f & = 298.15 + 34.54 \\
 \end{aligned}
 $$
 
+**Note:** The bomb has a fixed volume, so strictly the balance should use internal energy ($U$) instead of enthalpy ($H$). Here that changes the final temperature by only about 0.3 K, so enthalpy is a good approximation.
 
 :::
 
