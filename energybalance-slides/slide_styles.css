@@ -35,3 +35,8 @@
 @media print {
   .reveal .scroll-hint { display: none; }
 }
+
+/* Keep maths the same size as the surrounding text */
+.reveal mjx-container {
+  font-size: 100% !important;
+}
