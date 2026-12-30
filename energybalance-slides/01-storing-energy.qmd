@@ -109,10 +109,10 @@ State properties are either intensive or extensive.
 State properties include:
 
 - density (or specific volume or molar volume), $\rho$ (or $v$)
-- pressure, $P$
+- pressure, $p$
 - temperature, $T$
 - energy
-- entropy, $S$
+- entropy, $s$
 - composition, $x_i$ (mole fraction of component $i$)
 
 ## Gibbs Phase Rule
