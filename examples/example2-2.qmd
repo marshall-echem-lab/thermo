@@ -1,0 +1,76 @@
+## Example 2.2: Energy accumulation {.unnumbered .scrollable}
+
+A tank contains 500 L of toluene at 80 $^\circ$C. The tank is cooled to 50 $^\circ$C before half the toluene is withdrawn. The energy of the toluene scales with temperature by approximately 155 J/(mol K) (this is the heat capacity). Calculate the energy accumulated in the tank relative to its initial state, taking the energy of toluene as zero at 80 $^\circ$C. The density of toluene is 0.867 kg/L and the molar mass is 92.14 g/mol.
+
+::: {.content-visible unless-format="revealjs"}
+
+::: {.callout-note icon=false collapse="true" title="Solution"}
+
+The key is to realise that the energy accumulated in the tank is the difference between the final and initial energy of the toluene in the tank:
+
+$$\Delta E_{total} = E_{final} - E_{initial}$$
+
+The energy of toluene is taken as zero at 80 $^\circ$C, so $E_{initial} = 0$.
+
+First calculate the number of moles of toluene initially in the tank:
+
+$$
+\begin{aligned}
+n & = \frac{m}{MW} \\
+  & = \frac{500\ \text{L} \cdot 0.867\ \text{kg/L}}{92.14\ \text{g/mol} \cdot \frac{1\ \text{kg}}{1000\ \text{g}}} \\
+  & = 4704.8\ \text{mol}
+\end{aligned}
+$$
+
+where:
+
+- $m$ is the mass of toluene (kg)
+- $MW$ is the molar mass of toluene (kg/mol)
+
+**Step 1: cool all of the toluene from 80 $^\circ$C to 50 $^\circ$C**
+
+$$
+\begin{aligned}
+\Delta E_{cool} & = n \cdot c_p \cdot \Delta T \\
+                & = 4704.8\ \text{mol} \cdot 155\ \text{J/(mol K)} \cdot (50 - 80)\ \text{K} \\
+                & = -21.88 \times 10^6\ \text{J}
+\end{aligned}
+$$
+
+where:
+
+- $\Delta E_{cool}$ is the change in energy due to cooling (J)
+- $n$ is the number of moles of toluene (mol)
+- $c_p$ is the heat capacity (J/(mol K))
+- $\Delta T$ is the change in temperature (K)
+
+**Step 2: withdraw half of the toluene**
+
+The toluene in the tank now has an energy of $-21.88 \times 10^6$ J. The half that is withdrawn takes half of this energy with it:
+
+$$
+\begin{aligned}
+\Delta E_{withdrawal} & = -\frac{1}{2} \cdot \Delta E_{cool} \\
+                      & = +10.94 \times 10^6\ \text{J}
+\end{aligned}
+$$
+
+This is positive because the toluene leaving has a negative energy relative to toluene at 80 $^\circ$C.
+
+**Total**
+
+$$
+\begin{aligned}
+\Delta E_{total} & = \Delta E_{cool} + \Delta E_{withdrawal} \\
+                 & = -21.88 \times 10^6 + 10.94 \times 10^6 \\
+                 & = -10.94 \times 10^6\ \text{J} = -10.94\ \text{MJ}
+\end{aligned}
+$$
+
+**Check:** the tank ends with half the toluene at 50 $^\circ$C, so $E_{final} = \frac{n}{2} \cdot c_p \cdot (50 - 80) = -10.94$ MJ, which is the same.
+
+The amount of toluene in the tank changes, so this answer depends on where the energy of toluene is set to zero. That is why the question has to state it. The energy change from cooling alone does not depend on this choice.
+
+:::
+
+:::

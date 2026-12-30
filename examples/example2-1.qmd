@@ -1,63 +1,84 @@
-## Example 2.1: Energy accumulation {.unnumbered .scrollable}
+## Example 2.1: Do the units match? {.unnumbered .scrollable}
 
-A tank contains 500 L of toluene at 80 $^\circ$C. The tank is cooled to 50 $^\circ$C before half the toluene is withdrawn. The energy of the toluene scales with temperature by approximately 155 J/molK (this is the heat capacity). Calculate the energy accumulated in the tank relative to its initial state. The density of toluene is 0.867 kg/L and the molar mass is 92.14 g/mol.
+Can we add $E_k$, $E_p$ and $U$? Only if the units are the same.
+
+::: {.fragment}
+**Kinetic energy**, $E_k = \frac{1}{2}m\mathbf{v}^2$
+
+$$\text{kg} \cdot (\text{m s}^{-1})^2 = \text{kg m}^2\ \text{s}^{-2} = \text{J}$$
+:::
+
+::: {.fragment}
+**Potential energy**, $E_p = mgz$
+
+$$\text{kg} \cdot \text{m s}^{-2} \cdot \text{m} = \text{kg m}^2\ \text{s}^{-2} = \text{J}$$
+:::
+
+::: {.fragment}
+**Internal energy**, $U = mu$
+
+$$\text{kg} \cdot \text{J kg}^{-1} = \text{J}$$
+:::
+
+::: {.fragment}
+All are in J, so $E = U + E_k + E_p$ is **dimensionally consistent**.
+:::
+
+## Example 2.1: A new equation {.unnumbered .scrollable}
+
+You have not met this equation yet:
+
+$$h = u + pv$$
+
+where $u$ is in J/kg, $p$ is in Pa and $v$ is the specific volume in m$^3$/kg.
+
+Can $pv$ be added to $u$? What are the units of $h$?
+
+*Hint: 1 Pa = 1 N m$^{-2}$ and 1 J = 1 N m*
 
 ::: {.content-visible unless-format="revealjs"}
 
 ::: {.callout-note icon=false collapse="true" title="Solution"}
 
-Firstly the key is to realise that the energy accumulated in the tank is the difference between the initial and final energy of the toluene in the tank. The energy of the toluene scales with temperature by approximately 155 J/molK, so we can calculate the energy change as:
-$$\Delta E_{cool} = n \cdot c_p \cdot \Delta T$$
-
-where:
-
-- $\Delta E_{cool}$ is the change in energy due to cooling (J)
-- $n$ is the number of moles of toluene
-- $c_p$ is the heat capacity (J/molK)
-- $\Delta T$ is the change in temperature (K)
-
-
-
-First calculate the number of moles of toluene in the tank:
-
 $$
 \begin{aligned}
-n & = \frac{m}{MW} \\
-   & = \frac{500\ \text{L} \cdot 0.867\ \text{kg/L}}{92.14\ \text{g/mol} \cdot \frac{1\ \text{kg}}{1000\ \text{g}}}\\
-   & = 4705.6\ \text{mol}
+p\,v & = \frac{\text{N}}{\text{m}^2} \cdot \frac{\text{m}^3}{\text{kg}} \\
+     & = \frac{\text{N m}}{\text{kg}} \\
+     & = \frac{\text{J}}{\text{kg}}
 \end{aligned}
 $$
 
-where:
+Yes. Pressure multiplied by specific volume is an energy per kg, so it can be added to $u$, and $h$ is also in J/kg.
 
-- $m$ is the mass of toluene (kg)
-- $MW$ is the molar mass of toluene (kg/mol)
+This new property $h$ is the specific enthalpy, which is introduced in Lecture 3.
 
+:::
 
-Now calculate the change in energy during the cooling of the toluene from 80 $^\circ$C to 50 $^\circ$C:
+:::
 
-$$
-\begin{aligned}
-\Delta E_{cool} & = n \cdot c_p \cdot \Delta T 
-                & = 4705.6\ \text{mol} \cdot 155\ \text{J/molK} \cdot (50 - 80)\ \text{K}\\
-                & = -22,340,000\ \text{J}
-\end{aligned}
-$$
+## Example 2.1: Spot the broken equation {.unnumbered .scrollable}
 
+Use the units to decide which of these equations cannot be correct.
 
-Now calculate the change in energy during the withdrawal of half the toluene from the tank. This is simply half the energy of the toluene remaining in the tank after cooling. But we need add this to the energy change from cooling to get the total energy change in the tank:
+1. $\dot{W} = \dot{m}gz + \frac{1}{2}m\mathbf{v}^2$
+2. $h = u + p$
+3. $E = mu + mgz + \frac{1}{2}m\mathbf{v}^2$
+4. $E_k = m\mathbf{v}^2$
 
-$$\Delta E_{withdrawal} = \frac{1}{2} \cdot \Delta E_{cool}$$
+::: {.fragment}
+If an equation passes the units check, does that mean it is correct?
+:::
 
-$$
-\begin{aligned}
-\Delta E_{total} & = \Delta E_{cool} + \Delta E_{withdrawal} \\
-                 & = -22,340,000 + \frac{1}{2} (-22,340,000)\\
-                & = -33,510,000\ \text{J}
-\end{aligned}
-$$
+::: {.content-visible unless-format="revealjs"}
 
-This is relative to the initial state of the toluene in the tank. The negative sign indicates that energy has been lost from the tank.
+::: {.callout-note icon=false collapse="true" title="Solution"}
+
+1. **Cannot be correct.** $\dot{W}$ and $\dot{m}gz$ are in W (J/s), but $\frac{1}{2}m\mathbf{v}^2$ is in J. The last term needs a mass flow rate, $\dot{m}$, instead of a mass, $m$.
+2. **Cannot be correct.** $u$ is in J/kg, but $p$ is in Pa, which is J/m$^3$. The specific volume is missing: $h = u + pv$.
+3. **Passes.** Every term is in J.
+4. **Passes, but is still wrong.** The units are J on both sides, but the factor of $\frac{1}{2}$ is missing. Pure numbers have no units, so a units check cannot find this error.
+
+A units check can prove that an equation is wrong, but it cannot prove that it is right.
 
 :::
 
