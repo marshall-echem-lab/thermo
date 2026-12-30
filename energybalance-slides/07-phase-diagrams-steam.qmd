@@ -8,7 +8,7 @@ Enthalpy depends on the phase of a substance, not just its temperature and press
 
 ::: {.incremental}
 - Recall: temperature, pressure, **phase**, solutions and reactions all change enthalpy.
-- Water (and steam) is the workhorse fluid for energy balances.
+- Water (and steam) is often used to transfer energy in chemical engineering applications.
 - To find $H$ we need to know *what phase* we are in — and when it changes.
 :::
 
