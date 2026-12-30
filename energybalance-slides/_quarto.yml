@@ -26,24 +26,24 @@ website:
         href: 08-latent-heat.qmd
       - text: "Lecture 9: Combining Sensible and Latent Heat Effects"
         href: 09-sensible-latent-heat-combined.qmd
-      - text: "Lecture 10: Reactions and the Energy Balance"
-        href: 10-reactions-intro.qmd
-      - text: "Lecture 11: Enthalpy of Reactions"
-        href: 11-enthalpy-of-reaction.qmd
-      - text: "Lecture 12: Enthalpy of Reactions vs Temperature and Pressure"
-        href: 12-enthalpy-of-reaction-temperature.qmd
-      - text: "Lecture 13: Energy Balances and Reactors - part 1"
-        href: 13-energy-balance-reactors.qmd
-      - text: "Lecture 14: Energy Balances and Reactors - part 2"
-        href: 14-energy-balance-reactors-2.qmd
-      - text: "Lecture 15: Energy Balances and Reactors - part 3"
-        href: 15-energy-balance-reactors-3.qmd
-      - text: "Lecture 16: Heat of Solution - part 1"
-        href: 16-solution-heat-1.qmd
-      - text: "Lecture 17: Heat of Solution - part 2"
-        href: 17-solution-heat-2.qmd
-      - text: "Lecture 18: Heat of Solution - part 3"
-        href: 18-solution-heat-3.qmd
+      - text: "Lecture 10: Air-Water Mixtures and Humidity"
+        href: 10-humid-air.qmd
+      - text: "Lecture 11: Psychrometric Charts"
+        href: 11-psychrometric-charts.qmd
+      - text: "Lecture 12: Reactions and the Energy Balance"
+        href: 12-reactions-intro.qmd
+      - text: "Lecture 13: Enthalpy of Reactions"
+        href: 13-enthalpy-of-reaction.qmd
+      - text: "Lecture 14: Enthalpy of Reactions vs Temperature and Pressure"
+        href: 14-enthalpy-of-reaction-temperature.qmd
+      - text: "Lecture 15: Energy Balances and Reactors - part 1"
+        href: 15-energy-balance-reactors.qmd
+      - text: "Lecture 16: Energy Balances and Reactors - part 2"
+        href: 16-energy-balance-reactors-2.qmd
+      - text: "Lecture 17: Energy Balances and Reactors - part 3"
+        href: 17-energy-balance-reactors-3.qmd
+      - text: "Lecture 18: Heat of Solution"
+        href: 18-solution-heat.qmd
       - text: "Nomenclature and Units"
         href: 00-nomenclature-units.qmd
 
