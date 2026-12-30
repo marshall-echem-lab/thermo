@@ -63,22 +63,27 @@ $$H = U + pV$$
 ## Intensive vs Extensive Properties
 Many properties can be **Intensive** or **Extensive**
 
-Intensive versions typically have units with kg or mol in the denominator
+::: {.incremental}
+- Intensive versions typically have units with kg or mol in the denominator
+- Intensive properties describe the state of a system or substance without specific the size of the system or the amount of substance
+- Extensive values contain info about the total size of the system
+:::
 
-. . .
-
-Intensive properties describe the state of a system or substance without specific the size of the system or the amount of substance
-
-. . .
-
-Extensive values contain info about the total size of the system
 
 ## Intensive vs Extensive Properties
-Enthalpy can be extensive ($H$ - units J) or intensive ($h$ - units J/mol or J/kg)
+Enthalpy can be:
 
+- extensive ($H$ - units J) or;
+- intensive ($h$ - units J/mol or J/kg)
+
+$$H = U + pV$$
+$$h = u +pv$$
 . . .
 
-Volume can be extensive ($V$ - units m$^3$) or intensive ($v$ - units m$^3$/mol or m$^3$/kg)
+Volume can be:
+
+- extensive ($V$ - units m$^3$) or;
+- intensive ($v$ - units m$^3$/mol or m$^3$/kg)
 
 . . .
 
