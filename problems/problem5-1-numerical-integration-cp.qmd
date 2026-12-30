@@ -1,0 +1,217 @@
+## Problem 5.1: Numerical integration of $c_p$ in Python {.unnumbered .scrollable}
+
+Carbon dioxide is heated from 300 K to 1200 K. From the NIST Chemistry WebBook, for 298 to 1200 K:
+
+::: {style="font-size: 0.8em"}
+$$c_p^\circ = A + Bt + Ct^2 + Dt^3 + \frac{E}{t^2} \qquad t = \frac{T}{1000}$$
+
+| $A$ | $B$ | $C$ | $D$ | $E$ |
+|:---:|:---:|:---:|:---:|:---:|
+| 24.99735 | 55.18696 | $-33.69137$ | 7.948387 | $-0.136638$ |
+:::
+
+with $c_p^\circ$ in J mol$^{-1}$ K$^{-1}$. Write Python code to find $\Delta h = \int c_p^\circ\,dT$.
+
+**(a)** Plot $c_p^\circ$ against $T$. Which part of the plot is $\Delta h$?
+
+**(b)** Split the temperature range into 5 equal steps. Estimate $\Delta h$ using the **rectangular rule**, with the height of each rectangle taken from its left side.
+
+**(c)** Repeat using the **trapezoidal rule**.
+
+**(d)** Repeat using the inbuilt function `scipy.integrate.quad`.
+
+**(e)** Draw the rectangles and trapezoids on your plot. Use the drawing to explain the sign of each error.
+
+**(f)** Integrate the equation by hand to get the exact answer. How many steps does each rule need to be within 0.1%?
+
+**(g)** Calculate $\langle c_p \rangle$ and add it to your plot.
+
+{{< pagebreak >}}
+
+::: {.content-visible when-meta="show-solutions"}
+
+::: {.callout-note icon=false collapse="true" title="Solution"}
+
+The code below runs when this page is built, so the numbers and figures come directly from it. Copy it and change the species, the temperatures or the number of steps.
+
+**(a) Plot $c_p^\circ$ against $T$**
+
+```{python}
+#| echo: true
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy.integrate import quad
+
+# NIST Shomate coefficients for CO2 gas, 298 to 1200 K
+A, B, C, D, E = 24.99735, 55.18696, -33.69137, 7.948387, -0.136638
+
+def cp(T):
+    """Heat capacity of CO2 in J/(mol K). T in K."""
+    t = T / 1000
+    return A + B*t + C*t**2 + D*t**3 + E/t**2
+
+T1, T2 = 300, 1200    # K
+
+# Many points, for a smooth curve
+T_plot = np.linspace(T1, T2, 200)
+
+plt.figure(figsize=(6, 4))
+plt.plot(T_plot, cp(T_plot), color="black")
+plt.fill_between(T_plot, cp(T_plot), color="#3399FF", alpha=0.35)
+plt.xlabel("Temperature / K")
+plt.ylabel(r"$c_p$ / J mol$^{-1}$ K$^{-1}$")
+plt.ylim(0, 65)
+plt.show()
+```
+
+$\Delta h$ is the shaded area. Integrating means finding that area, and each method below is a different way of measuring it.
+
+**(b) Rectangular rule**
+
+Each step has a width $\Delta T$. The area of one rectangle is height $\times$ width $= c_p^\circ(T_i)\,\Delta T$, and the total is the sum:
+
+$$\Delta h \approx \sum_{i=0}^{N-1} c_p^\circ(T_i)\,\Delta T$$
+
+```{python}
+#| echo: true
+def rectangular(f, a, b, N):
+    x = np.linspace(a, b, N + 1)   # N steps have N + 1 edges
+    dx = (b - a) / N
+    total = 0
+    for i in range(N):
+        height = f(x[i])           # left side
+        total = total + height * dx
+    return total
+
+dh_rect = rectangular(cp, T1, T2, 5)
+print(f"Rectangular rule, 5 steps: {dh_rect:.0f} J/mol")
+```
+
+**(c) Trapezoidal rule**
+
+The flat top is replaced by a sloping line joining the two sides, so the height becomes the average of the two sides:
+
+$$\Delta h \approx \sum_{i=0}^{N-1} \frac{c_p^\circ(T_i) + c_p^\circ(T_{i+1})}{2}\,\Delta T$$
+
+```{python}
+#| echo: true
+def trapezoidal(f, a, b, N):
+    x = np.linspace(a, b, N + 1)
+    dx = (b - a) / N
+    total = 0
+    for i in range(N):
+        height = (f(x[i]) + f(x[i + 1])) / 2   # average
+        total = total + height * dx
+    return total
+
+dh_trap = trapezoidal(cp, T1, T2, 5)
+print(f"Trapezoidal rule, 5 steps: {dh_trap:.0f} J/mol")
+```
+
+**(d) Inbuilt function**
+
+```{python}
+#| echo: true
+dh_quad, error_estimate = quad(cp, T1, T2)
+print(f"scipy quad: {dh_quad:.0f} J/mol")
+```
+
+`quad` also adds up weighted values of $c_p^\circ$, but it chooses where to evaluate the function and keeps refining until its own error estimate is very small.
+
+**(e) What the methods are doing**
+
+```{python}
+#| echo: true
+N = 5
+edges = np.linspace(T1, T2, N + 1)
+dT = (T2 - T1) / N
+
+fig, axes = plt.subplots(1, 3, figsize=(10, 3.6), sharey=True)
+
+axes[0].bar(edges[:-1], cp(edges[:-1]), width=dT, align="edge",
+            color="#3399FF", alpha=0.35, edgecolor="black")
+axes[0].set_title(f"Rectangular\n{dh_rect:.0f} J/mol")
+
+for i in range(N):
+    axes[1].fill_between(edges[i:i + 2], cp(edges[i:i + 2]),
+                         color="#3399FF", alpha=0.35,
+                         edgecolor="black")
+axes[1].set_title(f"Trapezoidal\n{dh_trap:.0f} J/mol")
+
+axes[2].fill_between(T_plot, cp(T_plot),
+                     color="#3399FF", alpha=0.35)
+axes[2].set_title(f"scipy quad\n{dh_quad:.0f} J/mol")
+
+for ax in axes:
+    ax.plot(T_plot, cp(T_plot), color="red")
+    ax.set_xlabel("Temperature / K")
+axes[0].set_ylabel(r"$c_p$ / J mol$^{-1}$ K$^{-1}$")
+axes[0].set_ylim(0, 65)
+plt.tight_layout()
+plt.show()
+```
+
+- **Rectangular rule:** $c_p^\circ$ increases with $T$, so the left side is the lowest point of each step. Every rectangle misses the area between its flat top and the curve, so the answer is too **low**.
+- **Trapezoidal rule:** the sloping tops follow the curve closely. The curve bends downwards, so each straight line sits just below it, and the answer is slightly too **low**.
+
+Using the right side of each step instead would make the rectangular answer too high. A curve that bends upwards would make the trapezoidal answer too high.
+
+**(f) Exact answer and number of steps**
+
+$$\Delta h = 1000\left[At + \frac{B}{2}t^2 + \frac{C}{3}t^3 + \frac{D}{4}t^4 - \frac{E}{t}\right]_{0.3}^{1.2} = 44\,409\ \text{J mol}^{-1}$$
+
+```{python}
+#| echo: true
+def integral(T):
+    t = T / 1000
+    return 1000 * (A*t + B*t**2/2 + C*t**3/3 + D*t**4/4 - E/t)
+
+dh_exact = integral(T2) - integral(T1)
+print(f"Exact: {dh_exact:.0f} J/mol\n")
+
+print("Steps   Rectangular error   Trapezoidal error")
+for N in [1, 5, 10, 50, 100, 500]:
+    dh_r = rectangular(cp, T1, T2, N)
+    dh_t = trapezoidal(cp, T1, T2, N)
+    e_rect = 100 * (dh_r - dh_exact) / dh_exact
+    e_trap = 100 * (dh_t - dh_exact) / dh_exact
+    print(f"{N:5d}   {e_rect:15.3f} %   {e_trap:15.4f} %")
+
+print("\nSteps needed to be within 0.1 %")
+for rule in [rectangular, trapezoidal]:
+    N = 1
+    while abs(rule(cp, T1, T2, N) - dh_exact) / dh_exact > 0.001:
+        N = N + 1
+    print(f"{rule.__name__}: {N}")
+```
+
+Using 10 times more steps makes the rectangular error about 10 times smaller, but the trapezoidal error about 100 times smaller.
+
+The row for 1 step is worth a second look. One rectangle with its height taken at $T_1$ is the same as assuming $c_p$ is constant at its 300 K value. The error is about $-25$%.
+
+**(g) Mean heat capacity**
+
+$$\langle c_p \rangle = \frac{\Delta h}{T_2 - T_1} = \frac{44\,409}{900} = 49.3\ \text{J mol}^{-1}\ \text{K}^{-1}$$
+
+```{python}
+#| echo: true
+cp_mean = dh_exact / (T2 - T1)
+
+plt.figure(figsize=(6, 4))
+plt.plot(T_plot, cp(T_plot), color="black", label=r"$c_p(T)$")
+plt.fill_between(T_plot, cp_mean, color="#3399FF", alpha=0.35)
+plt.axhline(cp_mean, color="red", linestyle="--",
+            label=rf"$\langle c_p \rangle$ = {cp_mean:.1f}")
+plt.xlabel("Temperature / K")
+plt.ylabel(r"$c_p$ / J mol$^{-1}$ K$^{-1}$")
+plt.xlim(T1, T2)
+plt.ylim(0, 65)
+plt.legend(loc="lower right")
+plt.show()
+```
+
+$\langle c_p \rangle$ is the height of the **one** rectangle that has exactly the right area. The simple average of the two end values is $(37.2 + 56.3)/2 = 46.8$ J mol$^{-1}$ K$^{-1}$, which is 5% too low because $c_p$ of carbon dioxide is not linear in $T$. This is the trapezoidal rule with one step.
+
+:::
+
+:::

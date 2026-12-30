@@ -1,30 +1,81 @@
-## Example 5.2: Avoiding a reference state
+## Example 5.2: Mean heat capacity and preheating methane {.unnumbered .scrollable}
 
-Repeat the heat calculation of Example 5.1 without a reference state
+Methane flowing at 10 mol s$^{-1}$ is preheated from 25 $^\circ$C to 500 $^\circ$C at steady state.
+
+Use the Shomate coefficients from Example 5.1 to calculate:
+
+**(a)** the integral-weighted mean heat capacity, $\langle c_p \rangle$, between 25 and 500 $^\circ$C
+
+**(b)** the rate of heat transfer required
+
+**(c)** the error in **(b)** if $c_p$ is assumed constant at its 25 $^\circ$C value
 
 ::: {.content-visible unless-format="revealjs"}
+
 ::: {.callout-note icon=false collapse="true" title="Solution"}
 
-The balance is unchanged from Example 5.1:
+**(a) Mean heat capacity**
 
-$$\dot{Q} = \dot{m}\left(H_{out} - H_{in}\right)$$
+$$\langle c_p \rangle = \frac{1}{T_2 - T_1}\int_{T_1}^{T_2} c_p^\circ\,dT$$
 
-As $H_{out}-H_{in}$ is just a sensible heat change:
+Integrate the Shomate equation. As $dT = 1000\,dt$:
 
-$$H_{out}-H_{in} = \Delta H = \int^T_{out}_T_{in} C_P dT$$
+$$\int_{T_1}^{T_2} c_p^\circ\,dT = 1000\left[At + \frac{B}{2}t^2 + \frac{C}{3}t^3 + \frac{D}{4}t^4 - \frac{E}{t}\right]_{t_1}^{t_2}$$
 
-with $\dot{m}$= 0.50 kg s$^{-1}$ and $C_P = 1.01$ kJ kg$^{-1}$ K$^{-1}$ and constant with temperature
-$$
-\begin{aligned}
-\dot{Q} & = \dot{m}\int^T_{out}_T_{in} C_P dT \\
-        & \dot{m}C_P \int^T_{out}_T_{in} dT\\
-        & = \dot{m}C_P (T_{out} - T_{in})\\
-        & = 0.5 \cdot 1.01 \cdot (150 - 25)\\
-        & = 63.125\ \mathrm{kW}
-\end{aligned}
-$$
+Evaluate the bracket at each limit, with $t_1 = 0.29815$ and $t_2 = 0.77315$:
 
-The same answer as example 5.1 without using any reference state directly
+| Term | at $t_1$ | at $t_2$ |
+|---|---:|---:|
+| $At$ | $-0.2096$ | $-0.5435$ |
+| $Bt^2/2$ | 4.8215 | 32.4217 |
+| $Ct^3/3$ | $-0.3757$ | $-6.5506$ |
+| $Dt^4/4$ | 0.0116 | 0.5237 |
+| $-E/t$ | $-2.2759$ | $-0.8777$ |
+| **Sum** | **1.9719** | **24.9737** |
+
+$$\int_{T_1}^{T_2} c_p^\circ\,dT = 1000\,(24.9737 - 1.9719) = 23\,002\ \text{J mol}^{-1}$$
+
+$$\langle c_p \rangle = \frac{23\,002}{773.15 - 298.15} = 48.42\ \text{J mol}^{-1}\ \text{K}^{-1}$$
+
+This lies between the values at the two ends (35.65 and 61.59 J mol$^{-1}$ K$^{-1}$), as it must when $c_p$ increases steadily.
+
+**(b) Rate of heat transfer**
+
+*System:* the methane inside the heater. One stream enters and one leaves.
+
+*Assumptions:*
+
+- Steady state $\Rightarrow \dfrac{d(n_{sys}h_{sys})}{dt} = 0$ (here $t$ is time, not $T/1000$)
+- No work $\Rightarrow \dot{W} = 0$
+- One stream in and one out $\Rightarrow \dot{n}_{in} = \dot{n}_{out} = \dot{n}$
+- Methane behaves as an ideal gas and does not react, so only temperature changes the enthalpy
+
+*General balance on a molar basis:*
+
+$$\frac{d(n_{sys}h_{sys})}{dt} = \sum \dot{n}_{in}h_{in} - \sum \dot{n}_{out}h_{out} + \dot{Q} + \dot{W}$$
+
+$$0 = \dot{n}h_{in} - \dot{n}h_{out} + \dot{Q}$$
+
+$$\dot{Q} = \dot{n}\left(h_{out} - h_{in}\right) = \dot{n}\,\langle c_p \rangle\left(T_{out} - T_{in}\right)$$
+
+Substituting:
+
+$$\dot{Q} = 10 \times 48.42 \times (773.15 - 298.15) = 2.30 \times 10^5\ \text{W} = 230\ \text{kW}$$
+
+The sign is positive, so heat is transferred into the methane.
+
+**(c) Assuming constant $c_p$**
+
+$$\dot{Q} = 10 \times 35.65 \times (773.15 - 298.15) = 1.69 \times 10^5\ \text{W} = 169\ \text{kW}$$
+
+$$\text{error} = \frac{169 - 230}{230} = -26\%$$
+
+A heater designed with the 25 $^\circ$C value would be about a quarter too small.
+
+**A useful check**
+
+The simple average of the two end values is $(35.65 + 61.59)/2 = 48.62$ J mol$^{-1}$ K$^{-1}$, which is only 0.4% above $\langle c_p \rangle$. This works because $c_p$ of methane is close to linear over this range. It does not work this well for every species, as Problem 5.1 shows for carbon dioxide.
 
 :::
+
 :::

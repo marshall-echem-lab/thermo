@@ -7,7 +7,7 @@ format: revealjs
 The general energy balance equation can describe any process:
 
 ::: {style="font-size: 0.7em"}
-$$\frac{d(m_{sys}H_{sys})}{dt} = \sum_i \dot{m}_{in,i} H_{in,i} - \sum_j \dot{m}_{out,j} H_{out,j} + \sum_k \dot{Q}_k + \sum_l \dot{W}_l$$
+$$\frac{d(m_{sys}h_{sys})}{dt} = \sum_i \dot{m}_{in,i} h_{in,i} - \sum_j \dot{m}_{out,j} h_{out,j} + \sum_k \dot{Q}_k + \sum_l \dot{W}_l$$
 :::
 
 To solve the energy balance, the enthalpy of the system, and of the flow in & out, must be known.
@@ -22,35 +22,35 @@ Enthalpy is affected by:
 - Reactions
 
 ## The problem: absolute enthalpy
-The balance asks for $H_{in}$, $H_{out}$ *values*, not changes.
+The balance asks for $h_{in}$, $h_{out}$ *values*, not changes.
 
 ::: {.incremental}
 - No experiment measures the total energy stored in matter.
 - Every measurement is a *change*: heat added, work done, temperature risen.
-- So no absolute value of $H$ exists to look up.
+- So no absolute value of $h$ exists to look up.
 :::
 
 ## What we *can* calculate
 Enthalpy **changes** between two states are always well defined:
 
-$$\Delta H_{state\:1\rightarrow\:state\:2} = H_{state\:2} - H_{state\:1} \quad \checkmark$$
+$$\Delta h_{state\:1\rightarrow\:state\:2} = h_{state\:2} - h_{state\:1} \quad \checkmark$$
 
 . . .
 
 For a sensible heat effect:
 
-$$\Delta H_{1\rightarrow 2} = \int_{T_1}^{T_2} C_P\,dT = \langle C_P \rangle\,(T_2 - T_1)$$
+$$\Delta h_{1\rightarrow 2} = \int_{T_1}^{T_2} c_p\,dT = \langle c_p \rangle\,(T_2 - T_1)$$
 
 ## The reference state: choose a zero
 Pick a **reference state** and set its enthalpy as zero
 
-$$H_{ref} \equiv 0$$
+$$h_{ref} \equiv 0$$
 
 . . .
 
 Then any state has an "absolute" enthalpy measured from that reference:
 
-$$H_{state\:1} = \underbrace{H_{ref}}_{=\,0} + \Delta H_{ref\:\rightarrow\:state\:1} = \Delta H_{ref\:\rightarrow\:state\:1}$$
+$$h_{state\:1} = \underbrace{h_{ref}}_{=\,0} + \Delta h_{ref\:\rightarrow\:state\:1} = \Delta h_{ref\:\rightarrow\:state\:1}$$
 
 . . .
 
@@ -64,44 +64,44 @@ An "absolute" enthalpy is really just a change — measured from a reference poi
 
 ## Reference state calculations
 
-$$H_1 = \displaystyle\int_{T_{ref}}^{T_1} C_P dT + H_{ref}$$ 
+$$h_1 = \displaystyle\int_{T_{ref}}^{T_1} c_p dT + h_{ref}$$ 
 
 . . .
 
-$$H_2 = \displaystyle\int_{T_{ref}}^{T_2} C_P dT + H_{ref}$$
+$$h_2 = \displaystyle\int_{T_{ref}}^{T_2} c_p dT + h_{ref}$$
 
 . . .
 
-$$\Delta H = H_2 - H_1 = \displaystyle\int_{T_1}^{T_2} C_P dT$$
+$$\Delta h = h_2 - h_1 = \displaystyle\int_{T_1}^{T_2} c_p dT$$
 
 . . .
 
-The individual values $H_1$ and $H_2$ depend on the reference state. The difference $H_2 - H_1$ does **not**.
+The individual values $h_1$ and $h_2$ depend on the reference state. The difference $h_2 - h_1$ does **not**.
 
 ## Why path independence matters
-Enthalpy is a state function — the path between two states does not change $\Delta H$.
+Enthalpy is a state function — the path between two states does not change $\Delta h$.
 
 . . .
 
 So *every* calculation can pass through the reference state:
 
-$$\Delta H_{1\rightarrow 2} = \underbrace{\Delta H_{1\rightarrow ref}}_{-H_1} + \underbrace{\Delta H_{ref\rightarrow 2}}_{H_2}$$
+$$\Delta h_{1\rightarrow 2} = \underbrace{\Delta h_{1\rightarrow ref}}_{-h_1} + \underbrace{\Delta h_{ref\rightarrow 2}}_{h_2}$$
 
 
 ## The reference state should always cancel
 Steady-state heater, one stream in, one out, no work:
 
-$$\dot{Q} = \dot{m}\left(H_{out} - H_{in}\right)$$
+$$\dot{Q} = \dot{m}\left(h_{out} - h_{in}\right)$$
 
 . . .
 
-With $H = C_P (T - T_{ref})$ for both streams:
+With $h = c_p (T - T_{ref})$ for both streams:
 
-$$\dot{Q} = \dot{m}\left[C_P(T_{out} - T_{ref}) - C_P(T_{in} - T_{ref})\right]$$
+$$\dot{Q} = \dot{m}\left[c_p(T_{out} - T_{ref}) - c_p(T_{in} - T_{ref})\right]$$
 
 . . .
 
-$$\dot{Q} = \dot{m} C_P (T_{out} - T_{in})$$
+$$\dot{Q} = \dot{m} c_p (T_{out} - T_{in})$$
 
 $T_{ref}$ has vanished. Any reference state gives the same answer.
 
@@ -109,7 +109,7 @@ $T_{ref}$ has vanished. Any reference state gives the same answer.
 If it cancels, why not always work with $\Delta T$ directly?
 
 ::: {.incremental}
-- With **many streams** at different temperatures, tabulating one $H$ per stream is tidier
+- With **many streams** at different temperatures, tabulating one $h$ per stream is tidier
 - **Tabulated data** (steam tables, formation enthalpies) is already published relative to a fixed reference.
 - Once **phase change, mixing or reaction** appear, reference states keep the math straightforward.
 :::
@@ -122,7 +122,7 @@ A reference state is **freely chosen** — but it must be *fully* specified:
 - **Chemical species** — which substances, in what form
 - **Phase** — solid, liquid or gas
 - **Temperature**, $T_{ref}$
-- **Pressure**, $P_{ref}$
+- **Pressure**, $p_{ref}$
 
 . . .
 
@@ -165,13 +165,13 @@ The energy balance only ever contains enthalpy *differences*. If those differenc
 
 ::: {.callout-note icon=false}
 ## Rule of thumb
-If every enthalpy term in the balance can be paired up as $H_{out} - H_{in}$ for the **same species in the same phase**, skip the reference state.
+If every enthalpy term in the balance can be paired up as $h_{out} - h_{in}$ for the **same species in the same phase**, skip the reference state.
 :::
 
 ## Case 1: Single stream, sensible heat only
 Heating water from 20 $^\circ$C to 80 $^\circ$C:
 
-$$\dot{Q} = \dot{m}\left(H_{out} - H_{in}\right) = \dot{m} C_P (T_{out} - T_{in})$$
+$$\dot{Q} = \dot{m}\left(h_{out} - h_{in}\right) = \dot{m} c_p (T_{out} - T_{in})$$
 
 . . .
 
@@ -179,28 +179,28 @@ No reference states are needed
 
 . . .
 
-Writing $H_{in} = C_P(20 - T_{ref})$ and $H_{out} = C_P(80 - T_{ref})$ gives the same answer
+Writing $h_{in} = c_p(20 - T_{ref})$ and $h_{out} = c_p(80 - T_{ref})$ gives the same answer
 
 ## Case 2: The data is already a change
-Much tabulated data is published as a $\Delta H$, not an $H$:
+Much tabulated data is published as a $\Delta h$, not an $h$:
 
 . . .
 
-$\Delta H_{vap}$ — latent heat of vaporisation
+$\Delta h_{vap}$ — latent heat of vaporisation
 
 . . .
 
-$\Delta H^\circ_{rxn}$ — heat of reaction
+$\Delta h^\circ_{rxn}$ — heat of reaction
 
 . . .
 
-$\Delta H_{soln}$ — heat of solution or mixing
+$\Delta h_{soln}$ — heat of solution or mixing
 
 . . .
 
 These are used **directly**. Boiling 2 kg/s of water at 100 $^\circ$C:
 
-$$\dot{Q} = \dot{m}\,\Delta H_{vap} = 2 \times 2257 = 4514\ \text{kW}$$
+$$\dot{Q} = \dot{m}\,\Delta h_{vap} = 2 \times 2257 = 4514\ \text{kW}$$
 
 ## Case 3: Build a path instead
 Enthalpy is a state function, so **any** convenient path works — a reference state is just one particular choice of path.
@@ -209,7 +209,7 @@ Enthalpy is a state function, so **any** convenient path works — a reference s
 
 Adiabatic reactor: react at $T_{in}$, then heat the products to $T_{out}$
 
-$$\Delta H_{sys} = \underbrace{\xi\,\Delta H_{rxn}(T_{in})}_{\text{reaction}} + \underbrace{\sum_k n_k C_{P,k}(T_{out} - T_{in})}_{\text{sensible heat}} = 0$$
+$$\Delta H_{sys} = \underbrace{\xi\,\Delta h_{rxn}(T_{in})}_{\text{reaction}} + \underbrace{\sum_k n_k c_{p,k}(T_{out} - T_{in})}_{\text{sensible heat}} = 0$$
 
 . . .
 
@@ -224,18 +224,18 @@ There is no hard and fast rule
 
 - **Complex problem** — several streams, phase changes, reactions, recycles? Use a reference state
 
-- **Steam tables or $\Delta H^\circ_f$ data?** These already use a reference state
+- **Steam tables or $\Delta h^\circ_f$ data?** These already use a reference state
 :::
 
 . . .
 
 ::: {.callout-important}
 ## Important
-Whichever method is used, state it explicitly. An unstated reference state and an unstated path are equally hard to trobleshoot.
+Whichever method is used, state it explicitly. An unstated reference state and an unstated path are equally hard to troubleshoot.
 :::
 
-{{< include examples/example5-1.qmd >}}
+{{< include examples/example6-1.qmd >}}
 
-{{< include examples/example5-2.qmd >}}
+{{< include examples/example6-2.qmd >}}
 
-{{< include problems/problem5-1-mixing-ethanol-water.qmd >}}
+{{< include problems/problem6-1-mixing-ethanol-water.qmd >}}
