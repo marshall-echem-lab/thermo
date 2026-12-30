@@ -2,6 +2,10 @@
 
 Can we add $E_k$, $E_p$ and $U$? Only if the units are the same.
 
+::: {.content-visible unless-format="revealjs"}
+
+::: {.callout-note icon=false collapse="true" title="Solution"}
+
 ::: {.fragment}
 **Kinetic energy**, $E_k = \frac{1}{2}m\mathbf{v}^2$
 
@@ -22,6 +26,10 @@ $$\text{kg} \cdot \text{J kg}^{-1} = \text{J}$$
 
 ::: {.fragment}
 All are in J, so $E = U + E_k + E_p$ is **dimensionally consistent**.
+:::
+
+:::
+
 :::
 
 ## Example 2.1: A new equation {.unnumbered .scrollable}
