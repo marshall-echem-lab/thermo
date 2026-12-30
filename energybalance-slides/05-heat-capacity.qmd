@@ -107,13 +107,15 @@ $$c_p^\circ = A + Bt + Ct^2 + Dt^3 + \frac{E}{t^2} \qquad t = \frac{T}{1000}$$
 
 - $c_p^\circ$ is in J mol$^{-1}$ K$^{-1}$
 - $T$ is in **kelvin**
-
-. . .
+- $^\circ$ indicates that the $c_p$ value is at standard conditions
+    - for NIST, for a gas, standard conditions are 1 bar pressure & ideal gas behaviour
 
 ::: {.callout-important}
 ## Important
 $t$ is not time and it is not $T$. It is the temperature in kelvin divided by 1000.
 :::
+
+Note
 
 ## Example data: carbon dioxide gas
 
