@@ -115,6 +115,8 @@ $$\text{Accumulation of Energy} = \text{Energy In} - \text{Energy Out}$$
 $$\frac{dE_{sys}}{dt} = \dot{E}_{in} + \dot{Q} + \dot{W} - \dot{E}_{out}$$
 :::
 
+{{< include examples/example2-1.qmd >}}
+
 ## Heat and Work convention
 ::: {style="text-align:center;"}
 ![](figures/energy_balance_diagram.svg){width=70%}
@@ -149,6 +151,8 @@ Heat and work are different forms of energy transfer.
 - Work is always more useful that heat
 :::
 
-{{< include examples/example2-1.qmd >}}
+{{< include examples/example2-2.qmd >}}
+
+{{< include problems/problem2-1-units-energy-terms.qmd >}}
 
 

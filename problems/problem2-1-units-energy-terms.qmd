@@ -1,0 +1,56 @@
+## Problem 2.1: Adding Energy Terms {.unnumbered .scrollable}
+
+Water flows through a pipe at a velocity of 10 m/s, at a height of 20 m above the ground. Its specific internal energy is 100 kJ/kg, relative to liquid water at 0 $^\circ$C.
+
+The total energy per kg of water is:
+
+$$e = u + \frac{1}{2}\mathbf{v}^2 + gz$$
+
+**(a)** Show that $\frac{1}{2}\mathbf{v}^2$ and $gz$ have units of J/kg.
+
+**(b)** Calculate the total energy per kg of water.
+
+**(c)** A student calculates $100 + 50 + 196 = 346$ kJ/kg. What mistake have they made?
+
+**(d)** What percentage of the total comes from the kinetic and potential energy terms? What does this suggest about when these terms matter?
+
+::: {.content-visible when-meta="show-solutions"}
+
+::: {.callout-note icon=false collapse="true" title="Solution"}
+
+**(a) Units of each term**
+
+As 1 J = 1 kg m$^2$ s$^{-2}$, dividing by kg gives 1 J/kg = 1 m$^2$ s$^{-2}$.
+
+$$\frac{1}{2}\mathbf{v}^2: \quad \left(\frac{\text{m}}{\text{s}}\right)^2 = \text{m}^2\ \text{s}^{-2} = \text{J/kg}$$
+
+$$gz: \quad \frac{\text{m}}{\text{s}^2} \cdot \text{m} = \text{m}^2\ \text{s}^{-2} = \text{J/kg}$$
+
+**(b) Total energy per kg**
+
+Convert $u$ to J/kg first, so that every term has the same units:
+
+$$
+\begin{aligned}
+e & = u + \frac{1}{2}\mathbf{v}^2 + gz \\
+  & = 100\,000\ \text{J/kg} + \frac{1}{2}(10\ \text{m/s})^2 + 9.81\ \text{m/s}^2 \cdot 20\ \text{m} \\
+  & = 100\,000 + 50 + 196.2 \\
+  & = 100\,246\ \text{J/kg} \approx 100.2\ \text{kJ/kg}
+\end{aligned}
+$$
+
+**(c) The mistake**
+
+The student added kJ/kg to J/kg. The dimensions are the same (energy per mass), but the units differ by a factor of 1000. The kinetic and potential energy terms are 0.050 kJ/kg and 0.196 kJ/kg, not 50 kJ/kg and 196 kJ/kg.
+
+**(d) Size of the kinetic and potential energy terms**
+
+$$\frac{50 + 196.2}{100\,246} \times 100 = 0.25\%$$
+
+The kinetic and potential energy terms are very small here. When the internal energy changes by many kJ/kg, for example during heating or cooling, *changes* in kinetic and potential energy can often be neglected. They do matter when there is little or no change in internal energy, such as in hydroelectric power (Example 1.2) or pumping water (Problem 1.1).
+
+The exact percentage depends on the reference chosen for $u$, so in an energy balance we compare the changes in each term.
+
+:::
+
+:::
