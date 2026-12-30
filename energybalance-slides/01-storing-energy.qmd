@@ -80,6 +80,7 @@ Defining the system boundary is critical for both mass and energy balances.
 ::: {.callout-note}
 ## Key Terms
 **System** — a specified region of space or matter that is under consideration.
+
 **Surroundings** — everything outside the system boundary.
 :::
 
