@@ -1,6 +1,6 @@
 ## Problem 7.1: Adiabatic mixing revisited — including the enthalpy of solution
 
-Problem 5.1 treated a well-insulated, steady-state mixing vessel and **neglected the
+Problem 6.1 treated a well-insulated, steady-state mixing vessel and **neglected the
 enthalpy of mixing**. Revisit it now with that assumption removed. The streams are
 unchanged:
 
@@ -25,7 +25,7 @@ There is no heat loss and no shaft work. The enthalpy of mixing for ethanol–wa
 (b) Determine the rate at which enthalpy is released by mixing, in kW.
 (c) Using a reference state of the **pure liquids at 20 $^\circ$C**, find the outlet
     temperature.
-(d) Compare with the answer obtained in Problem 5.1 and comment on whether neglecting
+(d) Compare with the answer obtained in Problem 6.1 and comment on whether neglecting
     the enthalpy of mixing was a reasonable assumption.
 :::
 
@@ -105,11 +105,11 @@ go except into the sensible heat of the stream leaving. Had the mixing been endo
 $\Delta H_{mix}$ would be positive and the outlet would be *cooler* than the
 no-mixing case.
 
-**(d) Comparison with Problem 5.1**
+**(d) Comparison with Problem 6.1**
 
 | | $T_{out}$ ($^\circ$C) |
 |---|:---:|
-| Neglecting $\Delta H_{mix}$ (Problem 5.1) | 46.3 |
+| Neglecting $\Delta H_{mix}$ (Problem 6.1) | 46.3 |
 | Including $\Delta H_{mix}$ | 54.6 |
 
 Neglecting the enthalpy of mixing under-predicts the outlet temperature by 8.3 K, an
@@ -119,7 +119,7 @@ minor correction:
 - For a **process design** — sizing a downstream cooler, or checking against a solvent
   flash point or a materials temperature limit — an 8 K error is easily enough to matter.
 - Ethanol–water is a strongly non-ideal mixture. For a nearly ideal mixture (say two
-  similar hydrocarbons), $\Delta H_{mix}$ is small and the assumption in Problem 5.1
+  similar hydrocarbons), $\Delta H_{mix}$ is small and the assumption in Problem 6.1
   would have been perfectly defensible.
 
 The lesson is not "never neglect mixing" but that the assumption must be *justified

@@ -106,7 +106,7 @@ Values at 25 $^\circ$C:
 | Material | $c_p$ (J g$^{-1}$ K$^{-1}$) | $c_p$ (J mol$^{-1}$ K$^{-1}$) |
 |---|:---:|:---:|
 | Liquid Water | 4.18 | 75.3 |
-| Water vapour | 2.0 | 36.0 |
+| Water vapour | 1.86 | 33.6 |
 | Ethanol | 2.44 | 112 |
 | Air | 1.01 | 29.2 |
 | Carbon dioxide | 0.84 | 36.9 |
@@ -118,62 +118,59 @@ Values at 25 $^\circ$C:
 
 Rule of thumb: almost any solid has a $c_p \approx 25$ J mol$^{-1}$ K$^{-1}$
 
+## Ideal gas heat capacities and $R$
+Molar $c_p$ has the same units as the gas constant, $R = 8.314\ \text{J mol}^{-1}\ \text{K}^{-1}$, so the two can be compared directly.
+
+::: {style="font-size: 0.75em"}
+| Gas (25 $^\circ$C) | Molecule | $c_p^{ig}$ (J mol$^{-1}$ K$^{-1}$) | $c_p^{ig}/R$ |
+|---|---|:---:|:---:|
+| Argon | single atom | 20.8 | 2.50 |
+| Nitrogen | two atoms | 29.1 | 3.50 |
+| Oxygen | two atoms | 29.4 | 3.53 |
+| Methane | five atoms | 35.6 | 4.29 |
+:::
+
+. . .
+
+::: {style="font-size: 0.9em"}
+::: {.incremental}
+- Single atoms can only move around: $c_p^{ig} = \frac{5}{2}R$
+- Two-atom molecules can also rotate: $c_p^{ig} \approx \frac{7}{2}R$
+- Larger molecules have more ways to rotate and vibrate, so $c_p^{ig}$ is higher
+:::
+:::
+
 ## $c_p$ is not constant with temperature
 In reality, $c_p$ changes as the temperature changes.
 
 ::: {.incremental}
 - For gases, $c_p$ generally *increases* with temperature.
 - Over a wide temperature range, assuming $c_p$ is constant can introduce significant error.
-- Need equations describing $c_p$ as a **function** of temperature.
+- Need equations describing $c_p$ as a **function** of temperature. These are covered in Lecture 5.
 :::
-
-## $c_p$ as a function of temperature
-Heat capacity data is usually tabulated as a polynomial in $T$:
-$$\frac{c_p}{R} = A + BT + CT^2 + DT^{-2}$$
-
-::: {style="font-size: 0.8em"}
-- $A$, $B$, $C$, $D$ are constants tabulated for each species
-- $R$ is the gas constant (8.314 J mol$^{-1}$ K$^{-1}$)
-:::
-
-. . .
-
-Another equation is:
-$$c_p = a + bT + cT^2 + dT^3$$
-Same idea, different constants.
-
-## Integrating a temperature-dependent $c_p$
-Substitute the polynomial into $\Delta h = \int c_p\,dT$ and integrate term by term:
-$$\Delta h = \int_{T_1}^{T_2}\left(a + bT + cT^2\right)dT$$
-
-. . .
-
-$$\Delta h = a(T_2 - T_1) + \frac{b}{2}\left(T_2^2 - T_1^2\right) + \frac{c}{3}\left(T_2^3 - T_1^3\right)$$
-
-This is exact, but a hassle.
-
-## The integral-weighted mean heat capacity
-The algebra can be "hidden" by defining the integral-weighted **mean** heat capacity:
-$$\langle c_p \rangle = \frac{1}{T_2 - T_1}\int_{T_1}^{T_2} c_p\,dT$$
-
-. . . 
-
-$$\Delta h = \langle c_p \rangle (T_2 - T_1)$$
-
-::: {.callout-note icon=false}
-## Key Term
-**Mean (integral-weighted) heat capacity** ($\langle c_p \rangle$) — the single constant $c_p$ that gives the correct enthalpy change over a temperature interval.
-:::
-
 
 ## Sensible heat and reference states
 To calculate an enthalpy relative to a reference temperature:
+
+::: {style="font-size: 0.8em"}
 $$h = h_{ref} + \int_{T_{ref}}^{T} c_p dT$$
+:::
 
 . . .
 
 Setting $h_{ref} = 0$:
-$$h = \int_{T_{ref}}^{T} c_p\,dT = \langle c_p \rangle\,(T - T_{ref})$$
+
+::: {style="font-size: 0.8em"}
+$$h = \int_{T_{ref}}^{T} c_p\,dT$$
+:::
+
+. . .
+
+Assuming $c_p$ is constant:
+
+::: {style="font-size: 0.8em"}
+$$h = c_p\int_{T_{ref}}^{T} dT = c_p\,(T - T_{ref})$$
+:::
 
 . . .
 
