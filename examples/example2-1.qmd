@@ -1,19 +1,19 @@
 ## Example 2.1: Energy accumulation {.unnumbered .scrollable}
 
-A tank contains 500 L of toluene at 80 °C. The tank is cooled to 50 °C before half the toluene is withdrawn. The energy of the toluene scales with temperature by approximately 155 J/molK (this is the heat capacity). Calculate the energy accumulated in the tank relative to its initial state. The density of toluene is 0.867 kg/L and the molar mass is 92.14 g/mol.
+A tank contains 500 L of toluene at 80 $^\circ$C. The tank is cooled to 50 $^\circ$C before half the toluene is withdrawn. The energy of the toluene scales with temperature by approximately 155 J/molK (this is the heat capacity). Calculate the energy accumulated in the tank relative to its initial state. The density of toluene is 0.867 kg/L and the molar mass is 92.14 g/mol.
 
 ::: {.content-visible unless-format="revealjs"}
 
 ::: {.callout-note icon=false collapse="true" title="Solution"}
 
 Firstly the key is to realise that the energy accumulated in the tank is the difference between the initial and final energy of the toluene in the tank. The energy of the toluene scales with temperature by approximately 155 J/molK, so we can calculate the energy change as:
-$$\Delta E_{cool} = n \cdot C_p \cdot \Delta T$$
+$$\Delta E_{cool} = n \cdot c_p \cdot \Delta T$$
 
 where:
 
 - $\Delta E_{cool}$ is the change in energy due to cooling (J)
 - $n$ is the number of moles of toluene
-- $C_p$ is the heat capacity (J/molK)
+- $c_p$ is the heat capacity (J/molK)
 - $\Delta T$ is the change in temperature (K)
 
 
@@ -34,11 +34,11 @@ where:
 - $MW$ is the molar mass of toluene (kg/mol)
 
 
-Now calculate the change in energy during the cooling of the toluene from 80 °C to 50 °C:
+Now calculate the change in energy during the cooling of the toluene from 80 $^\circ$C to 50 $^\circ$C:
 
 $$
 \begin{aligned}
-\Delta E_{cool} & = n \cdot C_p \cdot \Delta T 
+\Delta E_{cool} & = n \cdot c_p \cdot \Delta T 
                 & = 4705.6\ \text{mol} \cdot 155\ \text{J/molK} \cdot (50 - 80)\ \text{K}\\
                 & = -22,340,000\ \text{J}
 \end{aligned}

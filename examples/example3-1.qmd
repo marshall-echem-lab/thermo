@@ -3,7 +3,7 @@
 ::: {style="font-size: 0.7em"}
 For each system below, start from the general energy balance and simplify. State the assumptions.
 
-$$\frac{d(m_{sys}H_{sys})}{dt} = \sum_i \dot{m}_{in,i} H_{in,i} - \sum_j \dot{m}_{out,j} H_{out,j} + \sum_k \dot{Q}_k + \sum_l \dot{W}_l$$
+$$\frac{d(m_{sys}h_{sys})}{dt} = \sum_i \dot{m}_{in,i} h_{in,i} - \sum_j \dot{m}_{out,j} h_{out,j} + \sum_k \dot{Q}_k + \sum_l \dot{W}_l$$
 
 **(a) A heat exchanger (steady state).** A hot stream and a cold stream pass through a heat exchanger and swap heat. Write the balance for *two different* choices of boundary:
 
@@ -19,32 +19,32 @@ $$\frac{d(m_{sys}H_{sys})}{dt} = \sum_i \dot{m}_{in,i} H_{in,i} - \sum_j \dot{m}
 
 ::: {.callout-note icon=false collapse="true" title="Solution"}
 
-The whole exercise is deciding, term by term, whether each term in the general balance stays or goes. The four things to check every time are: is it **steady** (accumulation), is there **flow** ($\dot{m}H$), does **heat** cross the boundary ($\dot{Q}$), and is there **work** ($\dot{W}$).
+The whole exercise is deciding, term by term, whether each term in the general balance stays or goes. The four things to check every time are: is it **steady** (accumulation), is there **flow** ($\dot{m}h$), does **heat** cross the boundary ($\dot{Q}$), and is there **work** ($\dot{W}$).
 
 ### (a)(i) Whole heat exchanger as one system
 
 Assumptions and the terms they act on:
 
-- **Steady state** $\Rightarrow \dfrac{d(m_{sys}H_{sys})}{dt} = 0$ — accumulation goes.
-- **Two inlets, two outlets** (hot in, cold in, hot out, cold out) — all four $\dot{m}H$ terms stay.
+- **Steady state** $\Rightarrow \dfrac{d(m_{sys}h_{sys})}{dt} = 0$ — accumulation goes.
+- **Two inlets, two outlets** (hot in, cold in, hot out, cold out) — all four $\dot{m}h$ terms stay.
 - **Shell insulated from the surroundings, and the heat swapped between the two streams is *internal* to this boundary** — it never crosses the system boundary, so there is **no $\dot{Q}$ term**. This is the key point: the heat transfer is invisible with this boundary.
 - **No moving parts** $\Rightarrow \dot{W} = 0$.
 
-$$0 = \dot{m}_{h}H_{h,in} + \dot{m}_{c}H_{c,in} - \dot{m}_{h}H_{h,out} - \dot{m}_{c}H_{c,out}$$
+$$0 = \dot{m}_{hot}h_{hot,in} + \dot{m}_{cold}h_{cold,in} - \dot{m}_{hot}h_{hot,out} - \dot{m}_{cold}h_{cold,out}$$
 
 ### (a)(ii) Hot side and cold side as separate systems
 
 Now the boundary cuts *between* the two streams, so the heat they exchange **does** cross it. Same device, but a $\dot{Q}$ term appears on each side.
 
-Hot side — one inlet, one outlet, steady, no work, heat *leaves* into the cold side ($\dot{Q}_h < 0$):
+Hot side — one inlet, one outlet, steady, no work, heat *leaves* into the cold side ($\dot{Q}_{hot} < 0$):
 
-$$0 = \dot{m}_{h}H_{h,in} - \dot{m}_{h}H_{h,out} + \dot{Q}_{h}$$
+$$0 = \dot{m}_{hot}h_{hot,in} - \dot{m}_{hot}h_{hot,out} + \dot{Q}_{hot}$$
 
-Cold side — heat *enters* from the hot side ($\dot{Q}_c > 0$):
+Cold side — heat *enters* from the hot side ($\dot{Q}_{cold} > 0$):
 
-$$0 = \dot{m}_{c}H_{c,in} - \dot{m}_{c}H_{c,out} + \dot{Q}_{c}$$
+$$0 = \dot{m}_{cold}h_{cold,in} - \dot{m}_{cold}h_{cold,out} + \dot{Q}_{cold}$$
 
-With no losses to the surroundings, $\dot{Q}_{h} = -\dot{Q}_{c}$. Nothing about the physics changed between (i) and (ii) — only where the boundary was drawn — yet $\dot{Q}$ switches from absent to present.
+With no losses to the surroundings, $\dot{Q}_{hot} = -\dot{Q}_{cold}$. Nothing about the physics changed between (i) and (ii) — only where the boundary was drawn — yet $\dot{Q}$ switches from absent to present.
 
 ### (b) Insulated tank of ice and water (closed)
 
@@ -53,38 +53,38 @@ With no losses to the surroundings, $\dot{Q}_{h} = -\dot{Q}_{c}$. Nothing about 
 - **No work** (no stirrer, or its work is negligible) $\Rightarrow \dot{W} = 0$.
 - **Unsteady** — the ice is melting and the temperature is equilibrating, so the accumulation term is the *only* one that remains.
 
-$$\frac{d(m_{sys}H_{sys})}{dt} = 0$$
+$$\frac{d(m_{sys}h_{sys})}{dt} = 0$$
 
 The total mass is constant, so integrating between the initial state (ice + water) and the final state (all liquid at equilibrium):
 
 $$
 \begin{aligned}
-\frac{d(m_{sys}H_{sys})}{dt} & = 0\\
-                d(m_{sys}H_{sys}) & = 0\,dt\\
-                m_{sys}\,dH_{sys} & = 0\\
-                m_{sys}\int^{final}_{initial} dH_{sys} & = 0\\
-                m_{sys} (H_{final}-H_{initial}) & = 0
+\frac{d(m_{sys}h_{sys})}{dt} & = 0\\
+                d(m_{sys}h_{sys}) & = 0\,dt\\
+                m_{sys}\,dh_{sys} & = 0\\
+                m_{sys}\int^{final}_{initial} dh_{sys} & = 0\\
+                m_{sys} (h_{final}-h_{initial}) & = 0
 \end{aligned}
 $$  
 
-where $H_{final}$ is the enthalpy of the mixed ice and water (probably water and melted ice) and $H_{initial}$ is the enthalpy of the ice and water as separate components.
+where $h_{final}$ is the enthalpy of the mixed ice and water (probably water and melted ice) and $h_{initial}$ is the enthalpy of the ice and water as separate components.
 
 As the enthalpy at the end is the same as the start, any energy used to melt the the ice must have come from the water. So we would expect the temperature will be somewhere between the initial temperatures of the ice and water.
 
 ### (c) Pump plus steam injection (steady state)
 
-- **Steady state** $\Rightarrow \dfrac{d(m_{sys}H_{sys})}{dt} = 0$.
-- **Two inlets** (liquid in, steam in), **one outlet** (combined stream) — these three $\dot{m}H$ terms stay.
+- **Steady state** $\Rightarrow \dfrac{d(m_{sys}h_{sys})}{dt} = 0$.
+- **Two inlets** (liquid in, steam in), **one outlet** (combined stream) — these three $\dot{m}h$ terms stay.
 - **Pump does work on the fluid** $\Rightarrow \dot{W}_{pump}$ remains (positive — work *into* the system).
 - **Adiabatic** (assume no heat loss over the pump and injection point) $\Rightarrow \dot{Q} = 0$.
 
-$$0 = \dot{m}_{liq}H_{liq,in} + \dot{m}_{steam}H_{steam,in} - \dot{m}_{out}H_{out} + \dot{W}_{pump}$$
+$$0 = \dot{m}_{liq}h_{liq,in} + \dot{m}_{steam}h_{steam,in} - \dot{m}_{out}h_{out} + \dot{W}_{pump}$$
 
 together with the mass balance $\dot{m}_{out} = \dot{m}_{liq} + \dot{m}_{steam}$.
 
 ### Summary — which terms remain
 
-| System | Accumulation | $\dot{m}H$ (in / out) | $\dot{Q}$ | $\dot{W}$ |
+| System | Accumulation | $\dot{m}h$ (in / out) | $\dot{Q}$ | $\dot{W}$ |
 |---|:---:|:---:|:---:|:---:|
 | (a)(i) whole exchanger | 0 | 2 in / 2 out | — | — |
 | (a)(ii) each side alone | 0 | 1 in / 1 out | ✓ | — |
