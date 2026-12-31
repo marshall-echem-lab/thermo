@@ -1,6 +1,6 @@
 ## Example 9.1: Raising steam with the steam tables {.unnumbered .scrollable}
 
-Repeat Example 8.1 with the steam tables. A boiler is fed with 2.0 kg/s of water at 1000 kPa and 100 $^\circ$C. It produces superheated steam at 1000 kPa and 300 $^\circ$C.
+Repeat Example 8.1 with the steam tables. A boiler is fed with 2.0 kg\ s$^{-1}$ of water at 1000 kPa and 100 $^\circ$C. It produces superheated steam at 1000 kPa and 300 $^\circ$C.
 
 **(a)** State the phase of the feed and of the product.
 
@@ -42,8 +42,8 @@ $$0 = \dot{m}\,(h_{in} - h_{out}) + \dot{Q}$$
 
 The temperature and the phase both change. The steam tables include both effects, so each enthalpy is read directly.
 
-- Feed: compressed liquid, so use saturated liquid at the same temperature. Table 1 at 100 $^\circ$C gives $h_{in} \approx h_f = 419$ kJ/kg.
-- Product: Table 3 at 1000 kPa and 300 $^\circ$C gives $h_{out} = 3052$ kJ/kg.
+- Feed: compressed liquid, so use saturated liquid at the same temperature. Table 1 at 100 $^\circ$C gives $h_{in} \approx h_{liq} = 419$ kJ\ kg$^{-1}$.
+- Product: Table 3 at 1000 kPa and 300 $^\circ$C gives $h_{out} = 3052$ kJ\ kg$^{-1}$.
 
 **5. Rearrange**
 
@@ -67,7 +67,7 @@ $\dot{Q}$ is positive, so heat enters the water, as expected.
 
 Split the path at the saturated liquid and saturated vapour states, using Table 2 at 1000 kPa:
 
-| Step | Steam tables (kJ/kg) | Example 8.1 (kJ/kg) |
+| Step | Steam tables (kJ\ kg$^{-1}$) | Example 8.1 (kJ\ kg$^{-1}$) |
 |---|---:|---:|
 | Warm the liquid to $T^{sat}$ | $763 - 419 = 344$ | 334 |
 | Vaporise at $T^{sat}$ | $2777 - 763 = 2014$ | 2014 |

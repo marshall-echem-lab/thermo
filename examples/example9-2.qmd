@@ -18,9 +18,9 @@ A pipe carries wet steam at 1000 kPa. To find its quality, a small sample is pas
 
 From Table 2 at 100 kPa, $T^{sat} = 99.6\ ^\circ$C. The steam is at 120 $^\circ$C, so it is superheated.
 
-Table 3 at 100 kPa has values at 100 $^\circ$C (2676 kJ/kg) and 150 $^\circ$C (2777 kJ/kg). Interpolate:
+Table 3 at 100 kPa has values at 100 $^\circ$C (2676 kJ\ kg$^{-1}$) and 150 $^\circ$C (2777 kJ\ kg$^{-1}$). Interpolate:
 
-$$h_2 = 2676 + \frac{120 - 100}{150 - 100}\,(2777 - 2676) = 2716\ \text{kJ/kg}$$
+$$h_2 = 2676 + \frac{120 - 100}{150 - 100}\,(2777 - 2676) = 2716\ \text{kJ kg}^{-1}$$
 
 **(b) Quality in the pipe**
 
@@ -50,13 +50,13 @@ Nothing. The pressure, temperature and quality all change, but the enthalpy does
 
 **5. Rearrange**
 
-The steam in the pipe is wet, so $h_1 = h_f + x\,\Delta h_{vap}$ with values at 1000 kPa:
+The steam in the pipe is wet, so $h_1 = h_{liq} + x\,\Delta h_{vap}$ with values at 1000 kPa:
 
-$$x = \frac{h_2 - h_f}{\Delta h_{vap}}$$
+$$x = \frac{h_2 - h_{liq}}{\Delta h_{vap}}$$
 
 **6. Substitute**
 
-From Table 2 at 1000 kPa, $h_f = 763$ kJ/kg and $\Delta h_{vap} = 2014$ kJ/kg:
+From Table 2 at 1000 kPa, $h_{liq} = 763$ kJ\ kg$^{-1}$ and $\Delta h_{vap} = 2014$ kJ\ kg$^{-1}$:
 
 $$x = \frac{2716 - 763}{2014} = 0.97$$
 
@@ -66,7 +66,7 @@ $x$ is between 0 and 1, so the steam in the pipe is wet, as stated. It is 97% va
 
 **(c) Mollier diagram**
 
-The enthalpy is constant, so the process is a horizontal line at $h = 2716$ kJ/kg.
+The enthalpy is constant, so the process is a horizontal line at $h = 2716$ kJ\ kg$^{-1}$.
 
 - It starts where the 1000 kPa line meets $x = 0.97$, just below the saturated vapour line.
 - It ends where the 100 kPa line meets 120 $^\circ$C, just above the saturated vapour line.

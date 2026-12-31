@@ -1,8 +1,8 @@
 ## Example 8.1: Raising steam from heat capacities {.unnumbered .scrollable}
 
-A boiler is fed with 2.0 kg/s of water at 1000 kPa and 100 $^\circ$C. It produces superheated steam at 1000 kPa and 300 $^\circ$C.
+A boiler is fed with 2.0 kg\ s$^{-1}$ of water at 1000 kPa and 100 $^\circ$C. It produces superheated steam at 1000 kPa and 300 $^\circ$C.
 
-At 1000 kPa, water boils at 179.9 $^\circ$C with $\Delta h_{vap}$ = 2014 kJ/kg. Use constant heat capacities of $c_{p,liq}$ = 4.18 kJ/(kg K) and $c_{p,vap}$ = 2.0 kJ/(kg K).
+At 1000 kPa, water boils at 179.9 $^\circ$C with $\Delta h_{vap}$ = 2014 kJ\ kg$^{-1}$. Use constant heat capacities of $c_{p,liq}$ = 4.18 kJ\ kg$^{-1}$\ K$^{-1}$ and $c_{p,vap}$ = 2.0 kJ\ kg$^{-1}$\ K$^{-1}$.
 
 **(a)** Calculate the change in specific enthalpy of the water.
 
@@ -20,19 +20,19 @@ The feed is at 100 $^\circ$C, below $T^{sat}$, so it is liquid. The product is a
 
 **Leg 1:** heat the liquid from 100 $^\circ$C to $T^{sat}$.
 
-$$\Delta h_1 = c_{p,liq}\,(T^{sat} - T_1) = 4.18 \times (179.9 - 100) = 334\ \text{kJ/kg}$$
+$$\Delta h_1 = c_{p,liq}\,(T^{sat} - T_1) = 4.18 \times (179.9 - 100) = 334\ \text{kJ kg}^{-1}$$
 
 **Leg 2:** vaporise all of the liquid at $T^{sat}$.
 
-$$\Delta h_2 = \Delta h_{vap} = 2014\ \text{kJ/kg}$$
+$$\Delta h_2 = \Delta h_{vap} = 2014\ \text{kJ kg}^{-1}$$
 
 **Leg 3:** heat the vapour from $T^{sat}$ to 300 $^\circ$C.
 
-$$\Delta h_3 = c_{p,vap}\,(T_2 - T^{sat}) = 2.0 \times (300 - 179.9) = 240\ \text{kJ/kg}$$
+$$\Delta h_3 = c_{p,vap}\,(T_2 - T^{sat}) = 2.0 \times (300 - 179.9) = 240\ \text{kJ kg}^{-1}$$
 
 **Total:**
 
-$$\Delta h = 334 + 2014 + 240 = 2588\ \text{kJ/kg}$$
+$$\Delta h = 334 + 2014 + 240 = 2588\ \text{kJ kg}^{-1}$$
 
 **(b) Rate of heat transfer**
 
@@ -71,7 +71,7 @@ $\dot{Q}$ is positive, so heat enters the water, as expected.
 
 **(c) Largest step**
 
-Vaporising the liquid takes 2014 of the 2588 kJ/kg, or 78% of the heat, with no change in temperature.
+Vaporising the liquid takes 2014 of the 2588 kJ\ kg$^{-1}$, or 78% of the heat, with no change in temperature.
 
 No reference state was needed, because each leg is already a difference in enthalpy.
 
