@@ -1,15 +1,15 @@
 ## Example 8.2: Condensing ethanol vapour {.unnumbered .scrollable}
 
-Ethanol vapour leaves a distillation column at 0.50 kg/s, 100 $^\circ$C and 101.3 kPa. A condenser cools it to liquid at 40 $^\circ$C, using cooling water that warms from 15 $^\circ$C to 25 $^\circ$C.
+Ethanol vapour leaves a distillation column at 0.50 kg\ s$^{-1}$, 100 $^\circ$C and 101.3 kPa. A condenser cools it to liquid at 40 $^\circ$C, using cooling water that warms from 15 $^\circ$C to 25 $^\circ$C.
 
 ::: {style="font-size: 0.75em"}
 | Property | Value |
 |---|---|
 | Ethanol boiling point at 101.3 kPa, $T^{sat}$ | 78.4 $^\circ$C |
-| $\Delta h_{vap}$ of ethanol at $T^{sat}$ | 850 kJ/kg |
-| $c_{p,vap}$ of ethanol | 1.7 kJ/(kg K) |
-| $c_{p,liq}$ of ethanol | 2.7 kJ/(kg K) |
-| $c_p$ of water | 4.18 kJ/(kg K) |
+| $\Delta h_{vap}$ of ethanol at $T^{sat}$ | 850 kJ\ kg$^{-1}$ |
+| $c_{p,vap}$ of ethanol | 1.7 kJ\ kg$^{-1}$\ K$^{-1}$ |
+| $c_{p,liq}$ of ethanol | 2.7 kJ\ kg$^{-1}$\ K$^{-1}$ |
+| $c_p$ of water | 4.18 kJ\ kg$^{-1}$\ K$^{-1}$ |
 :::
 
 **(a)** Calculate the rate of heat transfer from the ethanol.
@@ -59,7 +59,7 @@ $$
 \begin{aligned}
 \Delta h & = 1.7 \times (78.4 - 100) - 850 + 2.7 \times (40 - 78.4) \\
          & = -36.7 - 850 - 103.7 \\
-         & = -990.4\ \text{kJ/kg}
+         & = -990.4\ \text{kJ kg}^{-1}
 \end{aligned}
 $$
 
@@ -75,18 +75,18 @@ Now take the cooling water as the system. With no heat loss to the surroundings,
 
 $$\dot{Q}_w = \dot{m}_w\,c_{p,w}\,(T_{w,out} - T_{w,in})$$
 
-$$\dot{m}_w = \frac{495}{4.18 \times (25 - 15)} = 11.8\ \text{kg/s}$$
+$$\dot{m}_w = \frac{495}{4.18 \times (25 - 15)} = 11.8\ \text{kg s}^{-1}$$
 
 **(c) Reduced cooling**
 
 The enthalpy change per kg of ethanol is now:
 
-$$\Delta h = \frac{\dot{Q}}{\dot{m}_{eth}} = \frac{-300}{0.50} = -600\ \text{kJ/kg}$$
+$$\Delta h = \frac{\dot{Q}}{\dot{m}_{eth}} = \frac{-300}{0.50} = -600\ \text{kJ kg}^{-1}$$
 
 Compare this with the legs of the path:
 
-- Cooling the vapour to $T^{sat}$ uses $-36.7$ kJ/kg, so the ethanol does reach $T^{sat}$.
-- Condensing all of it would need another $-850$ kJ/kg. Only $-600 + 36.7 = -563.3$ kJ/kg is left, so it only **partly** condenses.
+- Cooling the vapour to $T^{sat}$ uses $-36.7$ kJ\ kg$^{-1}$, so the ethanol does reach $T^{sat}$.
+- Condensing all of it would need another $-850$ kJ\ kg$^{-1}$. Only $-600 + 36.7 = -563.3$ kJ\ kg$^{-1}$ is left, so it only **partly** condenses.
 
 The path ends at $T^{sat}$, so the ethanol leaves at **78.4 $^\circ$C**. Only the fraction $(1 - x)$ condenses:
 
