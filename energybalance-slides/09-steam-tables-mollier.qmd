@@ -76,10 +76,9 @@ Do not mix values from the steam tables with enthalpies from another reference s
 ## Reading a saturation table
 Part of Table 2, at 1000 kPa:
 
-::: {style="font-size: 0.7em"}
-| $p$ / | $T^{sat}$ / | $v_{liq}$ / | $v_{vap}$ / | $h_{liq}$ / | $\Delta h_{vap}$ / | $h_{vap}$ / |
-|---:|---:|---:|---:|---:|---:|---:|
-| kPa | $^\circ$C | L\ kg$^{-1}$ | m$^3$\ kg$^{-1}$ | kJ\ kg$^{-1}$ | kJ\ kg$^{-1}$ | kJ\ kg$^{-1}$ |
+::: {style="font-size: 0.62em; white-space: nowrap;"}
+| $p$ / kPa | $T^{sat}$ / $^\circ$C | $v_{liq}$ / L\ kg$^{-1}$ | $v_{vap}$ / m$^3$\ kg$^{-1}$ | $h_{liq}$ / kJ\ kg$^{-1}$ | $\Delta h_{vap}$ / kJ\ kg$^{-1}$ | $h_{vap}$ / kJ\ kg$^{-1}$ |
+|-------:|--------:|-----------:|-------------:|------------:|-------------:|-------------:|
 | 900 | 175.35 | 1.121 | 0.2149 | 743 | 2030 | 2773 |
 | **1000** | **179.88** | **1.127** | **0.1944** | **763** | **2014** | **2777** |
 | 1250 | 189.81 | 1.141 | 0.1570 | 807 | 1978 | 2785 |
