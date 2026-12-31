@@ -24,8 +24,8 @@ website:
         href: 07-phase-diagrams-steam.qmd
       - text: "Lecture 8: Latent Heat and Phase Changes"
         href: 08-latent-heat.qmd
-      - text: "Lecture 9: Combining Sensible and Latent Heat Effects"
-        href: 09-sensible-latent-heat-combined.qmd
+      - text: "Lecture 9: Steam Tables and the Mollier Diagram"
+        href: 09-steam-tables-mollier.qmd
       - text: "Lecture 10: Air-Water Mixtures and Humidity"
         href: 10-humid-air.qmd
       - text: "Lecture 11: Psychrometric Charts"

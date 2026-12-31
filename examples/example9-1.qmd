@@ -1,0 +1,83 @@
+## Example 9.1: Raising steam with the steam tables {.unnumbered .scrollable}
+
+Repeat Example 8.1 with the steam tables. A boiler is fed with 2.0 kg/s of water at 1000 kPa and 100 $^\circ$C. It produces superheated steam at 1000 kPa and 300 $^\circ$C.
+
+**(a)** State the phase of the feed and of the product.
+
+**(b)** Calculate the rate of heat transfer to the water.
+
+**(c)** Compare each step of the path with Example 8.1. Where does the difference come from?
+
+::: {.content-visible unless-format="revealjs"}
+
+::: {.callout-note icon=false collapse="true" title="Solution"}
+
+**(a) Phases**
+
+From Table 2 at 1000 kPa, $T^{sat} = 179.9\ ^\circ$C.
+
+- Feed: 100 $^\circ$C is below $T^{sat}$, so it is **compressed liquid**.
+- Product: 300 $^\circ$C is above $T^{sat}$, so it is **superheated steam**.
+
+**(b) Rate of heat transfer**
+
+**1. Define the system**
+
+The system is the water and steam inside the boiler tubes. Heat crosses the boundary through the tube walls.
+
+**2. Assumptions**
+
+- Steady state, so the accumulation term is zero.
+- One inlet and one outlet, so $\dot{m}_{in} = \dot{m}_{out} = \dot{m}$.
+- No work is done on the water in the boiler, so $\dot{W} = 0$.
+- The pressure is constant at 1000 kPa.
+
+**3. Energy balance**
+
+$$\frac{d(m_{sys}h_{sys})}{dt} = \sum \dot{m}_{in}h_{in} - \sum \dot{m}_{out}h_{out} + \dot{Q} + \dot{W}$$
+
+$$0 = \dot{m}\,(h_{in} - h_{out}) + \dot{Q}$$
+
+**4. What changes the enthalpy?**
+
+The temperature and the phase both change. The steam tables include both effects, so each enthalpy is read directly.
+
+- Feed: compressed liquid, so use saturated liquid at the same temperature. Table 1 at 100 $^\circ$C gives $h_{in} \approx h_f = 419$ kJ/kg.
+- Product: Table 3 at 1000 kPa and 300 $^\circ$C gives $h_{out} = 3052$ kJ/kg.
+
+**5. Rearrange**
+
+$$\dot{Q} = \dot{m}\,(h_{out} - h_{in})$$
+
+**6. Substitute**
+
+$$
+\begin{aligned}
+\dot{Q} & = 2.0 \times (3052 - 419) \\
+        & = 2.0 \times 2633 \\
+        & = 5266\ \text{kW} \approx 5.3\ \text{MW}
+\end{aligned}
+$$
+
+**7. Check**
+
+$\dot{Q}$ is positive, so heat enters the water, as expected.
+
+**(c) Comparison with Example 8.1**
+
+Split the path at the saturated liquid and saturated vapour states, using Table 2 at 1000 kPa:
+
+| Step | Steam tables (kJ/kg) | Example 8.1 (kJ/kg) |
+|---|---:|---:|
+| Warm the liquid to $T^{sat}$ | $763 - 419 = 344$ | 334 |
+| Vaporise at $T^{sat}$ | $2777 - 763 = 2014$ | 2014 |
+| Superheat to 300 $^\circ$C | $3052 - 2777 = 275$ | 240 |
+| **Total** | **2633** | **2588** |
+
+The latent heat is the same. The difference is in the two sensible heat steps, because Example 8.1 used constant heat capacities. The real values are higher close to $T^{sat}$, especially for steam.
+
+The heat transfer rate from Example 8.1 was 5176 kW, about 2% lower than the 5266 kW found here. That is close enough for many estimates, but the steam tables are quicker and more accurate.
+
+:::
+
+:::

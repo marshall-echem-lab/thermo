@@ -13,7 +13,7 @@ Energy balances teaching materials (ENCH291), University of Canterbury. One set 
 | `energybalance-slides/` | Slide decks, `NN-topic.qmd` |
 | `examples/` | Worked examples, `exampleN-M.qmd` |
 | `problems/` | Problems, `problemN-M-topic.qmd`. Exam problems are `problem-EN-topic.qmd` |
-| `figures/` | SVG figures |
+| `figures/` | SVG figures, and `steam-tables.pdf` (steam tables and Mollier diagram, linked from Lecture 9) |
 | `scripts/` | Generators for the key terms and solutions chapters |
 | `energy-balance-problem-solving-guide.md` | Working draft of the general problem-solving method |
 

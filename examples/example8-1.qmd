@@ -1,0 +1,80 @@
+## Example 8.1: Raising steam from heat capacities {.unnumbered .scrollable}
+
+A boiler is fed with 2.0 kg/s of water at 1000 kPa and 100 $^\circ$C. It produces superheated steam at 1000 kPa and 300 $^\circ$C.
+
+At 1000 kPa, water boils at 179.9 $^\circ$C with $\Delta h_{vap}$ = 2014 kJ/kg. Use constant heat capacities of $c_{p,liq}$ = 4.18 kJ/(kg K) and $c_{p,vap}$ = 2.0 kJ/(kg K).
+
+**(a)** Calculate the change in specific enthalpy of the water.
+
+**(b)** Calculate the rate of heat transfer to the water.
+
+**(c)** Which step needs the most heat?
+
+::: {.content-visible unless-format="revealjs"}
+
+::: {.callout-note icon=false collapse="true" title="Solution"}
+
+**(a) Change in specific enthalpy**
+
+The feed is at 100 $^\circ$C, below $T^{sat}$, so it is liquid. The product is at 300 $^\circ$C, above $T^{sat}$, so it is vapour. This is a complete phase change, so the path has three legs.
+
+**Leg 1:** heat the liquid from 100 $^\circ$C to $T^{sat}$.
+
+$$\Delta h_1 = c_{p,liq}\,(T^{sat} - T_1) = 4.18 \times (179.9 - 100) = 334\ \text{kJ/kg}$$
+
+**Leg 2:** vaporise all of the liquid at $T^{sat}$.
+
+$$\Delta h_2 = \Delta h_{vap} = 2014\ \text{kJ/kg}$$
+
+**Leg 3:** heat the vapour from $T^{sat}$ to 300 $^\circ$C.
+
+$$\Delta h_3 = c_{p,vap}\,(T_2 - T^{sat}) = 2.0 \times (300 - 179.9) = 240\ \text{kJ/kg}$$
+
+**Total:**
+
+$$\Delta h = 334 + 2014 + 240 = 2588\ \text{kJ/kg}$$
+
+**(b) Rate of heat transfer**
+
+**1. Define the system**
+
+The system is the water and steam inside the boiler tubes. Heat crosses the boundary through the tube walls.
+
+**2. Assumptions**
+
+- Steady state, so the accumulation term is zero.
+- One inlet and one outlet, so $\dot{m}_{in} = \dot{m}_{out} = \dot{m}$.
+- No work is done on the water in the boiler, so $\dot{W} = 0$.
+- The pressure is constant at 1000 kPa.
+
+**3. Energy balance**
+
+$$\frac{d(m_{sys}h_{sys})}{dt} = \sum \dot{m}_{in}h_{in} - \sum \dot{m}_{out}h_{out} + \dot{Q} + \dot{W}$$
+
+$$0 = \dot{m}\,(h_{in} - h_{out}) + \dot{Q}$$
+
+**4. What changes the enthalpy?**
+
+The temperature and the phase. Both are included in the $\Delta h$ from part (a).
+
+**5. Rearrange**
+
+$$\dot{Q} = \dot{m}\,(h_{out} - h_{in}) = \dot{m}\,\Delta h$$
+
+**6. Substitute**
+
+$$\dot{Q} = 2.0 \times 2588 = 5176\ \text{kW} \approx 5.2\ \text{MW}$$
+
+**7. Check**
+
+$\dot{Q}$ is positive, so heat enters the water, as expected.
+
+**(c) Largest step**
+
+Vaporising the liquid takes 2014 of the 2588 kJ/kg, or 78% of the heat, with no change in temperature.
+
+No reference state was needed, because each leg is already a difference in enthalpy.
+
+:::
+
+:::

@@ -1,0 +1,82 @@
+## Example 9.2: Measuring the quality of wet steam {.unnumbered .scrollable}
+
+A pipe carries wet steam at 1000 kPa. To find its quality, a small sample is passed through an insulated valve to 100 kPa. The temperature after the valve is 120 $^\circ$C.
+
+**(a)** Find the specific enthalpy of the steam after the valve.
+
+**(b)** Calculate the quality of the steam in the pipe.
+
+**(c)** Sketch the process on a Mollier diagram.
+
+**(d)** Would this method work if the steam after the valve was still wet?
+
+::: {.content-visible unless-format="revealjs"}
+
+::: {.callout-note icon=false collapse="true" title="Solution"}
+
+**(a) Enthalpy after the valve**
+
+From Table 2 at 100 kPa, $T^{sat} = 99.6\ ^\circ$C. The steam is at 120 $^\circ$C, so it is superheated.
+
+Table 3 at 100 kPa has values at 100 $^\circ$C (2676 kJ/kg) and 150 $^\circ$C (2777 kJ/kg). Interpolate:
+
+$$h_2 = 2676 + \frac{120 - 100}{150 - 100}\,(2777 - 2676) = 2716\ \text{kJ/kg}$$
+
+**(b) Quality in the pipe**
+
+**1. Define the system**
+
+The system is the steam inside the valve, between the pipe (1) and the outlet (2).
+
+**2. Assumptions**
+
+- Steady state, so the accumulation term is zero.
+- One inlet and one outlet, so $\dot{m}_1 = \dot{m}_2 = \dot{m}$.
+- The valve is insulated, so $\dot{Q} = 0$.
+- A valve has no moving shaft, so $\dot{W} = 0$.
+- Changes in kinetic and potential energy are negligible.
+
+**3. Energy balance**
+
+$$\frac{d(m_{sys}h_{sys})}{dt} = \sum \dot{m}_{in}h_{in} - \sum \dot{m}_{out}h_{out} + \dot{Q} + \dot{W}$$
+
+$$0 = \dot{m}\,(h_1 - h_2)$$
+
+$$h_1 = h_2$$
+
+**4. What changes the enthalpy?**
+
+Nothing. The pressure, temperature and quality all change, but the enthalpy does not.
+
+**5. Rearrange**
+
+The steam in the pipe is wet, so $h_1 = h_f + x\,\Delta h_{vap}$ with values at 1000 kPa:
+
+$$x = \frac{h_2 - h_f}{\Delta h_{vap}}$$
+
+**6. Substitute**
+
+From Table 2 at 1000 kPa, $h_f = 763$ kJ/kg and $\Delta h_{vap} = 2014$ kJ/kg:
+
+$$x = \frac{2716 - 763}{2014} = 0.97$$
+
+**7. Check**
+
+$x$ is between 0 and 1, so the steam in the pipe is wet, as stated. It is 97% vapour and 3% liquid by mass.
+
+**(c) Mollier diagram**
+
+The enthalpy is constant, so the process is a horizontal line at $h = 2716$ kJ/kg.
+
+- It starts where the 1000 kPa line meets $x = 0.97$, just below the saturated vapour line.
+- It ends where the 100 kPa line meets 120 $^\circ$C, just above the saturated vapour line.
+
+This is the throttling line on the "Processes on the diagram" slide.
+
+**(d) If the steam was still wet**
+
+No. After the valve we measure only $T$ and $p$. For wet steam these are not independent: at 100 kPa the temperature would be 99.6 $^\circ$C for any quality, so $h_2$ could not be found. The steam must be superheated after the valve for this method to work.
+
+:::
+
+:::

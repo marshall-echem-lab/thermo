@@ -1,0 +1,101 @@
+## Example 8.2: Condensing ethanol vapour {.unnumbered .scrollable}
+
+Ethanol vapour leaves a distillation column at 0.50 kg/s, 100 $^\circ$C and 101.3 kPa. A condenser cools it to liquid at 40 $^\circ$C, using cooling water that warms from 15 $^\circ$C to 25 $^\circ$C.
+
+::: {style="font-size: 0.75em"}
+| Property | Value |
+|---|---|
+| Ethanol boiling point at 101.3 kPa, $T^{sat}$ | 78.4 $^\circ$C |
+| $\Delta h_{vap}$ of ethanol at $T^{sat}$ | 850 kJ/kg |
+| $c_{p,vap}$ of ethanol | 1.7 kJ/(kg K) |
+| $c_{p,liq}$ of ethanol | 2.7 kJ/(kg K) |
+| $c_p$ of water | 4.18 kJ/(kg K) |
+:::
+
+**(a)** Calculate the rate of heat transfer from the ethanol.
+
+**(b)** Calculate the mass flow rate of cooling water.
+
+**(c)** The cooling water flow drops, and only 300 kW is now removed from the ethanol. Find the temperature and quality of the ethanol leaving the condenser.
+
+::: {.content-visible unless-format="revealjs"}
+
+::: {.callout-note icon=false collapse="true" title="Solution"}
+
+**(a) Heat transferred from the ethanol**
+
+**1. Define the system**
+
+The system is the ethanol inside the condenser. Heat crosses the boundary into the cooling water.
+
+**2. Assumptions**
+
+- Steady state, so the accumulation term is zero.
+- One inlet and one outlet, so $\dot{m}_{in} = \dot{m}_{out} = \dot{m}_{eth}$.
+- A condenser does no work, so $\dot{W} = 0$.
+- The pressure is constant at 101.3 kPa, and the heat capacities are constant.
+
+**3. Energy balance**
+
+$$\frac{d(m_{sys}h_{sys})}{dt} = \sum \dot{m}_{in}h_{in} - \sum \dot{m}_{out}h_{out} + \dot{Q} + \dot{W}$$
+
+$$0 = \dot{m}_{eth}\,(h_{in} - h_{out}) + \dot{Q}$$
+
+**4. What changes the enthalpy?**
+
+The ethanol starts above $T^{sat}$ and ends below it, so it cools as a vapour, condenses completely, then cools as a liquid:
+
+$$\Delta h = c_{p,vap}\,(T^{sat} - T_{in}) - \Delta h_{vap} + c_{p,liq}\,(T_{out} - T^{sat})$$
+
+The latent heat is negative because condensing is the reverse of vaporising.
+
+**5. Rearrange**
+
+$$\dot{Q} = \dot{m}_{eth}\,(h_{out} - h_{in}) = \dot{m}_{eth}\,\Delta h$$
+
+**6. Substitute**
+
+$$
+\begin{aligned}
+\Delta h & = 1.7 \times (78.4 - 100) - 850 + 2.7 \times (40 - 78.4) \\
+         & = -36.7 - 850 - 103.7 \\
+         & = -990.4\ \text{kJ/kg}
+\end{aligned}
+$$
+
+$$\dot{Q} = 0.50 \times (-990.4) = -495\ \text{kW}$$
+
+**7. Check**
+
+$\dot{Q}$ is negative, so heat leaves the ethanol, as expected. All three legs are negative, because each one is a cooling step.
+
+**(b) Cooling water flow**
+
+Now take the cooling water as the system. With no heat loss to the surroundings, it gains the heat that the ethanol loses, so $\dot{Q}_w = +495$ kW. The water does not change phase, so there is only sensible heat:
+
+$$\dot{Q}_w = \dot{m}_w\,c_{p,w}\,(T_{w,out} - T_{w,in})$$
+
+$$\dot{m}_w = \frac{495}{4.18 \times (25 - 15)} = 11.8\ \text{kg/s}$$
+
+**(c) Reduced cooling**
+
+The enthalpy change per kg of ethanol is now:
+
+$$\Delta h = \frac{\dot{Q}}{\dot{m}_{eth}} = \frac{-300}{0.50} = -600\ \text{kJ/kg}$$
+
+Compare this with the legs of the path:
+
+- Cooling the vapour to $T^{sat}$ uses $-36.7$ kJ/kg, so the ethanol does reach $T^{sat}$.
+- Condensing all of it would need another $-850$ kJ/kg. Only $-600 + 36.7 = -563.3$ kJ/kg is left, so it only **partly** condenses.
+
+The path ends at $T^{sat}$, so the ethanol leaves at **78.4 $^\circ$C**. Only the fraction $(1 - x)$ condenses:
+
+$$-(1 - x)\,\Delta h_{vap} = -563.3$$
+
+$$x = 1 - \frac{563.3}{850} = 0.34$$
+
+The ethanol leaves as a mixture of 34% vapour and 66% liquid by mass.
+
+:::
+
+:::
