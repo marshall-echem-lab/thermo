@@ -16,7 +16,7 @@
 
 [Lecture 8](08-latent-heat.qmd) Latent Heat and Phase Changes
 
-[Lecture 9](09-sensible-latent-heat-combined.qmd) Combining Sensible and Latent Heat Effects
+[Lecture 9](09-steam-tables-mollier.qmd) Steam Tables and the Mollier Diagram
 
 [Lecture 10](10-humid-air.qmd) Air-Water Mixtures and Humidity
 

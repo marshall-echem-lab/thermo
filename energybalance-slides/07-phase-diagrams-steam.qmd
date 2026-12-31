@@ -20,7 +20,7 @@ Steam is water in the **vapour** (gas) phase.
 ::: {.incremental}
 - Below the boiling point, water is a **liquid**.
 - Add enough energy and it **vaporises** into steam.
-- The energy needed to change phase is the focus of the next summary.
+- The energy needed to change phase is the focus of Lecture 8.
 :::
 
 ## The phases of water
@@ -222,7 +222,7 @@ It is so reproducible that it was long used to *define* the temperature scale.
 
 . . .
 
-That vertical step is the subject of the next summary.
+That vertical step is the subject of Lecture 8.
 
 ## Summary
 ::: {.incremental}
@@ -230,5 +230,5 @@ That vertical step is the subject of the next summary.
 - The vaporisation curve is the **vapour pressure** curve; points on it are **saturation** conditions.
 - **Saturated**, **superheated** and **wet** steam are distinguished by where they sit relative to $T^{sat}$.
 - The Gibbs phase rule explains why single phases are areas, saturation is a line, and the triple point is a point.
-- The **h–T diagram** previews sensible + latent heat — the next summary.
+- The **h–T diagram** previews sensible + latent heat, covered in Lecture 8.
 :::

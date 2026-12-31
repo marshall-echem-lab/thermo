@@ -34,13 +34,24 @@ Two ways enthalpy changes when we heat a fluid:
 :::
 
 ## Working per unit mass
-Steam tables list **specific** enthalpy $h$ (per kg). We build $\Delta h$ per kg, then multiply by the mass flow in the balance.
+Work with **specific** enthalpy $h$ (per kg). We build $\Delta h$ per kg, then multiply by the mass flow in the balance.
 
 $$\dot{Q} + \dot{W} = \dot{m}\,(h_{out} - h_{in})$$
 
 . . .
 
 So the whole job is finding $h_{out} - h_{in}$ for the fluid.
+
+## Which enthalpy terms do I need?
+Compare the inlet and outlet states with $T^{sat}$ at the stream pressure.
+
+. . .
+
+::: {.incremental}
+- **No phase change:** sensible heat only.
+- **Complete phase change:** sensible heat to $T^{sat}$, latent heat at $T^{sat}$, then sensible heat in the new phase.
+- **Partial phase change:** the path ends at $T^{sat}$, and only the fraction that changes phase contributes latent heat.
+:::
 
 ## Path 1: liquid water → superheated steam
 Go from liquid at $T_1$ to superheated steam at $T_2$, at constant pressure.
@@ -110,7 +121,7 @@ $$h = h_{ref} + \Delta h_{ref \rightarrow state}$$
 
 . . .
 
-Pick the reference as **saturated liquid** at the datum — this is exactly what steam tables do.
+Pick the reference as **saturated liquid**. Steam tables are built this way (Lecture 9).
 
 ## Reference state: the two enthalpies
 **Wet steam**, quality $x$, is saturated liquid plus a fraction $x$ vaporised:
@@ -136,65 +147,16 @@ $$
 
 **Same answer as the path method** — because $h$ is a state function.
 
-## Steam tables
-Steam tables do this work for you: they list specific $h$ against $T$ and $p$, all relative to one reference state.
-
-::: {.incremental}
-- **Reference:** saturated liquid at the triple point, where $h \equiv 0$.
-- **Saturation tables:** give $h^{sat}_{liq}$ and $h^{sat}_{vap}$ (written $h_f$ and $h_g$) at each $T^{sat}$ or $p^{sat}$.
-- **Superheated tables:** give $h$ directly at a $(T, p)$ above saturation.
-:::
-
-## Steam tables in the energy balance
-Because every value shares one reference state, you can drop tabulated enthalpies straight into the balance.
-
-$$\dot{Q} + \dot{W} = \dot{m}\,(h_{out} - h_{in})$$
-
-::: {.incremental}
-- Look up $h_{in}$ and $h_{out}$ for each stream's phase and state.
-- The reference cancels in the difference — just as it did above.
-- **Path method and reference-state method are the same thing**; steam tables are the reference-state method, pre-computed.
-:::
-
-## Wet steam from the tables
-For wet steam of quality $x$, combine the saturated values:
-
-$$h = h_f + x\,(h_g - h_f) = h_f + x\,\Delta h_{vap}$$
-
-::: {style="font-size: 0.9em"}
-where $h_f = h^{sat}_{liq}$, $h_g = h^{sat}_{vap}$, and $\Delta h_{vap} = h_g - h_f$ (the table's $h_{fg}$).
-:::
-
-## Liquid at a T and p not in the tables
-A compressed (subcooled) liquid — below its saturation temperature at that pressure — often isn't tabulated.
-
-. . .
-
-For a liquid, enthalpy depends **strongly on temperature** and **weakly on pressure**:
-
-$$\left(\frac{\partial h}{\partial p}\right)_T \approx 0 \quad \text{(nearly incompressible)}$$
-
-## Approximating compressed-liquid enthalpy
-So read the **saturated liquid** value at the *same temperature*:
-
-$$h_{liq}(T, p) \approx h^{sat}_{liq}\big(T^{sat} = T\big)$$
-
-::: {.incremental}
-- Enthalpy is treated as a function of temperature alone for the liquid.
-- Good enough unless the pressure is very high.
-- Lets you use the saturation table when the compressed-liquid table is missing.
-:::
-
-::: {.callout-note icon=false}
-## Key Term
-**Compressed (subcooled) liquid** — a liquid below its saturation temperature at the given pressure.
-:::
-
 ## Summary
 ::: {.incremental}
 - Phase changes add a **latent heat** term to the enthalpy calculation.
+- Compare each state with $T^{sat}$ to decide which terms are needed.
 - Build $\Delta h$ along a convenient **path**: sensible + latent + sensible.
+- For a partial phase change, only the fraction that changes phase contributes latent heat.
 - Or reference every state to a common datum — the reference **cancels** in $\Delta h$.
-- **Steam tables** are the reference-state method pre-computed; drop the values into the balance.
-- For a compressed liquid off the tables, use $h_{liq}(T,p) \approx h^{sat}_{liq}(T)$.
+- The method works for **any fluid**. For water, steam tables have already done the work (Lecture 9).
 :::
+
+{{< include examples/example8-1.qmd >}}
+
+{{< include examples/example8-2.qmd >}}

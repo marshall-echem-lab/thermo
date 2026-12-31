@@ -1,0 +1,434 @@
+---
+title: "Lecture 9: Steam Tables and the Mollier Diagram"
+format: revealjs
+---
+
+## From calculating to looking up
+Lecture 8 built $\Delta h$ from sensible and latent heat. That works for any fluid.
+
+. . .
+
+::: {.incremental}
+- But $c_p$ changes with $T$ and $p$, and $\Delta h_{vap}$ changes with $p$.
+- Water and steam are used so often that $h$ has already been calculated for us.
+- **Steam tables** list the values. The **Mollier diagram** shows the same data as a chart.
+:::
+
+. . .
+
+Download the full set: [Steam tables and Mollier diagram (PDF)](figures/steam-tables.pdf){target="_blank"}
+
+## What is in the tables?
+
+::: {style="font-size: 0.75em"}
+| Page | Contents | Use it when |
+|------|-----------------|---------------------|
+| 1: Table 1 | Saturated water and steam, by temperature | You know $T$, and the water is boiling or condensing |
+| 2: Table 2 | Saturated water and steam, by pressure | You know $p$, and the water is boiling or condensing |
+| 3, 4: Tables 3, 4 | Superheated steam | You know $p$ and $T$, with $T > T^{sat}$ |
+| 5 | $p$–$T$ and $p$–$v$ diagrams | You are not sure which table to use |
+| 6 | Mollier ($h$–$s$) diagram | You want to see the whole process |
+:::
+
+. . .
+
+Tables 1 and 2 hold the same data. One has round values of $T$, the other has round values of $p$.
+
+## The symbols
+
+::: {style="font-size: 0.8em"}
+| Symbol | Meaning | Unit |
+|------|---------------------|-------|
+| $v$ | Specific volume | m$^3$/kg |
+| $h$ | Specific enthalpy | kJ/kg |
+| $s$ | Specific entropy | kJ/(kg K) |
+| Subscript $f$ | Saturated liquid | |
+| Subscript $g$ | Saturated vapour | |
+| $\Delta h_{vap}$ | $h_g - h_f$, the enthalpy change from saturated liquid to saturated vapour | kJ/kg |
+:::
+
+. . .
+
+Other books write $\Delta h_{vap}$ as $h_{fg}$.
+
+. . .
+
+We do not need to know what entropy means yet. Here it is only a column in the table and an axis on a chart.
+
+## The reference state
+Every value is relative to **saturated liquid at the triple point** (0.01 $^\circ$C, 0.6117 kPa).
+
+. . .
+
+The tables set $u = 0$ and $s = 0$ there. Then:
+
+$$h = u + pv = 0 + (0.6117\ \text{kPa})(0.001\ \text{m}^3/\text{kg}) = 0.0006\ \text{kJ/kg} \approx 0$$
+
+. . .
+
+This is the reference state method from Lecture 8, already calculated.
+
+::: {.callout-important}
+## Important
+Do not mix values from the steam tables with enthalpies from another reference state (Lecture 6).
+:::
+
+## Reading a saturation table
+Part of Table 2, at 1000 kPa:
+
+::: {style="font-size: 0.7em"}
+| $p$ (kPa) | $T^{sat}$ ($^\circ$C) | $v_f$ | $v_g$ | $h_f$ | $\Delta h_{vap}$ | $h_g$ |
+|---:|---:|---:|---:|---:|---:|---:|
+| 900 | 175.35 | 0.001121 | 0.2149 | 743 | 2030 | 2773 |
+| **1000** | **179.88** | **0.001127** | **0.1944** | **763** | **2014** | **2777** |
+| 1250 | 189.81 | 0.001141 | 0.1570 | 807 | 1978 | 2785 |
+:::
+
+::: {.incremental}
+- Water at 1000 kPa boils at 179.88 $^\circ$C, not 100 $^\circ$C.
+- Boiling 1 kg of saturated liquid takes 2014 kJ.
+- The vapour takes up about 170 times the volume of the liquid.
+:::
+
+## Which table do I need?
+Find $T^{sat}$ at your pressure in Table 2, then compare it with your $T$.
+
+::: {.incremental}
+- $T < T^{sat}$: **compressed liquid**. Use Table 1.
+- $T > T^{sat}$: **superheated steam**. Use Tables 3 and 4.
+- $T = T^{sat}$: **saturated**. Use Table 1 or 2. You also need $x$, $v$ or $h$.
+:::
+
+. . .
+
+::: {.callout-important}
+## Important
+Always do this check first. The wrong table still gives a sensible-looking number.
+:::
+
+## Heating water at 1000 kPa: p–T
+:::: {.columns}
+
+::: {.column #vcenter width="62%"}
+![States A to E on the p–T diagram](figures/steam_states_pT.svg){width=100% #fig-steam_states_pt}
+:::
+
+::: {.column #vcenter width="38%"}
+::: {style="font-size: 0.8em"}
+- **A**: liquid at 100 $^\circ$C
+- **B**: boiling starts
+- **C**: half vaporised
+- **D**: the last drop is gone
+- **E**: steam at 300 $^\circ$C
+
+B, C and D are the **same point**. $T$ and $p$ cannot tell them apart.
+:::
+:::
+
+::::
+
+## Heating water at 1000 kPa: p–v
+:::: {.columns}
+
+::: {.column #vcenter width="62%"}
+![States A to E on the p–v diagram](figures/steam_states_pv.svg){width=100% #fig-steam_states_pv}
+:::
+
+::: {.column #vcenter width="38%"}
+::: {style="font-size: 0.8em"}
+- Now B, C and D are **separate**.
+- Left edge of the dome: the $v_f$ column.
+- Right edge of the dome: the $v_g$ column.
+- Between them, $x$ says how far across you are.
+- A and B look the same because liquid barely expands.
+:::
+:::
+
+::::
+
+## The five states in numbers
+All at 1000 kPa:
+
+::: {style="font-size: 0.75em"}
+| | State | $T$ ($^\circ$C) | $h$ (kJ/kg) | Where to read it |
+|--|----------------|-------:|---------:|--------------------------|
+| **A** | Compressed liquid | 100 | 419 | Table 1, $h_f$ at 100 $^\circ$C |
+| **B** | Saturated liquid | 179.9 | 763 | Table 2, $h_f$ at 1000 kPa |
+| **C** | Wet steam, $x = 0.5$ | 179.9 | 1770 | Table 2, $h_f + x\,\Delta h_{vap}$ |
+| **D** | Saturated vapour | 179.9 | 2777 | Table 2, $h_g$ at 1000 kPa |
+| **E** | Superheated steam | 300 | 3052 | Table 3, 1000 kPa and 300 $^\circ$C |
+:::
+
+. . .
+
+From B to D the temperature does not change, but $h$ rises by 2014 kJ/kg.
+
+## State A: compressed liquid
+There is no table for compressed liquid. But liquid $h$ depends strongly on $T$ and only weakly on $p$, so use saturated liquid at the **same temperature**:
+
+$$h_{liq}(T, p) \approx h_f(T)$$
+
+. . .
+
+Water at 100 $^\circ$C and 1000 kPa:
+
+::: {.incremental}
+- Table 1 at 100 $^\circ$C: $h_f = 419$ kJ/kg. The exact value is 420 kJ/kg.
+- Table 2 at 1000 kPa: $h_f = 763$ kJ/kg. **Wrong**: this is the value at $T^{sat}$.
+:::
+
+. . .
+
+::: {.callout-note icon=false}
+## Key Term
+**Compressed (subcooled) liquid** — a liquid below its saturation temperature at the given pressure.
+:::
+
+## State C: wet steam
+Start with saturated liquid, then vaporise a fraction $x$ of it:
+
+$$h = h_f + x\,\Delta h_{vap}$$
+
+. . .
+
+Wet steam at 10 kPa with $x = 0.90$:
+
+$$h = 192 + 0.90 \times 2392 = 2345\ \text{kJ/kg}$$
+
+. . .
+
+The same pattern works for $v$ and $s$:
+
+$$v = v_f + x\,(v_g - v_f) \qquad s = s_f + x\,\Delta s_{vap}$$
+
+## Finding the quality
+If $h$ is known, rearrange to find $x$:
+
+$$x = \frac{h - h_f}{\Delta h_{vap}}$$
+
+. . .
+
+Steam at 100 kPa with $h = 1500$ kJ/kg:
+
+$$x = \frac{1500 - 418}{2257} = 0.48$$
+
+. . .
+
+::: {.incremental}
+- $x < 0$: not wet steam. It is compressed liquid.
+- $x > 1$: not wet steam. It is superheated.
+:::
+
+## State E: superheated steam
+Part of Table 3, at 1000 kPa ($T^{sat}$ = 179.9 $^\circ$C):
+
+::: {style="font-size: 0.75em"}
+| | Sat. vapour | 200 $^\circ$C | 250 $^\circ$C | 300 $^\circ$C | 350 $^\circ$C |
+|-------|------:|------:|------:|------:|------:|
+| $v$ (m$^3$/kg) | 0.1944 | 0.2060 | 0.2327 | **0.2580** | 0.2825 |
+| $h$ (kJ/kg) | 2777 | 2828 | 2943 | **3052** | 3158 |
+| $s$ (kJ/(kg&nbsp;K)) | 6.585 | 6.696 | 6.926 | **7.125** | 7.303 |
+:::
+
+::: {.incremental}
+- Find the pressure block, then the temperature column.
+- $T$ and $p$ are enough, because there is only one phase ($F = 2$).
+- Blank cells in the table are below $T^{sat}$, so there is no superheated steam there.
+:::
+
+## Values between the columns
+Assume a straight line between the two nearest values:
+
+$$h = h_1 + \frac{T - T_1}{T_2 - T_1}\,(h_2 - h_1)$$
+
+. . .
+
+Steam at 1000 kPa and 320 $^\circ$C:
+
+$$h = 3052 + \frac{320 - 300}{350 - 300}\,(3158 - 3052) = 3094\ \text{kJ/kg}$$
+
+. . .
+
+The exact value is also 3094 kJ/kg. If $p$ is between two blocks, interpolate in $p$ the same way.
+
+. . .
+
+Near the critical point the lines curve sharply, so linear interpolation is poor.
+
+## Try it: find the state and h {.scrollable}
+
+::: {style="font-size: 0.85em"}
+**1.** 200 kPa, 150 $^\circ$C
+
+::: {.fragment}
+$T^{sat}$ = 120.2 $^\circ$C, so superheated. Table 3: $h$ = 2769 kJ/kg.
+:::
+
+**2.** 500 kPa, 100 $^\circ$C
+
+::: {.fragment}
+$T^{sat}$ = 151.8 $^\circ$C, so compressed liquid. Table 1 at 100 $^\circ$C: $h \approx$ 419 kJ/kg.
+:::
+
+**3.** Saturated vapour at 250 $^\circ$C
+
+::: {.fragment}
+Table 1: $h_g$ = 2801 kJ/kg.
+:::
+
+**4.** 1000 kPa, $h$ = 2000 kJ/kg
+
+::: {.fragment}
+$h$ is between $h_f$ and $h_g$, so wet steam: $x = (2000 - 763)/2014 = 0.61$.
+:::
+:::
+
+## Steam tables in the energy balance
+Steady state, one stream in and one out:
+
+$$0 = \dot{m}\,(h_{in} - h_{out}) + \dot{Q} + \dot{W}$$
+
+. . .
+
+Heating water from **A** to **E** in a boiler ($\dot{W} = 0$):
+
+$$\frac{\dot{Q}}{\dot{m}} = h_E - h_A = 3052 - 419 = 2633\ \text{kJ/kg}$$
+
+. . .
+
+No $c_p$, no integration and no path. The reference state cancels in the difference.
+
+## Path method or steam tables?
+Example 8.1 did the same calculation from heat capacities:
+
+::: {style="font-size: 0.8em"}
+| Step | Path method (kJ/kg) | Steam tables (kJ/kg) |
+|------------------|-----------------:|-----------------:|
+| Warm the liquid, A to B | 334 | 344 |
+| Vaporise, B to D | 2014 | 2014 |
+| Superheat, D to E | 240 | 275 |
+| **Total** | **2588** | **2633** |
+:::
+
+::: {.incremental}
+- The path method is only 2% low overall, but 13% low for the superheating step.
+- Why? $c_p$ was assumed constant. Steam just above $T^{sat}$ at 1000 kPa has $c_p \approx$ 2.7, not 2.0 kJ/(kg K).
+- No tables for your fluid? Use the path method.
+:::
+
+## The Mollier diagram
+:::: {.columns}
+
+::: {.column #vcenter width="62%"}
+![A simplified Mollier diagram for steam](figures/mollier_overview.svg){width=100% #fig-mollier_overview}
+:::
+
+::: {.column #vcenter width="38%"}
+::: {style="font-size: 0.8em"}
+- $h$ is on the vertical axis, so enthalpy changes can be **measured** with a ruler.
+- Thick black line: saturated vapour, the $h_g$ and $s_g$ columns.
+- Above it: superheated steam.
+- Below it: wet steam.
+:::
+:::
+
+::::
+
+## Finding a state on the diagram
+A state is a **point**. You need two lines that cross.
+
+::: {.incremental}
+- **Superheated:** the pressure line and the temperature line.
+- **Wet steam:** the pressure line and the quality line.
+- Then read $h$ from the left axis.
+:::
+
+. . .
+
+There are no temperature lines in the wet region. Follow the pressure line up to the saturated vapour line and read $T^{sat}$ there.
+
+. . .
+
+**Try it** on page 6: find 1000 kPa and 300 $^\circ$C. Do you get $h \approx$ 3050 kJ/kg?
+
+::: {.fragment}
+::: {.callout-note icon=false}
+## Key Term
+**Mollier diagram** — a chart of specific enthalpy against specific entropy, with lines of constant pressure, temperature and quality.
+:::
+:::
+
+## Processes on the diagram
+:::: {.columns}
+
+::: {.column #vcenter width="62%"}
+![Three common processes on the Mollier diagram](figures/mollier_processes.svg){width=100% #fig-mollier_processes}
+:::
+
+::: {.column #vcenter width="38%"}
+::: {style="font-size: 0.8em"}
+- **Heating** at constant $p$: along a pressure line. The rise in $h$ is the heat added.
+- **Adiabatic turbine:** downwards. The drop in $h$ is the work delivered.
+- **Throttling** (a valve): straight across. No heat, no work, so $h$ is constant.
+:::
+:::
+
+::::
+
+## Expansion in a turbine
+:::: {.columns}
+
+::: {.column #vcenter width="58%"}
+![Expansion in an adiabatic turbine from 1000 kPa and 300 $^\circ$C to 10 kPa](figures/mollier_turbine.svg){width=100% #fig-mollier_turbine}
+:::
+
+::: {.column #vcenter width="42%"}
+::: {style="font-size: 0.75em"}
+Steam enters at 1000 kPa and 300 $^\circ$C. It leaves at 10 kPa with $x = 0.90$.
+
+$$
+\begin{aligned}
+\frac{\dot{W}}{\dot{m}} & = h_2 - h_1 \\
+ & = 2345 - 3052 \\
+ & = -707\ \text{kJ/kg}
+\end{aligned}
+$$
+
+Negative, because work **leaves** the system.
+
+::: {.fragment}
+The dashed line is an ideal turbine, with constant $s$. A real adiabatic turbine always finishes to the **right** of it and delivers less work.
+:::
+:::
+:::
+
+::::
+
+## Tables or diagram?
+
+::: {style="font-size: 0.8em"}
+| | Steam tables | Mollier diagram |
+|-------------|----------|----------------|
+| Precision in $h$ | 1 kJ/kg | About 10 kJ/kg |
+| Compressed and saturated liquid | Yes | Not shown |
+| In-between values | Interpolate | Read directly |
+| Best for | Calculations | Seeing the process and checking answers |
+:::
+
+. . .
+
+Use both. Calculate with the tables, then check that the answer looks right on the diagram.
+
+## Summary
+::: {.incremental}
+- Compare $T$ with $T^{sat}$ to choose the right table.
+- Compressed liquid: use $h_f$ at the same **temperature**.
+- Wet steam: $h = h_f + x\,\Delta h_{vap}$. $T$ and $p$ are not enough.
+- Superheated steam: read at $p$ and $T$, and interpolate if needed.
+- On the Mollier diagram, heating follows a pressure line, a turbine goes down and a valve goes straight across.
+- For fluids without tables, build the path as in Lecture 8.
+:::
+
+{{< include examples/example9-1.qmd >}}
+
+{{< include examples/example9-2.qmd >}}
