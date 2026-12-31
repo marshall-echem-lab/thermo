@@ -12,38 +12,38 @@ The enthalpy change between two states depends only on the states, not the path.
 ![The energy change associated with a state change is independent of the path](figures/statefunction_change_graph.svg){width=55%}
 :::
 
-So we can **choose a convenient path** to calculate $\Delta H$.
+So we can **choose a convenient path** to calculate $\Delta h$.
 
 ## Sensible heat and latent heat
 Two ways enthalpy changes when we heat a fluid:
 
 ::: {.incremental}
-- **Sensible heat** — temperature changes, phase does not. $\;\Delta H = C_P\,\Delta T$.
-- **Latent heat** — phase changes at constant temperature. $\;\Delta H = \Delta H_{vap}$.
+- **Sensible heat** — temperature changes, phase does not. $\;\Delta h = c_p\,\Delta T$.
+- **Latent heat** — phase changes at constant temperature. $\;\Delta h = \Delta h_{vap}$.
 :::
 
 ::: {.fragment}
 ::: {.callout-note icon=false}
 ## Key Terms
 **Sensible heat** — enthalpy change from a temperature change at constant phase.
-**Latent heat of vaporisation** ($\Delta H_{vap}$) — enthalpy change to convert saturated liquid to saturated vapour at constant temperature and pressure.
+**Latent heat of vaporisation** ($\Delta h_{vap}$) — enthalpy change to convert saturated liquid to saturated vapour at constant temperature and pressure.
 :::
 :::
 
 ## Working per unit mass
-Steam tables list **specific** enthalpy $H$ (per kg). We build $\Delta H$ per kg, then multiply by the mass flow in the balance.
+Steam tables list **specific** enthalpy $h$ (per kg). We build $\Delta h$ per kg, then multiply by the mass flow in the balance.
 
-$$\dot{Q} + \dot{W} = \dot{m}\,(H_{out} - H_{in})$$
+$$\dot{Q} + \dot{W} = \dot{m}\,(h_{out} - h_{in})$$
 
 . . .
 
-So the whole job is finding $H_{out} - H_{in}$ for the fluid.
+So the whole job is finding $h_{out} - h_{in}$ for the fluid.
 
 ## Path 1: liquid water → superheated steam
 Go from liquid at $T_1$ to superheated steam at $T_2$, at constant pressure.
 
 ::: {style="text-align:center;"}
-![](figures/water_ht_diagram.svg){width=45%}
+![](figures/water_HT_diagram.svg){width=45%}
 :::
 
 . . .
@@ -52,27 +52,27 @@ Split into three legs: heat the liquid → vaporise it → heat the vapour.
 
 ## Path 1: leg by leg
 **Leg 1 — sensible heat (liquid):** warm the liquid from $T_1$ up to $T^{sat}$.
-$$\Delta H_1 = C_{P,liq}\,(T^{sat} - T_1)$$
+$$\Delta h_1 = c_{p,liq}\,(T^{sat} - T_1)$$
 
 . . .
 
 **Leg 2 — latent heat:** vaporise at $T^{sat}$.
-$$\Delta H_2 = \Delta H_{vap}$$
+$$\Delta h_2 = \Delta h_{vap}$$
 
 . . .
 
 **Leg 3 — sensible heat (vapour):** superheat the vapour from $T^{sat}$ to $T_2$.
-$$\Delta H_3 = C_{P,vap}\,(T_2 - T^{sat})$$
+$$\Delta h_3 = c_{p,vap}\,(T_2 - T^{sat})$$
 
 ## Path 1: total enthalpy change
 Add the three legs:
 
-$$\Delta H = C_{P,liq}(T^{sat} - T_1) + \Delta H_{vap} + C_{P,vap}(T_2 - T^{sat})$$
+$$\Delta h = c_{p,liq}(T^{sat} - T_1) + \Delta h_{vap} + c_{p,vap}(T_2 - T^{sat})$$
 
 ::: {.incremental}
 - One sensible term for the liquid, one for the vapour.
 - One latent term at the phase change.
-- Each leg uses the property ($C_{P,liq}$, $C_{P,vap}$, $\Delta H_{vap}$) for that part of the path.
+- Each leg uses the property ($c_{p,liq}$, $c_{p,vap}$, $\Delta h_{vap}$) for that part of the path.
 :::
 
 ## Path 2: superheated steam → wet steam
@@ -89,21 +89,21 @@ Two legs:
 
 ## Path 2: leg by leg
 **Leg 1 — sensible (vapour):**
-$$\Delta H_1 = C_{P,vap}\,(T^{sat} - T_1)$$
+$$\Delta h_1 = c_{p,vap}\,(T^{sat} - T_1)$$
 
 . . .
 
 **Leg 2 — partial condensation:** only the fraction $(1-x)$ condenses, releasing latent heat.
-$$\Delta H_2 = -\,(1 - x)\,\Delta H_{vap}$$
+$$\Delta h_2 = -\,(1 - x)\,\Delta h_{vap}$$
 
 . . .
 
-$$\Delta H = C_{P,vap}(T^{sat} - T_1) - (1 - x)\,\Delta H_{vap}$$
+$$\Delta h = c_{p,vap}(T^{sat} - T_1) - (1 - x)\,\Delta h_{vap}$$
 
 ## Path 2 again — using a reference state
 Instead of tracing a path, reference every state to a common datum:
 
-$$H = H_{ref} + \Delta H_{ref \rightarrow state}$$
+$$h = h_{ref} + \Delta h_{ref \rightarrow state}$$
 
 . . .
 
@@ -111,44 +111,44 @@ Pick the reference as **saturated liquid** at the datum — this is exactly what
 
 ## Reference state: the two enthalpies
 **Wet steam**, quality $x$, is saturated liquid plus a fraction $x$ vaporised:
-$$H_{wet} = H^{sat}_{liq} + x\,\Delta H_{vap}$$
+$$h_{wet} = h^{sat}_{liq} + x\,\Delta h_{vap}$$
 
 . . .
 
 **Superheated steam** at $T_1$ is fully vaporised, then heated above $T^{sat}$:
-$$H_{sup} = H^{sat}_{liq} + \Delta H_{vap} + C_{P,vap}(T_1 - T^{sat})$$
+$$h_{sup} = h^{sat}_{liq} + \Delta h_{vap} + c_{p,vap}(T_1 - T^{sat})$$
 
 ## Reference state: the difference
-Subtract — the common reference $H^{sat}_{liq}$ **cancels**:
+Subtract — the common reference $h^{sat}_{liq}$ **cancels**:
 
 $$
 \begin{aligned}
-\Delta H = H_{wet} - H_{sup}
- &= x\,\Delta H_{vap} - \Delta H_{vap} - C_{P,vap}(T_1 - T^{sat})\\
- &= -(1 - x)\,\Delta H_{vap} + C_{P,vap}(T^{sat} - T_1)
+\Delta h = h_{wet} - h_{sup}
+ &= x\,\Delta h_{vap} - \Delta h_{vap} - c_{p,vap}(T_1 - T^{sat})\\
+ &= -(1 - x)\,\Delta h_{vap} + c_{p,vap}(T^{sat} - T_1)
 \end{aligned}
 $$
 
 . . .
 
-**Same answer as the path method** — because $H$ is a state function.
+**Same answer as the path method** — because $h$ is a state function.
 
 ## Steam tables
-Steam tables do this work for you: they list specific $H$ against $T$ and $P$, all relative to one reference state.
+Steam tables do this work for you: they list specific $h$ against $T$ and $p$, all relative to one reference state.
 
 ::: {.incremental}
-- **Reference:** saturated liquid at the triple point, where $H \equiv 0$.
-- **Saturation tables:** give $H^{sat}_{liq}$ and $H^{sat}_{vap}$ (written $H_f$ and $H_g$) at each $T^{sat}$ or $P^{sat}$.
-- **Superheated tables:** give $H$ directly at a $(T, P)$ above saturation.
+- **Reference:** saturated liquid at the triple point, where $h \equiv 0$.
+- **Saturation tables:** give $h^{sat}_{liq}$ and $h^{sat}_{vap}$ (written $h_f$ and $h_g$) at each $T^{sat}$ or $p^{sat}$.
+- **Superheated tables:** give $h$ directly at a $(T, p)$ above saturation.
 :::
 
 ## Steam tables in the energy balance
 Because every value shares one reference state, you can drop tabulated enthalpies straight into the balance.
 
-$$\dot{Q} + \dot{W} = \dot{m}\,(H_{out} - H_{in})$$
+$$\dot{Q} + \dot{W} = \dot{m}\,(h_{out} - h_{in})$$
 
 ::: {.incremental}
-- Look up $H_{in}$ and $H_{out}$ for each stream's phase and state.
+- Look up $h_{in}$ and $h_{out}$ for each stream's phase and state.
 - The reference cancels in the difference — just as it did above.
 - **Path method and reference-state method are the same thing**; steam tables are the reference-state method, pre-computed.
 :::
@@ -156,25 +156,25 @@ $$\dot{Q} + \dot{W} = \dot{m}\,(H_{out} - H_{in})$$
 ## Wet steam from the tables
 For wet steam of quality $x$, combine the saturated values:
 
-$$H = H_f + x\,(H_g - H_f) = H_f + x\,\Delta H_{vap}$$
+$$h = h_f + x\,(h_g - h_f) = h_f + x\,\Delta h_{vap}$$
 
 ::: {style="font-size: 0.9em"}
-where $H_f = H^{sat}_{liq}$, $H_g = H^{sat}_{vap}$, and $\Delta H_{vap} = H_g - H_f$ (the table's $H_{fg}$).
+where $h_f = h^{sat}_{liq}$, $h_g = h^{sat}_{vap}$, and $\Delta h_{vap} = h_g - h_f$ (the table's $h_{fg}$).
 :::
 
-## Liquid at a T and P not in the tables
+## Liquid at a T and p not in the tables
 A compressed (subcooled) liquid — below its saturation temperature at that pressure — often isn't tabulated.
 
 . . .
 
 For a liquid, enthalpy depends **strongly on temperature** and **weakly on pressure**:
 
-$$\left(\frac{\partial H}{\partial P}\right)_T \approx 0 \quad \text{(nearly incompressible)}$$
+$$\left(\frac{\partial h}{\partial p}\right)_T \approx 0 \quad \text{(nearly incompressible)}$$
 
 ## Approximating compressed-liquid enthalpy
 So read the **saturated liquid** value at the *same temperature*:
 
-$$H_{liq}(T, P) \approx H^{sat}_{liq}\big(T^{sat} = T\big)$$
+$$h_{liq}(T, p) \approx h^{sat}_{liq}\big(T^{sat} = T\big)$$
 
 ::: {.incremental}
 - Enthalpy is treated as a function of temperature alone for the liquid.
@@ -190,8 +190,8 @@ $$H_{liq}(T, P) \approx H^{sat}_{liq}\big(T^{sat} = T\big)$$
 ## Summary
 ::: {.incremental}
 - Phase changes add a **latent heat** term to the enthalpy calculation.
-- Build $\Delta H$ along a convenient **path**: sensible + latent + sensible.
-- Or reference every state to a common datum — the reference **cancels** in $\Delta H$.
+- Build $\Delta h$ along a convenient **path**: sensible + latent + sensible.
+- Or reference every state to a common datum — the reference **cancels** in $\Delta h$.
 - **Steam tables** are the reference-state method pre-computed; drop the values into the balance.
-- For a compressed liquid off the tables, use $H_{liq}(T,P) \approx H^{sat}_{liq}(T)$.
+- For a compressed liquid off the tables, use $h_{liq}(T,p) \approx h^{sat}_{liq}(T)$.
 :::
