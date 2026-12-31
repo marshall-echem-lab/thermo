@@ -67,7 +67,7 @@ $\dot{Q}$ is positive, so heat enters the water, as expected.
 
 Split the path at the saturated liquid and saturated vapour states, using Table 2 at 1000 kPa:
 
-| Step | Steam tables (kJ\ kg$^{-1}$) | Example 8.1 (kJ\ kg$^{-1}$) |
+| Step | Steam tables, $\Delta h$ / kJ\ kg$^{-1}$ | Example 8.1, $\Delta h$ / kJ\ kg$^{-1}$ |
 |---|---:|---:|
 | Warm the liquid to $T^{sat}$ | $763 - 419 = 344$ | 334 |
 | Vaporise at $T^{sat}$ | $2777 - 763 = 2014$ | 2014 |

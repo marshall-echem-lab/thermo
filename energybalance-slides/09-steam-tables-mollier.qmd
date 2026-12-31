@@ -77,7 +77,7 @@ Do not mix values from the steam tables with enthalpies from another reference s
 Part of Table 2, at 1000 kPa:
 
 ::: {style="font-size: 0.7em"}
-| $p$ | $T^{sat}$ | $v_{liq}$ | $v_{vap}$ | $h_{liq}$ | $\Delta h_{vap}$ | $h_{vap}$ |
+| $p$ / | $T^{sat}$ / | $v_{liq}$ / | $v_{vap}$ / | $h_{liq}$ / | $\Delta h_{vap}$ / | $h_{vap}$ / |
 |---:|---:|---:|---:|---:|---:|---:|
 | kPa | $^\circ$C | L\ kg$^{-1}$ | m$^3$\ kg$^{-1}$ | kJ\ kg$^{-1}$ | kJ\ kg$^{-1}$ | kJ\ kg$^{-1}$ |
 | 900 | 175.35 | 1.121 | 0.2149 | 743 | 2030 | 2773 |
@@ -151,7 +151,7 @@ B, C and D are the **same point**. $T$ and $p$ cannot tell them apart.
 All at 1000 kPa:
 
 ::: {style="font-size: 0.75em"}
-| | State | $T$ ($^\circ$C) | $h$ (kJ\ kg$^{-1}$) | Where to read it |
+| | State | $T$ / $^\circ$C | $h$ / kJ\ kg$^{-1}$ | Where to read it |
 |--|----------------|-------:|---------:|--------------------------|
 | **A** | Compressed liquid | 100 | 419 | Table 1, $h_{liq}$ at 100 $^\circ$C |
 | **B** | Saturated liquid | 179.9 | 763 | Table 2, $h_{liq}$ at 1000 kPa |
@@ -228,9 +228,9 @@ Part of Table 3, at 1000 kPa ($T^{sat}$ = 179.9 $^\circ$C):
 ::: {style="font-size: 0.75em"}
 | | Sat. vapour | 200 $^\circ$C | 250 $^\circ$C | 300 $^\circ$C | 350 $^\circ$C |
 |----------|------:|-----:|-----:|-----:|-----:|
-| $v$ (m$^3$\ kg$^{-1}$) | 0.1944 | 0.2060 | 0.2327 | **0.2580** | 0.2825 |
-| $h$ (kJ\ kg$^{-1}$) | 2777 | 2828 | 2943 | **3052** | 3158 |
-| $s$ (kJ\ kg$^{-1}$\ K$^{-1}$) | 6.585 | 6.696 | 6.926 | **7.125** | 7.303 |
+| $v$ / m$^3$\ kg$^{-1}$ | 0.1944 | 0.2060 | 0.2327 | **0.2580** | 0.2825 |
+| $h$ / kJ\ kg$^{-1}$ | 2777 | 2828 | 2943 | **3052** | 3158 |
+| $s$ / kJ\ kg$^{-1}$\ K$^{-1}$ | 6.585 | 6.696 | 6.926 | **7.125** | 7.303 |
 :::
 
 ::: {.incremental}
@@ -305,7 +305,7 @@ No $c_p$, no integration and no path. The reference state cancels in the differe
 Example 8.1 did the same calculation from heat capacities:
 
 ::: {style="font-size: 0.8em"}
-| Step | Path method (kJ\ kg$^{-1}$) | Steam tables (kJ\ kg$^{-1}$) |
+| Step | Path, $\Delta h$ / kJ\ kg$^{-1}$ | Tables, $\Delta h$ / kJ\ kg$^{-1}$ |
 |------------------|-----------------:|-----------------:|
 | Warm the liquid, A to B | 334 | 344 |
 | Vaporise, B to D | 2014 | 2014 |
