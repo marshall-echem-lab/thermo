@@ -9,7 +9,7 @@ Enthalpy depends on the phase of a substance, not just its temperature and press
 ::: {.incremental}
 - Recall: temperature, pressure, **phase**, solutions and reactions all change enthalpy.
 - Water (and steam) is often used to transfer energy in chemical engineering applications.
-- To find $H$ we need to know *what phase* we are in — and when it changes.
+- To find $h$ we need to know *what phase* we are in — and when it changes.
 :::
 
 ## What is steam?
@@ -30,7 +30,7 @@ A pure substance can exist as solid, liquid or vapour — and along certain line
 
 A **phase diagram** maps which phase is stable at each temperature and pressure.
 
-## The P–T phase diagram
+## The p–T phase diagram
 :::: {.columns}
 
 ::: {.column #vcenter width="62%"}
@@ -53,7 +53,7 @@ At a given temperature, a liquid and its vapour reach equilibrium at a specific 
 . . .
 
 ::: {.incremental}
-- The vaporisation line on the P–T diagram *is* the vapour pressure curve.
+- The vaporisation line on the p–T diagram *is* the vapour pressure curve.
 - Vapour pressure rises with temperature.
 - **Boiling** happens when the vapour pressure equals the surrounding pressure.
 :::
@@ -72,17 +72,17 @@ Any point *on* the vaporisation curve is a **saturation** condition — liquid a
 
 ::: {style="font-size: 0.9em"}
 - At a given pressure, the temperature on the curve is the **saturation temperature**, $T^{sat}$.
-- At a given temperature, the pressure on the curve is the **saturation pressure**, $P^{sat}$.
+- At a given temperature, the pressure on the curve is the **saturation pressure**, $p^{sat}$.
 :::
 
 . . .
 
-$T^{sat}$ and $P^{sat}$ are just the boiling point expressed two ways.
+$T^{sat}$ and $p^{sat}$ are just the boiling point expressed two ways.
 
 ::: {.callout-note icon=false}
 ## Key Terms
 **Saturation temperature** ($T^{sat}$) — the boiling temperature of a liquid at a given pressure.
-**Saturation pressure** ($P^{sat}$) — the vapour pressure at a given temperature; the pressure at which boiling occurs.
+**Saturation pressure** ($p^{sat}$) — the vapour pressure at a given temperature; the pressure at which boiling occurs.
 :::
 
 ## Saturated and superheated steam
@@ -118,7 +118,7 @@ $$x = \frac{\text{mass of vapour}}{\text{total mass}}$$
 **Quality** ($x$) — the mass fraction of a saturated liquid–vapour mixture that is vapour.
 :::
 
-## The P–V diagram
+## The p–v diagram
 :::: {.columns}
 
 ::: {.column #vcenter width="62%"}
@@ -135,12 +135,12 @@ $$x = \frac{\text{mass of vapour}}{\text{total mass}}$$
 
 ::::
 
-## The P–V–T surface
+## The p–v–T surface
 ::: {style="text-align:center;"}
-![The three-dimensional P–V–T surface for water](figures/water_PVT_surface.svg){width=55% #fig-water_pvt}
+![The three-dimensional p–v–T surface for water](figures/water_PVT_surface.svg){width=47% #fig-water_pvt}
 :::
 
-The P–T and P–V diagrams are just **projections** of one 3D surface onto two of its axes.
+The p–T and p–v diagrams are just **projections** of one 3D surface onto two of its axes.
 
 ## Triple point and the phase rule
 Recall the Gibbs phase rule:
@@ -150,8 +150,8 @@ $$F = C - \pi + 2$$
 For water, a single component, $C = 1$:
 
 ::: {.incremental}
-- One phase ($\pi = 1$): $F = 2$ → an **area** (choose $T$ and $P$ freely).
-- Two phases ($\pi = 2$): $F = 1$ → a **line** (fix $T$, and $P$ follows).
+- One phase ($\pi = 1$): $F = 2$ → an **area** (choose $T$ and $p$ freely).
+- Two phases ($\pi = 2$): $F = 1$ → a **line** (fix $T$, and $p$ follows).
 - Three phases ($\pi = 3$): $F = 0$ → a **point** — the **triple point** is fixed.
 :::
 
@@ -164,30 +164,30 @@ It is so reproducible that it was long used to *define* the temperature scale.
 
 ::: {.callout-note icon=false}
 ## Key Terms
-**Triple point** — the unique $T$ and $P$ at which solid, liquid and vapour coexist.
+**Triple point** — the unique $T$ and $p$ at which solid, liquid and vapour coexist.
 **Critical point** — the end of the vaporisation curve, above which liquid and vapour become indistinguishable.
 :::
 
-## The H–T diagram
+## The h–T diagram
 ::: {style="text-align:center;"}
-![Specific enthalpy versus temperature at constant pressure](figures/water_HT_diagram.svg){width=60% #fig-water_ht}
+![Specific enthalpy versus temperature at constant pressure](figures/water_HT_diagram.svg){width=47% #fig-water_ht}
 :::
 
 ::: {style="font-size: 0.8em"}
 - Heating liquid: enthalpy rises with temperature (**sensible heat**).
-- At $T^{sat}$: a **flat step** — enthalpy jumps at constant temperature (**latent heat**).
+- At $T^{sat}$: a **vertical step** — enthalpy jumps at constant temperature (**latent heat**).
 - Heating vapour: enthalpy rises again (**sensible heat**).
 :::
 
 . . .
 
-That flat step is the subject of the next summary.
+That vertical step is the subject of the next summary.
 
 ## Summary
 ::: {.incremental}
-- A phase diagram maps the stable phase at each $T$ and $P$.
+- A phase diagram maps the stable phase at each $T$ and $p$.
 - The vaporisation curve is the **vapour pressure** curve; points on it are **saturation** conditions.
 - **Saturated**, **superheated** and **wet** steam are distinguished by where they sit relative to $T^{sat}$.
 - The Gibbs phase rule explains why single phases are areas, saturation is a line, and the triple point is a point.
-- The **H–T diagram** previews sensible + latent heat — the next summary.
+- The **h–T diagram** previews sensible + latent heat — the next summary.
 :::
