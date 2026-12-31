@@ -97,6 +97,7 @@ $T^{sat}$ and $p^{sat}$ are just the boiling point expressed two ways.
 ::: {.callout-note icon=false}
 ## Key Terms
 **Saturated steam** — vapour at its saturation temperature.
+
 **Superheated steam** — vapour at a temperature above its saturation temperature.
 :::
 :::
@@ -135,6 +136,45 @@ $$x = \frac{\text{mass of vapour}}{\text{total mass}}$$
 :::
 
 ::::
+
+## Isotherms on the p–v diagram
+:::: {.columns}
+
+::: {.column #vcenter width="62%"}
+![Isotherms on the pressure–volume diagram for water](figures/water_PV_isotherms_phase_diagram.svg){width=100% #fig-water_pv_isotherms}
+:::
+
+::: {.column #vcenter width="38%"}
+::: {style="font-size: 0.8em"}
+- An **isotherm** is a line of constant temperature.
+- **Liquid:** steep, because a liquid is nearly incompressible.
+- **Inside the dome:** flat, because fixing $T$ also fixes $p = p^{sat}$.
+- **Vapour:** pressure falls steadily as volume increases.
+:::
+:::
+
+::::
+
+## Following one isotherm
+Start with liquid at $T_1$ and lower the pressure, keeping the temperature constant.
+
+::: {.incremental}
+1. **Liquid:** $p$ drops sharply, but $v$ barely changes.
+2. **Saturated liquid:** $p$ reaches $p^{sat}$ and boiling starts ($x = 0$).
+3. **Wet steam:** $p$ stays at $p^{sat}$ while $v$ increases and $x$ goes from 0 to 1.
+4. **Saturated vapour:** the last liquid is gone ($x = 1$).
+5. **Superheated steam:** $p$ falls again as $v$ increases.
+:::
+
+## Approaching the critical point
+Compare the isotherms from $T_1$ up to $T_{critical}$:
+
+::: {.incremental}
+- A higher temperature means a higher $p^{sat}$, so the flat section moves up.
+- The flat section also gets **shorter**: saturated liquid and saturated vapour become more alike.
+- At $T_{critical}$ it shrinks to a single point, the **critical point**.
+- Above $T_{critical}$ there is no flat section, so there is no boiling at any pressure.
+:::
 
 ## The p–v–T surface
 ::: {style="text-align:center;"}
