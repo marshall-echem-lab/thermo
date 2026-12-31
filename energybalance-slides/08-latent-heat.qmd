@@ -18,14 +18,17 @@ So we can **choose a convenient path** to calculate $\Delta h$.
 Two ways enthalpy changes when we heat a fluid:
 
 ::: {.incremental}
-- **Sensible heat** — temperature changes, phase does not. $\;\Delta h = c_p\,\Delta T$.
-- **Latent heat** — phase changes at constant temperature. $\;\Delta h = \Delta h_{vap}$.
+- **Sensible heat** — temperature changes, phase does not.
+    $\;\Delta h = c_p\,\Delta T$.
+- **Latent heat** — phase changes at constant temperature.
+    $\;\Delta h = \Delta h_{vap}$.
 :::
 
 ::: {.fragment}
 ::: {.callout-note icon=false}
 ## Key Terms
 **Sensible heat** — enthalpy change from a temperature change at constant phase.
+
 **Latent heat of vaporisation** ($\Delta h_{vap}$) — enthalpy change to convert saturated liquid to saturated vapour at constant temperature and pressure.
 :::
 :::
