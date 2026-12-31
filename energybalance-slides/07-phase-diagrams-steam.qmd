@@ -82,6 +82,7 @@ $T^{sat}$ and $p^{sat}$ are just the boiling point expressed two ways.
 ::: {.callout-note icon=false}
 ## Key Terms
 **Saturation temperature** ($T^{sat}$) — the boiling temperature of a liquid at a given pressure.
+
 **Saturation pressure** ($p^{sat}$) — the vapour pressure at a given temperature; the pressure at which boiling occurs.
 :::
 
