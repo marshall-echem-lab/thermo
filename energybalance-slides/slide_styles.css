@@ -8,6 +8,8 @@
   vertical-align: middle;
 }
 
+/* Room for list numbers/letters, which .scrollable slides would clip */
+.reveal ol[type="1"],
 .reveal ol[type="a"] {
   padding-left: 1.2em !important;
 }
