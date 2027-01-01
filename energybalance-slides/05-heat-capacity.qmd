@@ -6,7 +6,7 @@ format: revealjs
 ## Heat capacity
 Heat capacity describes how enthalpy changes with temperature at constant pressure:
 
-$$c_p \equiv \left(\frac{\partial h}{\partial T}\right)_p \xrightarrow{ignoring:\p}  \frac{dh}{dT}$$
+$$c_p \equiv \left(\frac{\partial h}{\partial T}\right)_p \xrightarrow{ignoring\:p}  \frac{dh}{dT}$$
 
 . . .
 
