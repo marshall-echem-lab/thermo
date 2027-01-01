@@ -6,11 +6,22 @@ format: revealjs
 ## Heat capacity
 Heat capacity describes how enthalpy changes with temperature at constant pressure:
 
-$$c_p \equiv \left(\frac{\partial h}{\partial T}\right)_p \approx \frac{dh}{dT}$$
+$$c_p \equiv \left(\frac{\partial h}{\partial T}\right)_p \xrightarrow{ignoring:\p}  \frac{dh}{dT}$$
 
 . . .
 
 In Lecture 4, $c_p$ was assumed constant:
+
+. . .
+
+$$dH = c_p dT$$
+
+. . .
+
+$$\int_{h_1}^{h_2} dh = \int_{T_1}^{T_2} c_p\,dT \rightarrow c_p \int_{T_1}^{T_2} dT$$
+
+. . .
+
 $$\Delta h = c_p(T_2 - T_1)$$
 
 . . .
@@ -46,7 +57,10 @@ $$\frac{c_p}{R} = A + BT + CT^2 + DT^{-2}$$
 
 Another equation is:
 $$c_p = a + bT + cT^2 + dT^3$$
-Same idea, different constants.
+
+. . .
+
+Important: These equations are empirical descriptions of $c_p$ vs $T$. They aren't exact physical descriptions.
 
 ## Integrating a temperature-dependent $c_p$
 Substitute the polynomial into $\Delta h = \int c_p\,dT$ and integrate term by term:
@@ -72,7 +86,7 @@ $$\Delta h = \langle c_p \rangle (T_2 - T_1)$$
 
 ::: {.callout-note icon=false}
 ## Key Term
-**Mean (integral-weighted) heat capacity** ($\langle c_p \rangle$) — the single constant $c_p$ that gives the correct enthalpy change over a temperature interval.
+**Integral-weighted mean heat capacity** ($\langle c_p \rangle$) — the single constant $c_p$ that gives the correct enthalpy change over a temperature interval.
 :::
 
 ## What $\langle c_p \rangle$ looks like
@@ -108,14 +122,12 @@ $$c_p^\circ = A + Bt + Ct^2 + Dt^3 + \frac{E}{t^2} \qquad t = \frac{T}{1000}$$
 - $c_p^\circ$ is in J mol$^{-1}$ K$^{-1}$
 - $T$ is in **kelvin**
 - $^\circ$ indicates that the $c_p$ value is at standard conditions
-    - for NIST, for a gas, standard conditions are 1 bar pressure & ideal gas behaviour
+    - On NIST, for a gas, standard conditions are 1 bar pressure & ideal gas behaviour
 
 ::: {.callout-important}
 ## Important
 $t$ is not time and it is not $T$. It is the temperature in kelvin divided by 1000.
 :::
-
-Note
 
 ## Example data: carbon dioxide gas
 
@@ -169,12 +181,6 @@ $$\Delta h = \int_{T_1}^{T_2} c_p^\circ\,dT = 1000\int_{t_1}^{t_2}\left(A + Bt +
 $$\Delta h = 1000\left[At + \frac{B}{2}t^2 + \frac{C}{3}t^3 + \frac{D}{4}t^4 - \frac{E}{t}\right]_{t_1}^{t_2}$$
 :::
 
-. . .
-
-::: {style="font-size: 0.8em"}
-- The 1000 makes the units J mol$^{-1}$. Leave it out for kJ mol$^{-1}$.
-- NIST also lists $F$, $G$ and $H$. $F$ and $H$ set the reference state and cancel in $\Delta h$. $G$ is only for entropy.
-:::
 
 ## Summary
 

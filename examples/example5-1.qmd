@@ -5,7 +5,7 @@ The NIST Chemistry WebBook gives these Shomate coefficients for methane gas from
 ::: {style="font-size: 0.8em"}
 | $A$ | $B$ | $C$ | $D$ | $E$ |
 |:---:|:---:|:---:|:---:|:---:|
-| $-0.703029$ | 108.4773 | $-42.52157$ | 5.862788 | 0.678565 |
+| $-0.703029$ | $108.4773$ | $-42.52157$ | $5.862788$ | $0.678565$ |
 :::
 
 $$c_p^\circ = A + Bt + Ct^2 + Dt^3 + \frac{E}{t^2} \qquad t = \frac{T}{1000}$$
