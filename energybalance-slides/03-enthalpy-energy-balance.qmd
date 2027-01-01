@@ -53,11 +53,11 @@ The extra work can by accounted for by using enthalpy instead of internal energy
 . . .
 
 Enthalpy is **defined** as:
-$$H = U + pV$$
+$$H \equiv U + pV$$
 
 ::: {.callout-note icon=false}
 ## Key Term
-**Enthalpy** ($H$) — a convenient state function defined by $H=U+pV$.
+**Enthalpy** ($H$) — a convenient state function defined by $H \equiv U+pV$.
 :::
 
 ## Intensive vs Extensive Properties
@@ -76,8 +76,8 @@ Enthalpy can be:
 - extensive ($H$ - units J) or;
 - intensive ($h$ - units J/mol or J/kg)
 
-$$H = U + pV$$
-$$h = u +pv$$
+$$H \equiv U + pV$$
+$$h \equiv u +pv$$
 
 . . .
 

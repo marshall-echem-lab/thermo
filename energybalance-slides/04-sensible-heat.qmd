@@ -13,8 +13,8 @@ Enthalpy is affected by:
 - Temperature changes
 - Pressure changes
 - Phase changes
-- Formation and separation of solutions
 - Reactions
+- Formation and separation of solutions
 :::
 
 ## Sensible heat effects
@@ -58,14 +58,15 @@ Enthalpy depends only very weakly on pressure.
 . . .
 
 Therefore can drop the partial derivative:
-$$c_p \approx \frac{dh}{dT}$$
+$$c_p \equiv \left(\frac{\partial h}{\partial T}\right)_p \xrightarrow{ignoring\:p} c_p = \frac{dh}{dT}$$
 
 . . .
 
 For ideal gases, $h^{ig}$ **only** depends on $T$, therefore $c_p^{ig}$ also only depends on $T$ 
+$$c_p^{ig} = \frac{dh^{ig}}{dT}$$
 
 ## Calculating a sensible enthalpy change
-$$\frac{dh}{dT}=c_p$$
+$$c_p \equiv \left(\frac{\partial h}{\partial T}\right)_p \xrightarrow{ignoring\:p} c_p = \frac{dh}{dT}$$
 
 . . .
 
@@ -119,7 +120,7 @@ Values at 25 $^\circ$C:
 Rule of thumb: almost any solid has a $c_p \approx 25$ J mol$^{-1}$ K$^{-1}$
 
 ## Ideal gas heat capacities and $R$
-Molar $c_p$ has the same units as the gas constant, $R = 8.314\ \text{J mol}^{-1}\ \text{K}^{-1}$, so the two can be compared directly.
+$c_p^{ig} $ often linked to the gas constant, $R = 8.314\ \text{J mol}^{-1}\ \text{K}^{-1}$
 
 ::: {style="font-size: 0.75em"}
 | Gas (25 $^\circ$C) | Molecule | $c_p^{ig}$ (J mol$^{-1}$ K$^{-1}$) | $c_p^{ig}/R$ |
@@ -180,7 +181,7 @@ Use the **same** reference state for every term in the balance
 
 ::: {.incremental}
 1. Define the system and list assumptions
-2. Write the general balance; delete the terms that vanish
+2. Write the general balance; remove terms that are not needed
 3. Write each enthalpy as a sensible-heat term, $\int^{T}_{ref} c_p dT$
 4. Decide: constant or temperature-dependent $c_p$ ?
 5. Choose the reference state. This should cancel out eventually
