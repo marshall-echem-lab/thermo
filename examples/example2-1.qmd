@@ -1,4 +1,4 @@
-## Example 2.1: Do the units match? {.unnumbered .scrollable}
+## Example 2.1: Unit analysis {.unnumbered .scrollable}
 
 Can we add $E_k$, $E_p$ and $U$? Only if the units are the same.
 
@@ -32,9 +32,9 @@ All are in J, so $E = U + E_k + E_p$ is **dimensionally consistent**.
 
 :::
 
-## Example 2.1: A new equation {.unnumbered .scrollable}
+## Example 2.1: Unit analysis {.unnumbered .scrollable}
 
-You have not met this equation yet:
+We haven't used this equation yet:
 
 $$h = u + pv$$
 
@@ -64,7 +64,7 @@ This new property $h$ is the specific enthalpy, which is introduced in Lecture 3
 
 :::
 
-## Example 2.1: Spot the broken equation {.unnumbered .scrollable}
+## Example 2.1: Unit analysis {.unnumbered .scrollable}
 
 Use the units to decide which of these equations cannot be correct.
 
