@@ -18,8 +18,8 @@ Enthalpy is affected by:
 - Temperature changes
 - Pressure changes
 - Phase changes
-- Formation and separation of solutions
 - Reactions
+- Formation and separation of solutions
 
 ## The problem: absolute enthalpy
 The balance asks for $h_{in}$, $h_{out}$ *values*, not changes.
@@ -88,14 +88,20 @@ So *every* calculation can pass through the reference state:
 $$\Delta h_{1\rightarrow 2} = \underbrace{\Delta h_{1\rightarrow ref}}_{-h_1} + \underbrace{\Delta h_{ref\rightarrow 2}}_{h_2}$$
 
 
-## The reference state should always cancel
-Steady-state heater, one stream in, one out, no work:
+## The reference state always cancels
+Consider a steady-state heater with a single flow stream
+
+::: {style="font-size: 0.7em"}
+$$\frac{d(m_{sys}h_{sys})}{dt} = \sum_i \dot{m}_{in,i} h_{in,i} - \sum_j \dot{m}_{out,j} h_{out,j} + \sum_k \dot{Q}_k + \sum_l \dot{W}_l$$
+:::
+
+. . .
 
 $$\dot{Q} = \dot{m}\left(h_{out} - h_{in}\right)$$
 
 . . .
 
-With $h = c_p (T - T_{ref})$ for both streams:
+With $h = c_p (T - T_{ref})$ for $h_{out}$ & $h_{in}$:
 
 $$\dot{Q} = \dot{m}\left[c_p(T_{out} - T_{ref}) - c_p(T_{in} - T_{ref})\right]$$
 
@@ -103,7 +109,7 @@ $$\dot{Q} = \dot{m}\left[c_p(T_{out} - T_{ref}) - c_p(T_{in} - T_{ref})\right]$$
 
 $$\dot{Q} = \dot{m} c_p (T_{out} - T_{in})$$
 
-$T_{ref}$ has vanished. Any reference state gives the same answer.
+$T_{ref}$ has cancelled out. Any reference state will give the same answer.
 
 ## So why bother with reference states?
 If it cancels, why not always work with $\Delta T$ directly?
@@ -147,7 +153,7 @@ Two rules of thumb:
 
 ::: {.incremental}
 - Pick a state that makes as many terms as possible **zero**. If a feed enters at 25 $^\circ$C, choosing $T_{ref} = 25\ ^\circ$C makes that stream's enthalpy zero and removes it from the balance.
-- Pick a state your **data** is already referenced to. Using steam tables means your reference is the triple point of water, whether you say so or not.
+- Pick a state your **data** is already referenced to. Using steam tables means your reference is probably the triple point of water.
 :::
 
 . . .
@@ -159,7 +165,7 @@ A reference state is a **tool**, not a requirement.
 
 . . .
 
-The energy balance only ever contains enthalpy *differences*. If those differences can be written down directly, the reference state never has to be named.
+The energy balance only ever contains enthalpy *differences*. If those differences can be written down directly, a reference state does not need to be used.
 
 . . .
 
@@ -207,7 +213,15 @@ Enthalpy is a state function, so **any** convenient path works — a reference s
 
 . . .
 
-Adiabatic reactor: react at $T_{in}$, then heat the products to $T_{out}$
+- always a good idea to draw the path choosen.
+
+. . .
+
+Consider an adiabatic reactor with an exothermic reaction.
+
+. . .
+
+react at $T_{in}$, then heat the products to $T_{out}$
 
 $$\Delta H_{sys} = \underbrace{\xi\,\Delta h_{rxn}(T_{in})}_{\text{reaction}} + \underbrace{\sum_k n_k c_{p,k}(T_{out} - T_{in})}_{\text{sensible heat}} = 0$$
 
