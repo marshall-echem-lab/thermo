@@ -120,7 +120,8 @@ Values at 25 $^\circ$C:
 Rule of thumb: almost any solid has a $c_p \approx 25$ J mol$^{-1}$ K$^{-1}$
 
 ## Ideal gas heat capacities and $R$
-$c_p^{ig} $ often linked to the gas constant, $R = 8.314\ \text{J mol}^{-1}\ \text{K}^{-1}$
+
+$c_p^{ig}$ often linked to the gas constant, $R = 8.314\ \text{J mol}^{-1}\ \text{K}^{-1}$
 
 ::: {style="font-size: 0.75em"}
 | Gas (25 $^\circ$C) | Molecule | $c_p^{ig}$ (J mol$^{-1}$ K$^{-1}$) | $c_p^{ig}/R$ |
