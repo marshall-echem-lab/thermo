@@ -39,9 +39,11 @@ A **phase diagram** maps which phase is stable at each temperature and pressure.
 
 ::: {.column #vcenter width="38%"}
 ::: {style="font-size: 0.8em"}
+::: {.incremental}
 - Areas = a single phase (solid, liquid, vapour).
 - Lines = two phases coexist (fusion, vaporisation, sublimation).
 - The lines meet at the **triple point**; the vaporisation line ends at the **critical point**.
+:::
 :::
 :::
 
@@ -129,9 +131,11 @@ $$x = \frac{\text{mass of vapour}}{\text{total mass}}$$
 
 ::: {.column #vcenter width="38%"}
 ::: {style="font-size: 0.8em"}
+::: {.incremental}
 - The **vapour dome** encloses the two-phase (wet steam) region.
 - Left edge = saturated liquid; right edge = saturated vapour; they meet at the **critical point**.
 - Inside the dome, temperature and pressure are fixed together — only the quality changes.
+:::
 :::
 :::
 
@@ -146,10 +150,12 @@ $$x = \frac{\text{mass of vapour}}{\text{total mass}}$$
 
 ::: {.column #vcenter width="38%"}
 ::: {style="font-size: 0.8em"}
+::: {.incremental}
 - An **isotherm** is a line of constant temperature.
 - **Liquid:** steep, because a liquid is nearly incompressible.
-- **Inside the dome:** flat, because fixing $T$ also fixes $p = p^{sat}$.
+- **Inside the dome:** flat, because can't change $p$ while both vapour abd liquid co-exist.
 - **Vapour:** pressure falls steadily as volume increases.
+:::
 :::
 :::
 
@@ -161,16 +167,16 @@ Start with liquid at $T_1$ and lower the pressure, keeping the temperature const
 ::: {.incremental}
 1. **Liquid:** $p$ drops sharply, but $v$ barely changes.
 2. **Saturated liquid:** $p$ reaches $p^{sat}$ and boiling starts ($x = 0$).
-3. **Wet steam:** $p$ stays at $p^{sat}$ while $v$ increases and $x$ goes from 0 to 1.
-4. **Saturated vapour:** the last liquid is gone ($x = 1$).
-5. **Superheated steam:** $p$ falls again as $v$ increases.
+3. **Wet steam:** $p=p^{sat}$ while $v$ increases and $x \rightarrow$ 1.
+4. **Saturated vapour:** all the liquid has boiled ($x = 1$).
+5. **Superheated steam:** $p$ decreases as $v$ increases.
 :::
 
 ## Approaching the critical point
 Compare the isotherms from $T_1$ up to $T_{critical}$:
 
 ::: {.incremental}
-- A higher temperature means a higher $p^{sat}$, so the flat section moves up.
+- Increasing $T$ results in higher $p^{sat}$, so the flat section moves up.
 - The flat section also gets **shorter**: saturated liquid and saturated vapour become more alike.
 - At $T_{critical}$ it shrinks to a single point, the **critical point**.
 - Above $T_{critical}$ there is no flat section, so there is no boiling at any pressure.
@@ -192,7 +198,7 @@ For water, a single component, $C = 1$:
 
 ::: {.incremental}
 - One phase ($\pi = 1$): $F = 2$ → an **area** (choose $T$ and $p$ freely).
-- Two phases ($\pi = 2$): $F = 1$ → a **line** (fix $T$, and $p$ follows).
+- Two phases ($\pi = 2$): $F = 1$ → a **line** (fix $T$, and $p$ is defined).
 - Three phases ($\pi = 3$): $F = 0$ → a **point** — the **triple point** is fixed.
 :::
 
@@ -201,11 +207,12 @@ With $F = 0$, the triple point of water occurs at exactly one temperature and pr
 
 . . .
 
-It is so reproducible that it was long used to *define* the temperature scale.
+It is so reproducible that it can be used to *define* the temperature scale.
 
 ::: {.callout-note icon=false}
 ## Key Terms
 **Triple point** — the unique $T$ and $p$ at which solid, liquid and vapour coexist.
+
 **Critical point** — the end of the vaporisation curve, above which liquid and vapour become indistinguishable.
 :::
 
@@ -215,9 +222,11 @@ It is so reproducible that it was long used to *define* the temperature scale.
 :::
 
 ::: {style="font-size: 0.8em"}
+::: {.incremental}
 - Heating liquid: enthalpy rises with temperature (**sensible heat**).
 - At $T^{sat}$: a **vertical step** — enthalpy jumps at constant temperature (**latent heat**).
 - Heating vapour: enthalpy rises again (**sensible heat**).
+:::
 :::
 
 . . .
